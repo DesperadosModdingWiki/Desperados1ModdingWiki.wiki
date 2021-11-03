@@ -957,8 +957,8 @@ for ways_header.nb_entry {
 ### Struct WAYS
 
 ```
-+0x00: VERSION [DWORD]
-+0x04: NB_ENTRY [WORD]
++0x00:     VERSION      [DWORD]
++0x04:     NB_ENTRY     [WORD]
 ```
 
 * `VERSION` must be equal to 0x01
