@@ -36,11 +36,13 @@ The file contains a list of entries.
 * 0x20444E53 / ‘ DNS’ => SND
 * 0x53594157 / ‘SYAW’ => WAYS
 
-# AI
+# Sectors
+
+## AI
 
 No information.
 
-# BGND
+## BGND
 
 Contains the minimap (RGB565 image bz2-compressed)
 
@@ -59,7 +61,7 @@ Contains the minimap (RGB565 image bz2-compressed)
 
 The `VERSION` field must be equal to 0x04.
 
-# BOND
+## BOND
 
 Contains a list of coordinates?
 
@@ -96,7 +98,7 @@ Version is not tested.
 
 ### Example (Level_01.dvd)
 
-# BUIL
+## BUIL
 
 Contains data about buildings, doors, trapdoors etc.
 
@@ -178,11 +180,11 @@ for (nb_entry) {
 
 ### Example (Level_01.dvd)
 
-# CART
+## CART
 
 No information.
 
-# DLGS
+## DLGS
 
 Contains dialog, objectives and debriefing text and sound.
 
@@ -253,7 +255,7 @@ The file is then followed by:
 
 * Index can be found in `Texts.res`
 
-# ELEM
+## ELEM
 
 ### General
 
@@ -312,9 +314,7 @@ IDA VA: 0x4ACD50
 +0x04 + LENGTH_DVF_FILENAME :     OBJECT_NAME             [BYTE] * LENGTH_OBJECT_NAME
 
 if value == 0 or value == 2
-
     +0x04 + LENGTH_DVF_FILENAME + LENGTH_OBJECT_NAME :     ALT_PROFILE_PRESENT     [BYTE]
-    
     if ALT_PROFILE_PRESENT == 1
         +0x05 + LENGTH_DVF_FILENAME + LENGTH_OBJECT_NAME :                            LENGTH_DVF_FILENAME_2    [WORD]
         +0x07 + LENGTH_DVF_FILENAME + LENGTH_OBJECT_NAME :                            UNK_BUF_NAME             [BYTE] * LENGTH_DVF_FILENAME_2
@@ -574,7 +574,7 @@ v = 0x00001115 ; rd: 0x004A0970 ; ba: 0x004AD7AD ; so: 0x012C ; c_va: 0x0049A7D0
 v = 0x00001116 ; rd: 0x004A0970 ; ba: 0x004AD7E7 ; so: 0x012C ; c_va: 0x0049A7D0 ; v_va: 0x006534C0 ;
 ```
 
-# FXBK
+## FXBK
 
 Load FXs, Sounds, Exclamations files
 
@@ -629,7 +629,7 @@ struct Exclamations
 
 * XET%02d.dat, XPT%02d.dat, XCT%02d.dat stored in \Data\Sounds\Expressions
 
-# JUMP
+## JUMP
 
 ### General
 
@@ -708,7 +708,7 @@ struct Exclamations
 
 ### Example (Level_02.dvd)
 
-# LIFT
+## LIFT
 
 ### General
 
@@ -766,11 +766,11 @@ VA: 0x4E1920
 
 ### Example (Level_01.dvd)
 
-# MASK
+## MASK
 
 No information.
 
-# MAT
+## MAT
 
 Defines the material for an area?
 
@@ -825,15 +825,15 @@ else:
     +0x10 :     [Y, X]           [WORD] * NB_COORD
 ```
 
-# MISC
+## MISC
 
 No information.
 
-# MOVE
+## MOVE
 
 No information.
 
-# MSIC
+## MSIC
 
 ### General
 
@@ -907,11 +907,11 @@ Container:
     ]
 ```
 
-### PAT
+## PAT
 
 Patch?
 
-### SCRP
+## SCRP
 
 ..[[DVD_File_Format#Type_Signature|SCRP]] (script) entries in the [[DVD File Format]].
 Contains scripts for a level?
@@ -968,15 +968,15 @@ If first WORD is different of 0x02:
 * If we draw pink crosshair on those coordinate, they are near the boxer area.
 * Looks like those coordinate are here to “delimit” script execution
 
-# SGHT
+## SGHT
 
 No information.
 
-# SND
+## SND
 
 No information.
 
-# WAYS
+## WAYS
 
 ### General
 
