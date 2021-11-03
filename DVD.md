@@ -929,3 +929,11 @@ If first WORD is different of 0x02:
 * “Zone_Boxeur_Ko” means “boxer area”.
 * If we draw pink crosshair on those coordinate, they are near the boxer area.
 * Looks like those coordinate are here to “delimit” script execution
+
+# SGHT
+
+No information.
+
+# SND
+
+No information.
