@@ -287,3 +287,54 @@ end
 ```
 
 *  If ALT_PROFILE_PRESENT is set to TRUE, it will open an altprofile DVF file
+
+### Struct sub_58B8C0
+
+### if value == 0x01
+
+```
+if value == 0x01
+    +0x00:     UNK_WORD_00     [WORD]
+    +0x02:     UNK_WORD_01     [WORD]
+    +0x04:     HEIGHT          [WORD] // from top to bottom
+end
+```
+
+Computed info come from the associated DVF fileinfo [[DVF_File_Format#Object|DVF object info]]:
+
+```
+POINT_X = UNK_WORD_00 + UNKNOWN0 (FROM DVF)
+POINT_Y = UNK_WORD_01 + UNKNOWN1 (FROM DVF) + HEIGHT
+```
+
+### if value == 0x00
+
+```
+if value == 0x00
+    +0x00: PATHFINDER_INDEX [BYTE]
+    +0x01: UNK_WORD_01 [WORD] // Y TOP LEFT coordinate BOX ?
+    +0x03: UNK_WORD_02 [WORD] // X TOP LEFT coordinate BOX ?
+    +0x05: UNK_WORD_03 [WORD] // Y DOWN RIGHT coordinate BOX ?
+    +0x07: UNK_WORD_04 [WORD] // X TOP LEFT coordinate BOX ?
+    +0x09: PATHFINDER_ALTERNATE_INDEX [BYTE]
+    +0x0A: UNK_WORD_05 [WORD] // Y TOP LEFT coordinate BOX ?
+    +0x0C: UNK_WORD_06 [WORD] // X TOP LEFT coordinate BOX ?
+    +0x0E: UNK_WORD_07 [WORD] // Y DOWN RIGHT coordinate BOX ?
+    +0x10: UNK_WORD_08 [WORD] // X TOP LEFT coordinate BOX ?
+    +0x12: UNK_WORD_09 [WORD]
+    +0x14: UNK_WORD_10 [WORD]
+    +0x16: UNK_WORD_11 [WORD]
+    +0x18: UNK_WORD_12 [WORD]
+    +0x1A: UNK_WORD_13 [WORD]
+    +0x1C: UNK_BYTE_00 [BYTE]
+    +0x1D: UNK_BYTE_01 [BYTE]
+end
+```
+
+### if value == 0x02
+
+```
+if value == 0x02
+TODO
+end
+```
