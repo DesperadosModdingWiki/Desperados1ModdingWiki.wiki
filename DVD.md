@@ -367,3 +367,97 @@ end
 +0x00:     CLASSNAME             [BYTE] * LENGTH_CLASSNAME
 +0x00:     IGNORED_WORD          [WORD]
 ```
+
+### Type 0x0101
+
+* `DVElementActorNPC`
+* Read method virtual address: 0x0047EAA0
+* Second virtual method: 0x00438BA0
+
+```
++0x00:     Struct sub_58AFF0     [sizeof (Struct sub_58AFF0)] // value == 0x00
++0x00:     LENGTH_CLASSNAME      [WORD]
++0x00:     CLASSNAME             [BYTE] * LENGTH_CLASSNAME
++0x00:     UNK_DWORD_00          [DWORD]
++0x00:     UNK_WORD_00           [WORD]
++0x00:     UNK_BYTE_00           [BYTE]
++0x00:     UNK_BYTE_01           [BYTE]
++0x00:     UNK_WORD_01           [WORD]
++0x00:     UNK_WORD_02           [WORD]
+```
+
+### Type 0x0102
+
+* `DVElementActorNPC`
+* Read method virtual address: 0x0047EAA0
+* Second virtual method: 0x00406760
+
+```
++0x00:     Struct sub_58AFF0     [sizeof (Struct sub_58AFF0)] // value == 0x00
++0x00:     LENGTH_CLASSNAME      [WORD]
++0x00:     CLASSNAME             [BYTE] * LENGTH_CLASSNAME
++0x00:     UNK_WORD_00           [WORD]
++0x00:     UNK_BYTE_00           [BYTE]
++0x00:     UNK_BYTE_01           [BYTE]
++0x00:     UNK_WORD_01           [WORD]
++0x00:     UNK_WORD_02           [WORD]
+```
+
+### Type 0x0201
+
+* `DVElementActorHorse`
+* Read method virtual address: 0x00467DA0
+
+```
++0x00:     Struct sub_58AFF0     [sizeof (Struct sub_58AFF0)] // value == 0x00
++0x00:     LENGTH_CLASSNAME      [WORD]
++0x00:     CLASSNAME             [BYTE] * LENGTH_CLASSNAME
+```
+
+### Type 0x08000
+
+* `DVElementTarget`
+* Read method virtual address: 0x004A9110
+
+```
++0x00: Struct sub_492650        [sizeof (Struct sub_492650)]
++0x00:     UNK_WORD_00          [WORD]
++0x00:     UNK_WORD_01          [WORD]
++0x00:     UNK_WORD_02          [WORD]
++0x00:     UNK_WORD_03          [WORD]
++0x00:     UNK_WORD_04          [WORD]
++0x00:     UNK_DWORD_00         [DWORD]
++0x00:     LENGTH_CLASSNAME     [WORD]
++0x00:     CLASSNAME            [BYTE] * LENGTH_CLASSNAME
+```
+
+### Type 0x1001
+
+* `DVElementFX`
+* Read method virtual address: 0x00492650
+
+```
+0x00:     Struct sub_492650
+```
+
+### Example (Level_01.dvd)
+
+```
+type = 0x1001
+[+] name (DVF FileName) = Level01_Acrobate
+[+] name (Object Name) = Acrobate
+[+] val == 1: unk_word_00 = 0x0216
+[+] val == 1: unk_word_01 = 0x0189
+[+] val == 1: unk_word_02 = 0x0005
+```
+```
+[+] unk_word_00 = 0x0001
+[+] unk_word_01 = 0x0001
+[+] width = 0x001E
+[+] height = 0x0061
+[+] unk_dword_00 = 0x000000A0
+[+] unk_dword_01 = 0x00000078
+```
+
+* Y = 0x0216 + 0x000000A0 = 0x2B6
+* X = 0x0189 + 0x00000078 + 0x0005 = 0x206
