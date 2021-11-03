@@ -4,4 +4,4 @@ Welcome!
 
 ## CONTENTS
 
-### [File Formats]((https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
+### [File Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
