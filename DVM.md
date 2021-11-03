@@ -6,12 +6,15 @@ DVM file contains the map stored in R5G6B5 bzip2 compressed image
 
 ### File header
 
+```
 +0x00: WIDTH [WORD]
 +0x02: HEIGHT [WORD]
 +0x04: TYPE_COMPRESSION [DWORD]
 +0x08: LENGTH [DWORD]
 +0x0C: DATA_Z [BYTE] * LENGTH
-Data are compressed with bzip2
+```
+
+* Data are compressed with bzip2
 
 ### Type
 
