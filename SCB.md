@@ -1,76 +1,106 @@
-File List
-• .\Game\Data\Levels\Level_01.scb
-• .\Game\Data\Levels\Level_02.scb
-2.11. SBK 37OpenDeathValley Documentation, Release 1.0
-• .\Game\Data\Levels\Level_03.scb
-• .\Game\Data\Levels\Level_04.scb
-• .\Game\Data\Levels\Level_05.scb
-• .\Game\Data\Levels\Level_06.scb
-• .\Game\Data\Levels\Level_07.scb
-• .\Game\Data\Levels\Level_08.scb
-• .\Game\Data\Levels\Level_09.scb
-• .\Game\Data\Levels\Level_10.scb
-• .\Game\Data\Levels\Level_11.scb
-• .\Game\Data\Levels\Level_12.scb
-• .\Game\Data\Levels\Level_13.scb
-• .\Game\Data\Levels\Level_14.scb
-• .\Game\Data\Levels\Level_15.scb
-• .\Game\Data\Levels\Level_16.scb
-• .\Game\Data\Levels\Level_17.scb
-• .\Game\Data\Levels\Level_18.scb
-• .\Game\Data\Levels\Level_19.scb
-• .\Game\Data\Levels\Level_20.scb
-• .\Game\Data\Levels\Level_21.scb
-• .\Game\Data\Levels\Level_22.scb
-• .\Game\Data\Levels\Level_23.scb
-• .\Game\Data\Levels\Level_24.scb
-• .\Game\Data\Levels\Level_25.scb
-Specifications
+# File List
+
+* .\Game\Data\Levels\Level_01.scb
+* .\Game\Data\Levels\Level_02.scb
+* .\Game\Data\Levels\Level_03.scb
+* .\Game\Data\Levels\Level_04.scb
+* .\Game\Data\Levels\Level_05.scb
+* .\Game\Data\Levels\Level_06.scb
+* .\Game\Data\Levels\Level_07.scb
+* .\Game\Data\Levels\Level_08.scb
+* .\Game\Data\Levels\Level_09.scb
+* .\Game\Data\Levels\Level_10.scb
+* .\Game\Data\Levels\Level_11.scb
+* .\Game\Data\Levels\Level_12.scb
+* .\Game\Data\Levels\Level_13.scb
+* .\Game\Data\Levels\Level_14.scb
+* .\Game\Data\Levels\Level_15.scb
+* .\Game\Data\Levels\Level_16.scb
+* .\Game\Data\Levels\Level_17.scb
+* .\Game\Data\Levels\Level_18.scb
+* .\Game\Data\Levels\Level_19.scb
+* .\Game\Data\Levels\Level_20.scb
+* .\Game\Data\Levels\Level_21.scb
+* .\Game\Data\Levels\Level_22.scb
+* .\Game\Data\Levels\Level_23.scb
+* .\Game\Data\Levels\Level_24.scb
+* .\Game\Data\Levels\Level_25.scb
+
+# Specifications
+
+```
 struct file_header
-for (file_header.nbOfClasses) {
-struct class_header
-for (class_header.nboffunctions {
-struct function_header
+    for (file_header.nbOfClasses) {
+        struct class_header
+    for (class_header.nboffunctions {
+        struct function_header
+    }
+    data bytecode
 }
-data bytecode
-}
+```
+
 sscanf format for parsing all header.
-File Header
+
+## File Header
+
+```
 "version %f, debug %d\n"
 "nbOfClasses %d\n"
-38 Chapter 2. Game DataOpenDeathValley Documentation, Release 1.0
-• Version must be 1.0
-• debug are set to 0 (FALSE)
-Class Header
+```
+
+* Version must be 1.0
+* debug are set to 0 (FALSE)
+
+## Class Header
+
+```
 "fileName %1023s , className %1023s\n"
 "nbOfVariables %d, sizeOfVariables %d\n"
 "nbOfFunctions %d\n"
 // Here we have all the functions header
 "nbOfQuads %d\n"
 // Here we have all the bytecode of every function belonging to the class
-Function Header
+```
+
+## Function Header
+
+```
 "functionName %1023s , address %d, nbOfParams %d, sizeOfRetVal %d, sizeOfParams %d\n"
 "functionParameters\n"
 "\n"
 " sizeOfVolatile %d, sizeOfTempor %d\n"
-ByteCode
+```
+
+## ByteCode
+
 In the game they call that “quad”.
+
 bytecode in file are stored in this way:
+```
 + 0x00: OPCODE [BYTE]
 + 0x01: OPERANDS [QWORD]
 + 0x09: PADDING [BYTE]
-Virtual Machine
+```
+
+# Virtual Machine
+
 IDA func: sub_618050
-Operand flag
-• 0x0000: UNKNOW ?
-• 0x4000: CLASS ATTRIBUTES (class_var)
-• 0x8000: VOLATILE VARIABLE (vol_var)
-• 0xC000: TEMPORARY VARIABLE (temp_var)
-ByteCode
-Warning: /!bytecode in game memory are not stored in the same way as in the file /!
-2.12. SCB 39OpenDeathValley Documentation, Release 1.0
+
+## Operand flag
+* 0x0000: UNKNOW ?
+* 0x4000: CLASS ATTRIBUTES (class_var)
+* 0x8000: VOLATILE VARIABLE (vol_var)
+* 0xC000: TEMPORARY VARIABLE (temp_var)
+
+## ByteCode
+
+`Warning: /!bytecode in game memory are not stored in the same way as in the file /!`
+
+```
 + 0x00: OPCODE [DWORD]
 + 0x04: OPERANDS [QWORD]
+```
+
 Opcode
 Max Opcode: 0x2C (44)
 0x00
