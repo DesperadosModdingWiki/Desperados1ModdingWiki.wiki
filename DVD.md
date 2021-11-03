@@ -338,3 +338,20 @@ if value == 0x02
 TODO
 end
 ```
+
+### Type 0x0001 || 0x0002 ||0x0004 || 0x0005 || 0x0006
+
+* Read method virtual address: 0x0048A7C0
+
+```
++0x00:     Struct sub_58AFF0     [sizeof (Struct sub_58AFF0)] // value == 0x00
++0x00:     UNK_WORD_00           [WORD]
++0x00:     UNK_WORD_01           [WORD]
+```
+
+* 0x0001: John Cooper
+* 0x0002: Doc Mc Coy
+* 0x0003: Sam
+* 0x0004: Kate O'Hara
+* 0x0005: Pablo Sanchez
+* 0x0006: Mia Jung
