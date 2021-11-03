@@ -1,5 +1,6 @@
 # Research
 
+* [Desperados modding research thread](https://forums.revora.net/topic/106804-desperados-modding-research/)
 * [OpenDeathValley docs](https://github.com/OpenDeathValley/docs): The original ODV documentation on which this wiki is based
 
 # Tools
