@@ -20,9 +20,9 @@ Data are compressed with bzip2
 
 ### Convertion
 
-red = (color >> 11 << 8) / 32
-green = (((color >> 5) & 0x3F) << 8) / 64
-blue = ((color & 0x1F) << 8) / 32
+* red = (color >> 11 << 8) / 32
+* green = (((color >> 5) & 0x3F) << 8) / 64
+* blue = ((color & 0x1F) << 8) / 32
 
 ### Example (Level_01.dvm)
 
