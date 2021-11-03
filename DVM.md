@@ -1,31 +1,33 @@
 # General
 
-DVM file contains the map stored in R5G6B5 bzip2 compressed image
+DVM file contains the map stored in RGB565 bzip2-compressed image
 
 # Specifications
 
 ## File header
 
 ```
-+0x00: WIDTH [WORD]
-+0x02: HEIGHT [WORD]
-+0x04: TYPE_COMPRESSION [DWORD]
-+0x08: LENGTH [DWORD]
-+0x0C: DATA_Z [BYTE] * LENGTH
++0x00:     WIDTH                [WORD]
++0x02:     HEIGHT               [WORD]
++0x04:     TYPE_COMPRESSION     [DWORD]
++0x08:     LENGTH               [DWORD]
++0x0C:     DATA_Z               [BYTE] * LENGTH
 ```
 
 * Data are compressed with `bzip2`
 
 ## Type
 
-* 0x01: zlib compression, R5G6B5
-* 0x02: bz2 compression, R5G6B5
+* 0x01: zlib compression, RGB565
+* 0x02: bz2 compression, RGB565
 
 ## Convertion
 
-* red = (color >> 11 << 8) / 32
-* green = (((color >> 5) & 0x3F) << 8) / 64
-* blue = ((color & 0x1F) << 8) / 32
+```
+red = (color >> 11 << 8) / 32
+green = (((color >> 5) & 0x3F) << 8) / 64
+blue = ((color & 0x1F) << 8) / 32
+```
 
 ## Example (Level_01.dvm)
 
