@@ -1,1 +1,12 @@
-Placeholder
+* [CPG](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/CPG)
+* [DVD](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/DVD)
+* [DVF](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/DVF)
+* [DVM](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/DVM)
+* [FNT](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/FNT)
+* [FXG](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/FXG)
+* [LOG](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/LOG)
+* [MAP](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/MAP)
+* [PAK](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/PAK)
+* [RES](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/RES)
+* [SBK](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/SBK)
+* [SCB](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/SCB)
