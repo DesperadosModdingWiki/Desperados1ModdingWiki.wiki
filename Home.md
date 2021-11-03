@@ -1,7 +1,7 @@
-# DESPERADOS: WANTED DEAD OR ALIVE MODDING WIKI
+# Desperados: Wanted Dead or Alive Modding Wiki
 
 Welcome!
 
-## CONTENTS
+## Contents
 
 ### [File Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
