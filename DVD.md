@@ -214,3 +214,76 @@ The file is then followed by:
 ```
 
 * Index can be found in `Texts.res`
+
+# ELEM
+
+### General
+
+...
+IDA VA: 0x4ACD50
+
+### Specifications
+
+### File Header
+
+```
++0x00:     VERSION      [DWORD]
++0x04:     NB_ELEME     [WORD]
+```
+
+* `VERSION` must be equal to 0x1C
+
+### Type Object
+
+`WARNING: These values are just guesses!`
+* 0x00: Character
+* 0x01: Environment object (river, smoke, ...)
+* 0x02: Object (Accessories, ...)
+
+### Elem Header
+
+```
++0x00:     TYPE     [WORD]
+```
+
+### Struct sub_492650
+
+```
++0x00:     Struct DVFRelation     [sizeof (Struct DVFRelation)] // value = 0x1
++0x00:     Struct sub_58B8C0      [sizeof (Struct sub_58B8C0)] // value = 0x1
++0x00:     UNK_BYTE_00            [BYTE] // Related to Y coordinate
++0x00:     UNK_BYTE_01            [BYTE] // Related to X coordinate
++0x00:     UNK_BYTE_02            [BYTE] // Related to X coordinate
+```
+
+### Struct sub_58AFF0
+
+```
++0x00:     Struct DVFRelation     [sizeof (Struct DVFRelation)]
++0x00:     Struct sub_58B8C0      [sizeof (Struct sub_58B8C0)]
+```
+
+### Struct DVFRelation
+
+* Information for relationship with DVF file
+
+```
++0x01                       :     LENGTH_DVF_FILENAME     [WORD]
++0x02                       :     DVF_FILENAME            [BYTE] * LENGTH_DVF_FILENAME
++0x02 + LENGTH_DVF_FILENAME :     LENGTH_OBJECT_NAME      [WORD]
++0x04 + LENGTH_DVF_FILENAME :     OBJECT_NAME             [BYTE] * LENGTH_OBJECT_NAME
+
+if value == 0 or value == 2
+
+    +0x04 + LENGTH_DVF_FILENAME + LENGTH_OBJECT_NAME :     ALT_PROFILE_PRESENT     [BYTE]
+    
+    if ALT_PROFILE_PRESENT == 1
+        +0x05 + LENGTH_DVF_FILENAME + LENGTH_OBJECT_NAME :                            LENGTH_DVF_FILENAME_2    [WORD]
+        +0x07 + LENGTH_DVF_FILENAME + LENGTH_OBJECT_NAME :                            UNK_BUF_NAME             [BYTE] * LENGTH_DVF_FILENAME_2
+        +0x07 + LENGTH_DVF_FILENAME + LENGTH_OBJECT_NAME + LENGTH_DVF_FILENAME_2:     LENGTH_OBJECT_NAME_2     [WORD]
+        +0x09 + LENGTH_DVF_FILENAME + LENGTH_OBJECT_NAME :                            UNK_2_BUF_NAME           [BYTE] * LENGTH_OBJECT_NAME_2
+    end
+end
+```
+
+*  If ALT_PROFILE_PRESENT is set to TRUE, it will open an altprofile DVF file
