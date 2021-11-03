@@ -535,3 +535,58 @@ v = 0x00001114 ; rd: 0x004A0970 ; ba: 0x004AD773 ; so: 0x012C ; c_va: 0x0049A7D0
 v = 0x00001115 ; rd: 0x004A0970 ; ba: 0x004AD7AD ; so: 0x012C ; c_va: 0x0049A7D0 ; v_va: 0x006534C0 ;
 v = 0x00001116 ; rd: 0x004A0970 ; ba: 0x004AD7E7 ; so: 0x012C ; c_va: 0x0049A7D0 ; v_va: 0x006534C0 ;
 ```
+
+# FXBK
+
+Load FXs, Sounds, Exclamations files
+
+* VA: 0x57FF70
+
+### Specifications
+
+```
+struct file_header
+struct FXs
+struct Sounds
+struct Exclamations
+```
+
+### File Header
+
+```
++0x00:     VERSION     [DWORD]
+```
+
+* `VERSION` must be equal to 0x03.
+* It’s followed by a list of FXs, Sounds and Exclamations to load
+
+### struct FXs
+
+```
++0x00:     NB_FXS     [WORD]
++0x02:     ID_FXS     [WORD] * NB_FXS
+```
+
+* ID is an entry in file `.\Data\Sounds\desperados.fxg`.
+
+### struct Sounds
+
+```
++0x00:     NB_SOUNDS     [DWORD]
++0x04:     ID_SOUND      [DWORD] * NB_SOUNDS
+```
+
+* ID is an entry in file `.\Data\Sounds\desperados.sbk`
+
+### struct Exclamations
+
+```
++0x00:     NB_XET     [WORD]
++0x02:     ID_XET     [WORD] * NB_XET
++0xXX:     NB_XCT     [WORD]
++0xXX:     ID_XCT     [WORD] * NB_XCT
++0xXX:     NB_XPT     [WORD]
++0xXX:     ID_XPT     [WORD] * NB_XPT
+```
+
+* XET%02d.dat, XPT%02d.dat, XCT%02d.dat stored in \Data\Sounds\Expressions
