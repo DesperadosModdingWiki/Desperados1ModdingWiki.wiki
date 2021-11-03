@@ -355,3 +355,15 @@ end
 * 0x0004: Kate O'Hara
 * 0x0005: Pablo Sanchez
 * 0x0006: Mia Jung
+
+### Type 0x0007 || 0x0210 || 0x0211 || 0x0212 || 0x0213 ||0x0214 || 0x0215
+
+* `DVElementActorAnimal`
+* Read method virtual address: 0x00463E30
+
+```
++0x00:     Struct sub_58AFF0     [sizeof (Struct sub_58AFF0)] // value == 0x00
++0x00:     LENGTH_CLASSNAME      [WORD]
++0x00:     CLASSNAME             [BYTE] * LENGTH_CLASSNAME
++0x00:     IGNORED_WORD          [WORD]
+```
