@@ -5,6 +5,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Attendre                                 |                                          |
 | Attente                                  |                                          |
 | Apres                                    |                                          |
+| avec robe                                |                                          |
 | Avant                                    |                                          |
 | Bar Queue Vol An Te                      |                                          |
 | Barque                                   |                                          |
@@ -83,6 +84,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | sac                                      |                                          |
 | Sam a rate le train                      |                                          |
 | Sanchez a rate le train                  |                                          |
+| sans robe                                |                                          |
 | Sarbacanne Mia                           |                                          |
 | Se relever                               |                                          |
 | Sous terre                               |                                          |
