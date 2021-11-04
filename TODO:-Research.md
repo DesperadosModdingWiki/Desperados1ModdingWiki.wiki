@@ -1,3 +1,7 @@
+# Files
+
+* What is SpriteBank.tmp?
+
 # Shaders
 
 * What does 'blit' mean?
