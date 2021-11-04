@@ -137,11 +137,9 @@ for (DatFileHeader.entry_count) {
 }
 ```
 
-## struct DatFileHeader
-
 ```c
-0x00  u16  format_version  2
-0x02  u16  entry_count     2
+0x00  uint16_t  format_version  2
+0x02  unt16_t   entry_count     2
 ```
 
 * `format_version` must be 0x0004
@@ -149,27 +147,27 @@ for (DatFileHeader.entry_count) {
 ## struct DatCharacter
 
 ```c
-0x00  i32  id           1
-0x04  str  name        16
-0x14  u8   unknown_0    1
-0x15  u8   courage      1
-0x16  u8   iq           1
-0x17  u8   unknown_1    1
-0x18  u8   unknown_2    1
-0x19  u8   unknown_3    1
-0x1a  u8   accuracy     1
-0x1b  i8   unknown_4    1
-0x1c  i8   unknown_5    1
-0x1d  i8   unknown_6    1
-0x1e  i8   unknown_7    1
-0x1f  i8   unknown_8    1
-0x20  i8   unknown_9    1
-0x21  u8   unknown_10   1
-0x22  u8   unknown_11   1
-0x23  u8   unknown_12   1
-0x24  u8   unknown_13   1
-0x25  u8   unknown_14   1
-0x26  u8   unknown_15   1
-0x27  u8   unknown_16   1
+0x00  int32_t   id           1
+0x04  char[]    name        16
+0x14  uint8_t   unknown_0    1
+0x15  uint8_t   courage      1
+0x16  uint8_t   iq           1
+0x17  uint8_t   unknown_1    1
+0x18  uint8_t   unknown_2    1
+0x19  uint8_t   unknown_3    1
+0x1a  uint8_t   accuracy     1
+0x1b  int8_t    unknown_4    1
+0x1c  int8_t    unknown_5    1
+0x1d  int8_t    unknown_6    1
+0x1e  int8_t    unknown_7    1
+0x1f  int8_t    unknown_8    1
+0x20  int8_t    unknown_9    1
+0x21  uint8_t   unknown_10   1
+0x22  uint8_t   unknown_11   1
+0x23  uint8_t   unknown_12   1
+0x24  uint8_t   unknown_13   1
+0x25  uint8_t   unknown_14   1
+0x26  uint8_t   unknown_15   1
+0x27  uint8_t   unknown_16   1
 0x28  uint8_t   unknown_17   1
 ```
