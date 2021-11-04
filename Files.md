@@ -156,4 +156,6 @@
 * Data\characters\waitres.dvf
 * Data\characters\woman 02.dvf
 * Data\characters\zombie.dvf
-
+* Data\cinematics\credits.ogv (NOTE: .bik in older versions)
+* Data\cinematics\infogrames.ogv (NOTE: .bik in older versions)
+* Data\cinematics\spellbound.ogv (NOTE: .bik in older versions)
