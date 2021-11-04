@@ -178,3 +178,5 @@
 * Data\interface\fonts\tips.fnt
 * Data\interface\fonts\title.fnt
 * Data\interface\fonts\tooltips.fnt
+* Data\interface\maps\louisiana.map
+* Data\interface\maps\new mexico.map
