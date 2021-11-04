@@ -9,12 +9,17 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Bar Queue Vol An Te                      |                                          |
 | Barque                                   |                                          |
 | Bidon                                    |                                          |
+| bulles                                   |                                          |
 | Cassos                                   |                                          |
 | Challoupe                                |                                          |
 | chariot                                  |                                          |
 | cible                                    |                                          |
 | Cloche                                   |                                          |
 | coffre                                   |                                          |
+| coffre_ferme                             |                                          |
+| coffre_ouvert                            |                                          |
+| Corbeau                                  |                                          |
+| coule                                    |                                          |
 | Cooper a rate le train                   |                                          |
 | Copine                                   |                                          |
 | corde                                    |                                          |
@@ -46,9 +51,6 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | interieur                                |                                          |
 | JariveAFaireLeGrandEcartSansPeterMonFut  |                                          |
 | jette                                    |                                          |
-| L02 - Corbeau                            |                                          |
-| Level 01 - cible                         |                                          |
-| Level 01 - sac                           |                                          |
 | levier                                   |                                          |
 | libere                                   |                                          |
 | locoroues                                |                                          |
@@ -71,6 +73,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Renfort                                  |                                          |
 | Roue                                     |                                          |
 | Sac                                      |                                          |
+| sac                                      |                                          |
 | Sam a rate le train                      |                                          |
 | Sanchez a rate le train                  |                                          |
 | Sarbacanne Mia                           |                                          |
