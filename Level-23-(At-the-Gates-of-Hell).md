@@ -7,6 +7,13 @@
   
 </details>
 
+# Summary
+
+|                |           |
+|----------------|-----------|
+| **Map Width**  | 2432      |
+| **Map Height** | 1856      |
+
 # General
 
 No information.
