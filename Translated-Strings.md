@@ -8,6 +8,8 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Avant                                    |                                          |
 | Bar Queue Vol An Te                      |                                          |
 | Barque                                   |                                          |
+| bateau                                   |                                          |
+| bateau pendant                           |                                          |
 | Bidon                                    |                                          |
 | bulles                                   |                                          |
 | Cassos                                   |                                          |
@@ -19,6 +21,9 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | coffre_ferme                             |                                          |
 | coffre_ouvert                            |                                          |
 | Corbeau                                  |                                          |
+| Corde                                    |                                          |
+| Corde pendant                            |                                          |
+| Corde Avant                              |                                          |
 | coule                                    |                                          |
 | Cooper a rate le train                   |                                          |
 | Copine                                   |                                          |
@@ -30,8 +35,10 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | creation                                 |                                          |
 | demonio                                  |                                          |
 | Discuter avec Sam                        |                                          |
+| Drapeau                                  |                                          |
 | editeur                                  |                                          |
 | eh ben ca devrait le faire               |                                          |
+| Embrasser Cooper                         |                                          |
 | Eolienne                                 |                                          |
 | explo apres                              |                                          |
 | explo Avant                              |                                          |
@@ -77,6 +84,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Sam a rate le train                      |                                          |
 | Sanchez a rate le train                  |                                          |
 | Sarbacanne Mia                           |                                          |
+| Se relever                               |                                          |
 | Sous terre                               |                                          |
 | telegraphe                               |                                          |
 | theora                                   |                                          |
