@@ -198,23 +198,43 @@ for (DatFileHeader.entry_count) {
 
 ## Lopez
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/lopex_x2.png)
+
 ## Cowboy1
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/cowboy1_x2.png)
 
 ## Cowboy2
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/cowboy2_x2.png)
+
 ## Sherif
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/sheriff.png)
 
 ## Cowboy3
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/cowboy3_x2.png)
+
 ## Pedro1
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/pedro1_x2.png)
 
 ## Garcia1
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/garcia1_x2.png)
+
 ## Pedro2
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/pedro2_x2.png)
 
 ## Pedro3
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/pedro3_x2.png)
+
 ## Pedro4
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/pedro4_x2.png)
 
 ## Soldat1
 
@@ -224,23 +244,39 @@ for (DatFileHeader.entry_count) {
 
 ## Garcia2
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/garcia2_x2.png)
+
 ## Garde2
 
 ## Desperado1
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/desperado1_x2.png)
+
 ## Cowboy4
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/cowboy4_x2.png)
 
 ## Lino
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/lino_x2.png)
+
 ## Desperado2
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/desperado2_x2.png)
 
 ## Desperado3
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/desperado3_x2.png)
+
 ## Desperado4
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/desperado4_x2.png)
 
 ## Demonio
 
-## Courge <= 5
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/demonio_x2.png)
+
+## Courage <= 5
 
 ## IQ 100
 
@@ -250,15 +286,23 @@ for (DatFileHeader.entry_count) {
 
 ## Carlos
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/carlos_x2.png)
+
 ## Lopez2
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/lopez_x2.png)
+
 ## Carlos
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/carlos_x2.png)
 
 ## Grosdebile
 
 ## Schwarzenegger
 
 ## Sanchez NPC
+
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/sanchez_npc_x2.png)
 
 ## BigBill Peureux
 
