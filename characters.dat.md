@@ -151,7 +151,7 @@ for (DatFileHeader.entry_count) {
 ```c
 0x00   int32_t   id            4
 0x04   char[]    name         16
-0x14   ?         unknown_0     1
+0x14   uint8_t   hp            1
 0x15   uint8_t   courage       1
 0x16   uint8_t   iq            1
 0x17   ?         unknown_1     1
