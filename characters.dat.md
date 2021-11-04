@@ -127,3 +127,25 @@
 # General
 
 No information.
+
+# Specification
+
+```
+struct DatFileHeader
+for (DatFileHeader.entry_count) {
+    struct Character
+}
+```
+
+## struct DatFileHeader
+
+```
+0x00  u16  format_version
+0x02  u16  entry_count
+```
+
+## struct Character
+
+```
+
+```
