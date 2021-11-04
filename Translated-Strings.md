@@ -1,1 +1,47 @@
-List strings translated from French here.
+NOTE: Some of these strings may not be actual French. All _potentially_ French strings are listed.
+
+| String                                   | Translation                              |
+|------------------------------------------|------------------------------------------|
+| Bidon                                    |                                          |
+| Cassos                                   |                                          |
+| Challoupe                                |                                          |
+| coffre                                   |                                          |
+| Cooper a rate le train                   |                                          |
+| Copine                                   |                                          |
+| corde                                    |                                          |
+| Cour                                     |                                          |
+| Couteau                                  |                                          |
+| Discuter avec Sam                        |                                          |
+| editeur                                  |                                          |
+| eh ben ca devrait le faire               |                                          |
+| Eolienne                                 |                                          |
+| Fermer la porte                          |                                          |
+| Fumee                                    |                                          |
+| Fusil Sanchez                            |                                          |
+| garde                                    |                                          |
+| grille                                   |                                          |
+| Grotte                                   |                                          |
+| JariveAFaireLeGrandEcartSansPeterMonFut  |                                          |
+| levier                                   |                                          |
+| Maison                                   |                                          |
+| manteau                                  |                                          |
+| Jongleur                                 |                                          |
+| Mia a ratee le train                     |                                          |
+| ombre                                    |                                          |
+| ordre                                    |                                          |
+| ouverture                                |                                          |
+| Parler avec Cooper                       |                                          |
+| Pistolet Kate                            |                                          |
+| Riviere                                  |                                          |
+| Renfort                                  |                                          |
+| Sam a rate le train                      |                                          |
+| Sanchez a rate le train                  |                                          |
+| Sarbacanne Mia                           |                                          |
+| Sous terre                               |                                          |
+| telegraphe                               |                                          |
+| theora                                   |                                          |
+| tous les ennemis doivent                 |                                          |
+| tre morts                                |                                          |
+| tuer                                     |                                          |
+| vigile                                   |                                          |
+| vorbis                                   |                                          |
