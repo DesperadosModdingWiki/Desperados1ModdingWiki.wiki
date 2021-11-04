@@ -149,7 +149,7 @@ for (DatFileHeader.entry_count) {
 ## struct DatCharacter
 
 ```c
-0x00   int32_t   id            1
+0x00   int32_t   id            4
 0x04   char[]    name         16
 0x14   uint8_t   unknown_0     1
 0x15   uint8_t   courage       1
