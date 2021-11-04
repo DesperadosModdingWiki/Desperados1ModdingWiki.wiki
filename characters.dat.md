@@ -133,19 +133,41 @@ No information.
 ```
 struct DatFileHeader
 for (DatFileHeader.entry_count) {
-    struct Character
+    struct DatCharacter
 }
 ```
 
 ## struct DatFileHeader
 
 ```
-0x00  u16  format_version
-0x02  u16  entry_count
+0x00  u16  format_version  2
+0x02  u16  entry_count     2
 ```
 
-## struct Character
+## struct DatCharacter
 
 ```
-
+0x00  i32  id           1
+0x04  str  name        16
+0x14  u8   unknown_0    1
+0x15  u8   courage      1
+0x16  u8   iq           1
+0x17  u8   unknown_1    1
+0x18  u8   unknown_2    1
+0x19  u8   unknown_3    1
+0x1a  u8   accuracy     1
+0x1b  u8   unknown_4    1
+0x1c  u8   unknown_5    1
+0x1d  i8   unknown_6    1
+0x1e  u8   unknown_7    1
+0x1f  u8   unknown_8    1
+0x20  u8   unknown_9    1
+0x21  u8   unknown_10   1
+0x22  u8   unknown_11   1
+0x23  u8   unknown_12   1
+0x24  u8   unknown_13   1
+0x25  u8   unknown_14   1
+0x26  u8   unknown_15   1
+0x27  u8   unknown_16   1
+0x28  u8   unknown_17   1
 ```
