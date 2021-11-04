@@ -7,9 +7,12 @@
   
 </details>
 
-| Map Width  | Map Height|
+# Summary
+
+| <!-- -->   | <!-- -->  |
 |------------|-----------|
-| 1024       | 960       |
+| Map Width  | 1024      |
+| Map Height | 960       |
 
 # General
 
