@@ -56,3 +56,104 @@
 * Data\animations\level25.dvf
 * Data\animations\tie soldier.dvf
 * Data\animations\zombie.dvf
+* Data\characters\accessories.dvf
+* Data\characters\banker.dvf
+* Data\characters\big bill.dvf
+* Data\characters\black carrier.dvf
+* Data\characters\black child.dvf
+* Data\characters\black coalminer.dvf
+* Data\characters\black working man.dvf
+* Data\characters\boxer.dvf
+* Data\characters\carlos.dvf
+* Data\characters\child.dvf
+* Data\characters\clayton.dvf
+* Data\characters\cleaner.dvf
+* Data\characters\cooper 200a.dvf
+* Data\characters\cooper 200b.dvf
+* Data\characters\cooper.dvf
+* Data\characters\cow.dvf
+* Data\characters\cowboy civilian.dvf
+* Data\characters\cowboy1.dvf
+* Data\characters\cowboy2.dvf
+* Data\characters\cowboy3.dvf
+* Data\characters\cowboy4.dvf
+* Data\characters\crocodile.dvf
+* Data\characters\crow ground.dvf
+* Data\characters\demonio.dvf
+* Data\characters\desperado1.dvf
+* Data\characters\desperado2.dvf
+* Data\characters\desperado3.dvf
+* Data\characters\desperado4.dvf
+* Data\characters\DesperadosDVF/
+* Data\characters\doc 3.dvf
+* Data\characters\doc alternative.dvf
+* Data\characters\doc.dvf
+* Data\characters\dog.dvf
+* Data\characters\donkey 01.dvf
+* Data\characters\dvf.class
+* Data\characters\el diablo.dvf
+* Data\characters\fat lady 02.dvf
+* Data\characters\garcia1.dvf
+* Data\characters\garcia2.dvf
+* Data\characters\gold bag.dvf
+* Data\characters\gold prospector.dvf
+* Data\characters\grandfather.dvf
+* Data\characters\hen.dvf
+* Data\characters\horse black.dvf
+* Data\characters\horse brown.dvf
+* Data\characters\horse carlos.dvf
+* Data\characters\horse white.dvf
+* Data\characters\indian.dvf
+* Data\characters\jackson 200a.dvf
+* Data\characters\jackson 200b.dvf
+* Data\characters\jackson.dvf
+* Data\characters\kate.dvf
+* Data\characters\kate02.dvf
+* Data\characters\kate03.dvf
+* Data\characters\kate04.dvf
+* Data\characters\kate05.dvf
+* Data\characters\"ladys companion.dvf"
+* Data\characters\lino.dvf
+* Data\characters\lopez.dvf
+* Data\characters\lopez2.dvf
+* Data\characters\mama black.dvf
+* Data\characters\melissa clayton.dvf
+* Data\characters\mexican boy.dvf
+* Data\characters\mexican girl.dvf
+* Data\characters\mia jung.dvf
+* Data\characters\"mias father.dvf"
+* Data\characters\mr leone.dvf
+* Data\characters\officer1.dvf
+* Data\characters\officer2.dvf
+* Data\characters\officer3.dvf
+* Data\characters\pedro1.dvf
+* Data\characters\pedro2.dvf
+* Data\characters\pedro3.dvf
+* Data\characters\pedro4.dvf
+* Data\characters\pig.dvf
+* Data\characters\presenter.dvf
+* Data\characters\priest.dvf
+* Data\characters\rail worker.dvf
+* Data\characters\rich boy.dvf
+* Data\characters\rich woman.dvf
+* Data\characters\salesman.dvf
+* Data\characters\sam civilian.dvf
+* Data\characters\sam.dvf
+* Data\characters\sanchez npc.dvf
+* Data\characters\sanchez.dvf
+* Data\characters\sanchez02.dvf
+* Data\characters\sanchez03.dvf
+* Data\characters\sheriff.dvf
+* Data\characters\soldier1.dvf
+* Data\characters\soldier2.dvf
+* Data\characters\soldier3.dvf
+* Data\characters\stimulating person 02.dvf
+* Data\characters\stimulatingperson02.dvf
+* Data\characters\storekeeper girl.dvf
+* Data\characters\tie sheriff.dvf
+* Data\characters\tie soldier.dvf
+* Data\characters\traveller girl.dvf
+* Data\characters\visualize.py
+* Data\characters\waitres.dvf
+* Data\characters\woman 02.dvf
+* Data\characters\zombie.dvf
