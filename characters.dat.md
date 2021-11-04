@@ -138,8 +138,8 @@ for (DatFileHeader.entry_count) {
 ```
 
 ```c
-0x00  uint16_t  format_version  2
-0x02  unt16_t   entry_count     2
+0x00   uint16_t   format_version   2
+0x02   unt16_t    entry_count      2
 ```
 
 * `format_version` must be 0x0004
