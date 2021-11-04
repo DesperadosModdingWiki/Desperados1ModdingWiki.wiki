@@ -153,7 +153,6 @@
 * Data\characters\tie sheriff.dvf
 * Data\characters\tie soldier.dvf
 * Data\characters\traveller girl.dvf
-* Data\characters\visualize.py
 * Data\characters\waitres.dvf
 * Data\characters\woman 02.dvf
 * Data\characters\zombie.dvf
