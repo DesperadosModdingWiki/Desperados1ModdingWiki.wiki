@@ -148,3 +148,5 @@ for (DatFileHeader.entry_count) {
 0x31   ?          _unknown_31         1
 0x32   ?          _unknown_32         1
 ```
+
+* Which field defines the rate of fire?
