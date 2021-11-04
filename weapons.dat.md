@@ -94,7 +94,7 @@
 
 # General
 
-This file contains 51-byte entries that contain the properties of weapons.
+This file contains 51-byte entries that define the properties of weapons.
 
 # Specification
 
