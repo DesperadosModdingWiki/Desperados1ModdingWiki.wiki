@@ -298,6 +298,8 @@ for (DatFileHeader.entry_count) {
 
 ## Grosdebile
 
+* Meaning: "Big Moron", apparently
+
 ## Schwarzenegger
 
 ## Sanchez NPC
