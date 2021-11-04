@@ -174,7 +174,7 @@ for (DatFileHeader.entry_count) {
 0x28   ?         _unknown_28   1
 ```
 
-* `_unknown_1b` looks like some kind of ID. It is `-1` for characters that don't actually appear in the game (except for `Schwarzenegger`), unique for everyone else. Maybe voice ID?
+* `_unknown_1b` looks like some kind of ID. It is `-1` for characters that don't actually appear in the game (except for `Schwarzenegger`), unique for everyone else. Maybe voice ID? Or sprite ID?
 * `_unknown_1c`, `_unknown_1e`, `_unknown_1f` and `unknown_20` seem to be unused - `-1` for unused characters, `0` for everyone else.
 * `_unknown_21`-`_unknown_28` could be related to AI shooting because they are `0` for unused characters, playable characters, `Sherif`, `Demonio`, `Sanchez NPC` and `el diablo`.
 * `_unknown_18` seems to decrease as enemy difficulty level increases.
