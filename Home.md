@@ -4,6 +4,8 @@ Welcome!
 
 ## Contents
 
+* ### [Characters](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Characters)
 * ### [Files](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Files)
 * ### [File Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
 * ### [Related Work](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Related-Work)
+* ### [Weapons](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Weapons)
