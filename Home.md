@@ -9,3 +9,7 @@ Welcome!
 * ### [File Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
 * ### [Related Work](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Related-Work)
 * ### [Weapons](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Weapons)
+
+## TODO
+
+* ### [TODO: Research](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/TODO:-Research)
