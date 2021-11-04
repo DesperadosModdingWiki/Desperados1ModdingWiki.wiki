@@ -120,8 +120,8 @@ for (DatFileHeader.entry_count) {
 0x00   int32_t    id                 4
 0x04   char[]     name              16
 0x14   uint16_t   range              2
-0x16   uint8_t    unknown_1          1
-0x17   uint8_t    unknown_2          1
+0x16   ?          unknown_1          1
+0x17   ?          unknown_2          1
 0x18   uint16_t   ammo_count         2
 0x1a   uint16_t   projectile_count   2
 0x1c   ?          unknown_3          1
