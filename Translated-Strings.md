@@ -11,6 +11,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | corde                                    |                                          |
 | Cour                                     |                                          |
 | Couteau                                  |                                          |
+| demonio                                  |                                          |
 | Discuter avec Sam                        |                                          |
 | editeur                                  |                                          |
 | eh ben ca devrait le faire               |                                          |
