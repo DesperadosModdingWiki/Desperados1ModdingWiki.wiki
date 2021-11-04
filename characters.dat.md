@@ -171,5 +171,5 @@ for (DatFileHeader.entry_count) {
 0x25  u8   unknown_14   1
 0x26  u8   unknown_15   1
 0x27  u8   unknown_16   1
-0x28  u8   unknown_17   1
+0x28  uint8_t   unknown_17   1
 ```
