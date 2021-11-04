@@ -5,12 +5,15 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Bidon                                    |                                          |
 | Cassos                                   |                                          |
 | Challoupe                                |                                          |
+| chariot                                  |                                          |
+| cible                                    |                                          |
 | coffre                                   |                                          |
 | Cooper a rate le train                   |                                          |
 | Copine                                   |                                          |
 | corde                                    |                                          |
 | Cour                                     |                                          |
 | Couteau                                  |                                          |
+| creation                                 |                                          |
 | demonio                                  |                                          |
 | Discuter avec Sam                        |                                          |
 | editeur                                  |                                          |
@@ -22,7 +25,9 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | garde                                    |                                          |
 | grille                                   |                                          |
 | Grotte                                   |                                          |
+| interieur                                |                                          |
 | JariveAFaireLeGrandEcartSansPeterMonFut  |                                          |
+| jette                                    |                                          |
 | levier                                   |                                          |
 | Maison                                   |                                          |
 | manteau                                  |                                          |
