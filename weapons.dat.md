@@ -95,3 +95,54 @@
 # General
 
 No information.
+
+# Specification
+
+```c
+struct DatFileHeader
+for (DatFileHeader.entry_count) {
+    struct DatWeapon
+}
+```
+
+## struct DatFileHeader
+
+```c
+0x00   uint16_t   format_version   2
+0x02   uint16_t   entry_count      2
+```
+
+## struct DatWeapon
+
+```c
+0x00   int32_t    id                 4
+0x04   char[]     name              16
+0x14   uint16_t   range              2
+0x16   uint8_t    unknown_1          1
+0x17   uint8_t    unknown_2          1
+0x18   uint16_t   ammo_count         2
+0x1a   uint16_t   projectile_count   2
+0x1c   ?          unknown_3          1
+0x1d   ?          unknown_4          1
+0x1e   ?          unknown_5          1
+0x1f   ?          unknown_6          1
+0x20   ?          unknown_7          1
+0x21   ?          unknown_8          1
+0x22   ?          unknown_9          1
+0x23   ?          unknown_10         1
+0x24   ?          unknown_11         1
+0x25   ?          unknown_12         1
+0x26   ?          unknown_13         1
+0x27   ?          unknown_14         1
+0x28   ?          unknown_15         1
+0x29   ?          unknown_16         1
+0x2a   ?          unknown_17         1
+0x2b   ?          unknown_18         1
+0x2c   ?          unknown_19         1
+0x2d   ?          unknown_20         1
+0x2e   ?          unknown_21         1
+0x2f   ?          unknown_22         1
+0x30   ?          unknown_23         1
+0x31   ?          unknown_24         1
+0x32   ?          unknown_25         1
+```
