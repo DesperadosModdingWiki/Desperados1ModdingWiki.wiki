@@ -126,7 +126,7 @@
 
 # General
 
-This file contains 41-byte entries that contain the properties of characters.
+This file contains 41-byte entries that define the properties of characters.
 
 # Specification
 
