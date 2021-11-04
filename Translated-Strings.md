@@ -44,6 +44,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Raler                                    |                                          |
 | Riviere                                  |                                          |
 | Renfort                                  |                                          |
+| Roue                                     |                                          |
 | Sam a rate le train                      |                                          |
 | Sanchez a rate le train                  |                                          |
 | Sarbacanne Mia                           |                                          |
