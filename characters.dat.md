@@ -179,4 +179,3 @@ for (DatFileHeader.entry_count) {
 * `_unknown_21`-`_unknown_28` could be related to AI shooting because they are `0` for unused characters, playable characters, `Sherif`, `Demonio`, `Sanchez NPC` and `el diablo`.
 * `_unknown_18` seems to decrease as enemy difficulty level increases.
 * Which field is movement speed?
-* Is rate of fire defined in `characters.dat` or `weapons.dat`?
