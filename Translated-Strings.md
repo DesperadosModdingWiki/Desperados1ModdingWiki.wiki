@@ -15,6 +15,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | coupé                                    |                                          |
 | Cour                                     |                                          |
 | Couteau                                  |                                          |
+| couteau planté                           |                                          |
 | creation                                 |                                          |
 | demonio                                  |                                          |
 | Discuter avec Sam                        |                                          |
@@ -42,12 +43,17 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | ordre                                    |                                          |
 | ouverture                                |                                          |
 | Parler avec Cooper                       |                                          |
+| pendouille                               |                                          |
 | pendu                                    |                                          |
+| perche                                   |                                          |
 | Pistolet Kate                            |                                          |
 | Raler                                    |                                          |
 | Riviere                                  |                                          |
 | Renfort                                  |                                          |
 | Roue                                     |                                          |
+| L02 - Corbeau                            |                                          |
+| Level 01 - cible                         |                                          |
+| Level 01 - sac                           |                                          |
 | Sam a rate le train                      |                                          |
 | Sanchez a rate le train                  |                                          |
 | Sarbacanne Mia                           |                                          |
