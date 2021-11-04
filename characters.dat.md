@@ -130,7 +130,7 @@ No information.
 
 # Specification
 
-```
+```c
 struct DatFileHeader
 for (DatFileHeader.entry_count) {
     struct DatCharacter
@@ -139,7 +139,7 @@ for (DatFileHeader.entry_count) {
 
 ## struct DatFileHeader
 
-```
+```c
 0x00  u16  format_version  2
 0x02  u16  entry_count     2
 ```
@@ -148,7 +148,7 @@ for (DatFileHeader.entry_count) {
 
 ## struct DatCharacter
 
-```
+```c
 0x00  i32  id           1
 0x04  str  name        16
 0x14  u8   unknown_0    1
