@@ -2,7 +2,10 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 
 | String                                   | Translation                              |
 |------------------------------------------|------------------------------------------|
-| Attender                                 |                                          |
+| Attendre                                 |                                          |
+| Attente                                  |                                          |
+| Apres                                    |                                          |
+| Avant                                    |                                          |
 | Bidon                                    |                                          |
 | Cassos                                   |                                          |
 | Challoupe                                |                                          |
@@ -22,8 +25,15 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | editeur                                  |                                          |
 | eh ben ca devrait le faire               |                                          |
 | Eolienne                                 |                                          |
+| explo apres                              |                                          |
+| explo Avant                              |                                          |
+| explo pendant                            |                                          |
 | explose                                  |                                          |
 | Fermer la porte                          |                                          |
+| feu                                      |                                          |
+| feuillage                                |                                          |
+| Feuilles                                 |                                          |
+| Flotte                                   |                                          |
 | Fumee                                    |                                          |
 | Fusil Sanchez                            |                                          |
 | garde                                    |                                          |
@@ -32,11 +42,15 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | interieur                                |                                          |
 | JariveAFaireLeGrandEcartSansPeterMonFut  |                                          |
 | jette                                    |                                          |
+| L02 - Corbeau                            |                                          |
+| Level 01 - cible                         |                                          |
+| Level 01 - sac                           |                                          |
 | levier                                   |                                          |
 | libere                                   |                                          |
 | locoroues                                |                                          |
 | Maison                                   |                                          |
 | manteau                                  |                                          |
+| Morsure                                  |                                          |
 | Jongleur                                 |                                          |
 | Mia a ratee le train                     |                                          |
 | ombre                                    |                                          |
@@ -48,12 +62,11 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | perche                                   |                                          |
 | Pistolet Kate                            |                                          |
 | Raler                                    |                                          |
+| Rien                                     |                                          |
 | Riviere                                  |                                          |
 | Renfort                                  |                                          |
 | Roue                                     |                                          |
-| L02 - Corbeau                            |                                          |
-| Level 01 - cible                         |                                          |
-| Level 01 - sac                           |                                          |
+| Sac                                      |                                          |
 | Sam a rate le train                      |                                          |
 | Sanchez a rate le train                  |                                          |
 | Sarbacanne Mia                           |                                          |
@@ -66,3 +79,4 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | vigile                                   |                                          |
 | vorbis                                   |                                          |
 | wagon_charbon                            |                                          |
+| ZoneAuSol                                |                                          |
