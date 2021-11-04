@@ -6,11 +6,14 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Attente                                  |                                          |
 | Apres                                    |                                          |
 | Avant                                    |                                          |
+| Bar Queue Vol An Te                      |                                          |
+| Barque                                   |                                          |
 | Bidon                                    |                                          |
 | Cassos                                   |                                          |
 | Challoupe                                |                                          |
 | chariot                                  |                                          |
 | cible                                    |                                          |
+| Cloche                                   |                                          |
 | coffre                                   |                                          |
 | Cooper a rate le train                   |                                          |
 | Copine                                   |                                          |
@@ -35,6 +38,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Feuilles                                 |                                          |
 | Flotte                                   |                                          |
 | Fumee                                    |                                          |
+| Fumée                                    |                                          |
 | Fusil Sanchez                            |                                          |
 | garde                                    |                                          |
 | grille                                   |                                          |
