@@ -31,6 +31,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | jette                                    |                                          |
 | levier                                   |                                          |
 | libere                                   |                                          |
+| locoroues                                |                                          |
 | Maison                                   |                                          |
 | manteau                                  |                                          |
 | Jongleur                                 |                                          |
@@ -56,3 +57,4 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | tuer                                     |                                          |
 | vigile                                   |                                          |
 | vorbis                                   |                                          |
+| wagon_charbon                            |                                          |
