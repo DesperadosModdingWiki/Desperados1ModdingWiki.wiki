@@ -7,6 +7,10 @@
   
 </details>
 
+---------------------
+| Map Width  | 1024 |
+| Map Height |  960 |
+
 # General
 
 No information.
