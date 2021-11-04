@@ -173,3 +173,5 @@ for (DatFileHeader.entry_count) {
 0x27   ?         _unknown_27   1
 0x28   ?         _unknown_28   1
 ```
+
+* `_unknown_1b` looks like some kind of ID. It is `-1` for characters that don't actually appear in the game (except for `Schwarzenegger`), unique for everyone else.
