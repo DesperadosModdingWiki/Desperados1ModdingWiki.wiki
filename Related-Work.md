@@ -11,4 +11,5 @@
 
 # Other
 
-* [OpenDeathValley](https://github.com/OpenDeathValley): An attempt at reconstructing the Death Valley game engine on top of which Desperados: Wanted Dead or Alive is built.
+* [Desperados Wiki](https://desperados.fandom.com/wiki/Desperados_Wiki): A less technical wiki for Desperados games
+* [OpenDeathValley](https://github.com/OpenDeathValley): An attempt at reconstructing the Death Valley game engine on top of which Desperados: Wanted Dead or Alive is built
