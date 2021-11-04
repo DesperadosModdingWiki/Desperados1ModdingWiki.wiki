@@ -2,6 +2,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 
 | String                                   | Translation                              |
 |------------------------------------------|------------------------------------------|
+| Attender                                 |                                          |
 | Bidon                                    |                                          |
 | Cassos                                   |                                          |
 | Challoupe                                |                                          |
@@ -29,6 +30,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | JariveAFaireLeGrandEcartSansPeterMonFut  |                                          |
 | jette                                    |                                          |
 | levier                                   |                                          |
+| libere                                   |                                          |
 | Maison                                   |                                          |
 | manteau                                  |                                          |
 | Jongleur                                 |                                          |
@@ -37,7 +39,9 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | ordre                                    |                                          |
 | ouverture                                |                                          |
 | Parler avec Cooper                       |                                          |
+| pendu                                    |                                          |
 | Pistolet Kate                            |                                          |
+| Raler                                    |                                          |
 | Riviere                                  |                                          |
 | Renfort                                  |                                          |
 | Sam a rate le train                      |                                          |
