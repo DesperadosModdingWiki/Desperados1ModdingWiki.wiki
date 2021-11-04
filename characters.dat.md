@@ -144,6 +144,8 @@ for (DatFileHeader.entry_count) {
 0x02  u16  entry_count     2
 ```
 
+* `format_version` must be 0x0004
+
 ## struct DatCharacter
 
 ```
