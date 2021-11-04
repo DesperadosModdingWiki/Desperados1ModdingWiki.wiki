@@ -160,7 +160,7 @@ for (DatFileHeader.entry_count) {
 0x1a   uint8_t   accuracy      1
 0x1b   int8_t    unknown_4     1
 0x1c   int8_t    unknown_5     1
-0x1d   int8_t    unknown_6     1
+0x1d   int8_t    weapon_id     1
 0x1e   int8_t    unknown_7     1
 0x1f   int8_t    unknown_8     1
 0x20   int8_t    unknown_9     1
