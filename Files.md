@@ -160,4 +160,5 @@
 * Data\cinematics\infogrames.ogv (NOTE: .bik in older versions)
 * Data\cinematics\spellbound.ogv (NOTE: .bik in older versions)
 * Data\configuration\characters.dat
+* Data\configuration\debug.log
 * Data\configuration\weapons.dat
