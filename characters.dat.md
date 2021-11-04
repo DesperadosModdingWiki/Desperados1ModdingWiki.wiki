@@ -212,7 +212,7 @@ for (DatFileHeader.entry_count) {
 
 ## Sherif
 
-![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/sheriff.png)
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/sheriff_x2.png)
 
 ## Cowboy3
 
