@@ -12,6 +12,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | Cooper a rate le train                   |                                          |
 | Copine                                   |                                          |
 | corde                                    |                                          |
+| coupé                                    |                                          |
 | Cour                                     |                                          |
 | Couteau                                  |                                          |
 | creation                                 |                                          |
@@ -20,6 +21,7 @@ NOTE: Some of these strings may not be actual French. All _potentially_ French s
 | editeur                                  |                                          |
 | eh ben ca devrait le faire               |                                          |
 | Eolienne                                 |                                          |
+| explose                                  |                                          |
 | Fermer la porte                          |                                          |
 | Fumee                                    |                                          |
 | Fusil Sanchez                            |                                          |
