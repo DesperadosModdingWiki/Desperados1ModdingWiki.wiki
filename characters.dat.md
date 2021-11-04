@@ -196,6 +196,8 @@ for (DatFileHeader.entry_count) {
 
 ## Default Villain
 
+* Sprite: ?
+
 ## Lopez
 
 ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/lopez_x2.png)
@@ -238,15 +240,23 @@ for (DatFileHeader.entry_count) {
 
 ## Soldat1
 
+* Sprite: ?
+
 ## Soldat2
 
+* Sprite: ?
+
 ## Garde1
+
+* Sprite: ?
 
 ## Garcia2
 
 ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/garcia2_x2.png)
 
 ## Garde2
+
+* Sprite: ?
 
 ## Desperado1
 
@@ -278,11 +288,19 @@ for (DatFileHeader.entry_count) {
 
 ## Courage <= 5
 
+* Sprite: ?
+
 ## IQ 100
+
+* Sprite: ?
 
 ## IQ 10
 
+* Sprite: ?
+
 ## Just a test
+
+* Sprite: ?
 
 ## Carlos
 
@@ -298,9 +316,12 @@ for (DatFileHeader.entry_count) {
 
 ## Grosdebile
 
+* Sprite: ?
 * Meaning: "Big Moron", apparently
 
 ## Schwarzenegger
+
+* Sprite: ?
 
 ## Sanchez NPC
 
@@ -308,9 +329,15 @@ for (DatFileHeader.entry_count) {
 
 ## BigBill Peureux
 
+* Sprite: ?
+
 ## TuniqueBleue
 
+* Sprite: ?
+
 ## TuniqueBleye Of
+
+* Sprite: ?
 
 ## el diablo
 
@@ -318,4 +345,8 @@ for (DatFileHeader.entry_count) {
 
 ## Cowboy3 sniper
 
+* Sprite: ?
+
 ## Des3+Sex=Dillon
+
+* Sprite: ?
