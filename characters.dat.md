@@ -268,6 +268,8 @@ for (DatFileHeader.entry_count) {
 
 ## el diablo
 
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/el_diablo_x2.png)
+
 ## Cowboy3 sniper
 
 ## Des3+Sex=Dillon
