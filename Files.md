@@ -112,7 +112,7 @@
 * Data\characters\kate03.dvf
 * Data\characters\kate04.dvf
 * Data\characters\kate05.dvf
-* Data\characters\"ladys companion.dvf"
+* Data\characters\ladys companion.dvf
 * Data\characters\lino.dvf
 * Data\characters\lopez.dvf
 * Data\characters\lopez2.dvf
@@ -121,7 +121,7 @@
 * Data\characters\mexican boy.dvf
 * Data\characters\mexican girl.dvf
 * Data\characters\mia jung.dvf
-* Data\characters\"mias father.dvf"
+* Data\characters\mias father.dvf
 * Data\characters\mr leone.dvf
 * Data\characters\officer1.dvf
 * Data\characters\officer2.dvf
@@ -156,3 +156,4 @@
 * Data\characters\waitres.dvf
 * Data\characters\woman 02.dvf
 * Data\characters\zombie.dvf
+
