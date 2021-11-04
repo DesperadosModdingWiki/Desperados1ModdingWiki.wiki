@@ -180,3 +180,5 @@
 * Data\interface\fonts\tooltips.fnt
 * Data\interface\maps\louisiana.map
 * Data\interface\maps\new mexico.map
+* Data\interface\loading.pak
+* Data\interface\waitscreen.pak
