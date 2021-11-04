@@ -175,3 +175,4 @@ for (DatFileHeader.entry_count) {
 ```
 
 * `_unknown_1b` looks like some kind of ID. It is `-1` for characters that don't actually appear in the game (except for `Schwarzenegger`), unique for everyone else.
+* `_unknown_1c`, `_unknown_1e`, `_unknown_1f` and `unknown_20` seem to be unused - `-1` for unused characters, `0` for everyone else.
