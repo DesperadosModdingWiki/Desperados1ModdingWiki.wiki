@@ -6,6 +6,10 @@
 * shaders\fill_fragment.txt
 * shaders\video_fragment.txt
 
+# General
+
+* The shaders below have been slightly modified to make the code cleaner
+
 # blit_fragment
 
 ```glsl
