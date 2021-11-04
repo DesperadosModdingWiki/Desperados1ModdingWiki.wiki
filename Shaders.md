@@ -59,7 +59,7 @@ uniform vec4      alpha_constants;
 void main()
 {
     var_out = texture(TEXTURE_RGB, var_uv);
-/*
+
 #ifdef COLORKEY
     // color keying (cutout if color)
     {
@@ -93,7 +93,6 @@ void main()
 #endif
 
     var_out *= constant_color;
-*/
 }
 ```
 
