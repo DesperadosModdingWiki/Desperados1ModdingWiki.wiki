@@ -128,56 +128,50 @@
 
 This file contains 41-byte entries that define the properties of in-game characters (although some of the characters appearing in this file are unused).
 
-# Specification
+# Structure
 
 ```c
-struct DatFileHeader
-for (DatFileHeader.entry_count) {
-    struct DatCharacterEntry
+struct DatFileHeader header
+for (header.entry_count)
+    struct DatCharacterEntry entry
 }
 ```
 
 ## struct DatFileHeader
 
 ```c
-0x00   uint16_t   format_version   2
-0x02   uint16_t   entry_count      2
+uint16_t version
+uint16_t entry_count
 ```
 
-* `format_version` must be 0x0004
+* `version` must be 0x04
 
 ## struct DatCharacterEntry
 
 ```c
-0x00   int32_t   id            4
-0x04   char[]    name         16
-0x14   uint8_t   hp            1
-0x15   uint8_t   courage       1
-0x16   uint8_t   iq            1
-0x17   ?         _unknown_17   1
-0x18   ?         _unknown_18   1
-0x19   ?         _unknown_19   1
-0x1a   uint8_t   accuracy      1
-0x1b   int8_t?   _unknown_1b   1
-0x1c   int8_t?   _unknown_1c   1
-0x1d   int8_t    weapon_id     1
-0x1e   int8_t?   _unknown_1e   1
-0x1f   int8_t?   _unknown_1f   1
-0x20   int8_t?   _unknown_20   1
-0x21   ?         _unknown_21   1
-0x22   ?         _unknown_22   1
-0x23   ?         _unknown_23   1
-0x24   ?         _unknown_24   1
-0x25   ?         _unknown_25   1
-0x26   ?         _unknown_26   1
-0x27   ?         _unknown_27   1
-0x28   ?         _unknown_28   1
+int32_t   id
+char[]    name
+uint8_t   hp
+uint8_t   courage
+uint8_t   iq
+uint8_t   unk_byte_01
+uint8_t   unk_byte_02
+uint8_t   unk_byte_03
+uint8_t   accuracy
+int16_t   voice_id
+int8_t    weapon_id
+uint8_t   unk_byte_04
+uint8_t   unk_byte_05
+uint8_t   unk_byte_06
+uint8_t   unk_byte_07
+uint8_t   unk_byte_08
+uint8_t   unk_byte_09
+uint8_t   unk_byte_10
+uint8_t   is_camper
 ```
 
-* `_unknown_1b` looks like some kind of ID. It is `-1` for characters that don't actually appear in the game (except for `Schwarzenegger`), unique for everyone else. Maybe voice ID? Or sprite ID?
-* `_unknown_1c`, `_unknown_1e`, `_unknown_1f` and `unknown_20` seem to be unused - `-1` for unused characters, `0` for everyone else.
-* `_unknown_21`-`_unknown_28` could be related to AI shooting because they are `0` for unused characters, playable characters, `Sherif`, `Demonio`, `Sanchez NPC` and `el diablo`.
-* `_unknown_18` seems to decrease as enemy difficulty level increases.
+* `unk_byte_04`-`unk_byte_10` are probably related to AI shooting only
+* `unk_byte_02` seems to decrease as enemy difficulty level increases.
 * Which field is movement speed?
 
 # Characters
