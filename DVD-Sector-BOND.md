@@ -1,10 +1,8 @@
 # General
 
-This sector contains bonds, whatever those are. Loading screen text: "Loading bonds".
-
-Bonds could mean characters bound to patrol together.
-
-Contains a list of coordinates?
+* Loading screen text: _Loading bonds_
+* This sector contains bonds, whatever those are
+* Contains a list of coordinates?
 
 # Structure
 
