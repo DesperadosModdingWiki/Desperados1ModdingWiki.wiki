@@ -1,7 +1,3 @@
-# Loading Screen Text
-
-"Loading AI tactics"
-
 # General
 
-No information.
+This sector contains AI tactics, whatever those are. Loading screen text: "Loading AI tactics".
