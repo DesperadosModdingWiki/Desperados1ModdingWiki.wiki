@@ -1,7 +1,8 @@
 # General
 
-Contains filename of “Quiet”, “alert”, “fight” music loop
-VA: 0x0057FF20
+* Loading screen text: _Loading music_
+* Contains the names of "Green", "Orange" and "Red" music files to be played during the level
+* IDA VA (virtual address?): 0x0057FF20
 
 # Structure
 
