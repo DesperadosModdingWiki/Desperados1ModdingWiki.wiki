@@ -50,7 +50,7 @@ uint16_t unk_word_04
 
 ```c
 uint16_t entry_count
-struct Coord[entry_count] entries
+struct DvdLiftCoord[entry_count] entries
 ```
 
 ## struct DvdLiftCoord
