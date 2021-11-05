@@ -2,7 +2,7 @@
 
 * Loading screen text: _Loading links_
 * Contains information about climb/ascend locations, such as ladders and stairs
-* IDA VA (virtual address): 0x4E1920
+* IDA virtual address: 0x4E1920
 
 # Structure
 
