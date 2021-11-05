@@ -42,7 +42,7 @@ else
     }
     uint16_t   _unknown_word_01
     uint16_t   _unknown_word_02
-    uint8_t    classname_present   1
+    uint8_t    classname_present
     if (classname_present == 0x01)
     {
         uint16_t                 classname_length
