@@ -14,17 +14,22 @@
 
 # blit_fragment
 
-```glsl
-in      vec2      var_uv;
-out     vec4      var_out;
-uniform sampler2D TEXTURE_RGB;
-uniform vec4      constant_color;
+<details>
+  <summary>blit_fragment.txt</summary>
 
-void main()
-{
-    var_out = texture(TEXTURE_RGB, var_uv) * constant_color;
-}
-```
+    ```glsl
+    in      vec2      var_uv;
+    out     vec4      var_out;
+    uniform sampler2D TEXTURE_RGB;
+    uniform vec4      constant_color;
+    
+    void main()
+    {
+        var_out = texture(TEXTURE_RGB, var_uv) * constant_color;
+    }
+    ```
+
+</details>
 
 # blit_vertex
 
