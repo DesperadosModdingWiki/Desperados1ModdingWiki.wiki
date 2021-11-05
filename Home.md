@@ -9,6 +9,7 @@ Welcome!
 * ### [File Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
 * ### [Level Loading Process](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Level-Loading-Process)
 * ### [Levels](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Levels)
+* ### [Mission Script Virtual Machine](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Mission-Script-Virtual-Machine)
 * ### [Related Work](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Related-Work)
 * ### [Shaders](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders)
 * ### [Translated Strings](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Translated-Strings)
