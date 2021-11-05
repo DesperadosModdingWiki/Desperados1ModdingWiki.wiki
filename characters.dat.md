@@ -126,7 +126,7 @@
 
 # General
 
-This file contains 41-byte entries that define the properties of characters.
+This file contains 41-byte entries that define the properties of in-game characters (although some of the characters appearing in this file are unused).
 
 # Specification
 
