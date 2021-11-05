@@ -1,11 +1,8 @@
 # General
 
-Jump coordinate informations:
-
-If you are standing on a roof or balcony of a house and you see a horse directly underneath, you can jump into the
-saddle and ride away.
-
-VA: 0x004EFF80
+* Loading screen text: _Loading jump zones_
+* Contains information about jump locations where you can jump onto a horse from a roof or balcony
+* IDA VA (virtual address?): 0x004EFF80
 
 # Structure
 
