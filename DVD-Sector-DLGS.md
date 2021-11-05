@@ -21,7 +21,6 @@ uint32_t version
 uint32_t index_text
 uint32_t index_wave
 uint32_t entry_count
-struct DvdDlgsTextWaveEntries[entry_count] entries
 ```
 
 * `version` must be 0x04.
