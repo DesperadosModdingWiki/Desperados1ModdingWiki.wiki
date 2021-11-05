@@ -9,7 +9,7 @@
 # General
 
 * The shaders below have been slightly modified to make the code cleaner
-* The shaders are GLSL
+* The shaders are [GLSL](https://www.khronos.org/opengl/wiki/Core_Language_(GLSL))
 * OpenGL is used for rendering (SDL2 is used by the game but only for event handling)
 
 # blit_fragment
