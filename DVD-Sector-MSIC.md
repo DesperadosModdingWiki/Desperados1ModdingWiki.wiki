@@ -7,10 +7,10 @@
 # Structure
 
 ```c
-struct DvdMsicHeader
-struct DvdMsicGreenEntries
-struct DvdMsicOrangeEntries
-struct DvdMsicRedEntries
+struct DvdMsicHeader      header
+struct DvdMsicEntryList   green_entries
+struct DvdMsicEntryList   orange_entries
+struct DvdMsicEntryList   red_entries
 ```
 
 ## struct DvdMsicHeader
@@ -19,43 +19,20 @@ struct DvdMsicRedEntries
 uint32_t   version
 ```
 
-* `version` must be `0x01`.
+* `version` must be 0x01.
 
-## struct DvdMsicGreenEntries
-
-```c
-uint16_t   entry_count
-for (entry_count)
-{
-    struct DvdMsicFilename
-}
-```
-
-## struct DvdMsicOrangeEntries
+## struct DvdMsicEntryList
 
 ```c
-uint16_t   entry_count
-for (entry_count)
-{
-    struct DvdMsicFilename
-}
-```
-
-## struct DvdMsicRedEntries
-
-```c
-uint16_t   entry_count
-for (entry_count)
-{
-    struct DvdMsicFilename
-}
+uint16_t                              entry_count
+struct DvdMsicFilename[entry_count]   entries
 ```
 
 ## struct DvdMsicFilename
 
 ```c
-uint16_t       length
-char[length]   str
+uint16_t       filename_length
+char[length]   filename
 ```
 
 ## Example (Level_01.dvd)
@@ -63,17 +40,17 @@ char[length]   str
 ```python
 Container:
     version = 1
-    DvdMsicGreenEntries = Container:
+    DvdMsicEntryList = Container:
         entry_count = 1
         filenames = [
             'green01.wav'
         ]
-    DvdMsicOrangeEntries = Container:
+    DvdMsicEntryList = Container:
         entry_count = 1
         filenames = [
             'orange02.wav'
         ]
-    DvdMsicRedEntries = Container:
+    DvdMsicEntryList = Container:
         entry_count = 1
         filenames = [
             'red00.wav'
