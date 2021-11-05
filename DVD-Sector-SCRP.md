@@ -5,7 +5,12 @@
 
 # Structure
 
-## Header
+```c
+struct DvdScrpHeader
+struct DvdScrpEntry
+```
+
+## struct DvdScrpHeader
 
 ```
 +0x00 :     VERSION      [DWORD]
@@ -14,7 +19,7 @@
 
 * `VERSION` must be equal to 0x01
 
-## Entry
+## struct DvdScrpEntry
 
 Depending of the first WORD value read, entry are totally different.
 If first DWORD equal 0x01:
