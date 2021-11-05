@@ -30,12 +30,12 @@ uint16_t unk_word_02
 uint16_t unk_word_03
 uint16_t unk_word_04
 if (type == 0x03):
-    struct DvdLiftCoords coords
+    struct DvdLiftCoordList coord_list
 struct DvdLiftCoord character_coord
 uint16_t unk_word_04
 ```
 
-* `coords` is present when `type` is 0x03 (wall).
+* `coord_list` is present when `type` is 0x03 (wall).
 * `character_coord` is the position of the character during the climbing of a wall, ladder, staircase etc.
 * OpenDeathValley docs document the size of `character_coord` as 0x06!
 * Recognized values for `type`:
@@ -46,7 +46,7 @@ uint16_t unk_word_04
 0x03 wall
 ```
 
-## struct DvdLiftCoords
+## struct DvdLiftCoordList
 
 ```c
 uint16_t entry_count
