@@ -58,8 +58,8 @@ uint16_t[coord_count] y_x_pairs
 
 * Suspected values for `unk_byte_00`:
 ```c
-0x01 door
-0x02 trapdoor
+0x01 door?
+0x02 trapdoor?
 ```
 
 ## struct DvdBuilDoorFrontEntry
