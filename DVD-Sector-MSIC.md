@@ -2,7 +2,7 @@
 
 * Loading screen text: _Loading music_
 * Contains the names of "Green", "Orange" and "Red" music files to be played during the level
-* IDA VA (virtual address?): 0x0057FF20
+* IDA virtual address: 0x0057FF20
 
 # Structure
 
