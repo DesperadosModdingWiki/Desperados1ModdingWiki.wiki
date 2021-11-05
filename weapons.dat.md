@@ -99,55 +99,48 @@ This file contains 51-byte entries that define the properties of weapons.
 # Specification
 
 ```c
-struct DatFileHeader
-for (DatFileHeader.entry_count) {
+struct DatFileHeader header
+for (header.entry_count):
     struct DatWeapon
-}
 ```
 
 ## struct DatFileHeader
 
 ```c
-0x00   uint16_t   format_version   2
-0x02   uint16_t   entry_count      2
+uint16_t version
+uint16_t entry_count
 ```
 
-* `format_version` must be 0x0004
+* `version` must be 0x04
 
 ## struct DatWeapon
 
 ```c
-0x00   int32_t    id                  4
-0x04   char[]     name               16
-0x14   uint16_t   range               2
-0x16   ?          _unknown_16         1
-0x17   ?          _unknown_17         1
-0x18   uint16_t   ammo_count          2
-0x1a   uint16_t   projectile_count    2
-0x1c   ?          _unknown_1c         1
-0x1d   ?          _unknown_1d         1
-0x1e   ?          _unknown_1e         1
-0x1f   ?          _unknown_1f         1
-0x20   ?          _unknown_20         1
-0x21   ?          _unknown_21         1
-0x22   ?          _unknown_22         1
-0x23   ?          _unknown_23         1
-0x24   ?          _unknown_24         1
-0x25   ?          _unknown_25         1
-0x26   ?          _unknown_26         1
-0x27   ?          _unknown_27         1
-0x28   ?          _unknown_28         1
-0x29   ?          _unknown_29         1
-0x2a   ?          _unknown_2a         1
-0x2b   ?          _unknown_2b         1
-0x2c   ?          _unknown_2c         1
-0x2d   ?          _unknown_2d         1
-0x2e   ?          _unknown_2e         1
-0x2f   ?          _unknown_2f         1
-0x30   ?          _unknown_30         1
-0x31   ?          _unknown_31         1
-0x32   ?          _unknown_32         1
+int32_t id
+char[16] name
+uint16_t range
+uint16_t unk_word_01
+uint16_t ammo_count
+uint16_t projectile_count
+uint16_t damage_area
+uint16_t unk_word_02
+uint16_t overheat
+uint16_t recover
+uint8_t unk_byte_01
+uint8_t unk_byte_02
+uint8_t unk_byte_03
+uint8_t unk_byte_04
+uint8_t unk_byte_05
+uint8_t unk_byte_06
+uint8_t unk_byte_07
+uint8_t unk_byte_08
+uint8_t unk_byte_09
+uint8_t unk_byte_10
+uint8_t unk_byte_11
+uint8_t unk_byte_12
+uint8_t unk_byte_13
+uint8_t unk_byte_14
+uint8_t unk_byte_15
 ```
 
 * Which field defines the rate of fire?
-* Which field defines the rate of overheating? Or is it just implied by the rate of fire?
