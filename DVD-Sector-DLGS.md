@@ -60,7 +60,7 @@ uint32_t[entry_count] ids
 
 * `index` can be found in `Texts.res`.
 
-# struct DvdDlgsDebriefing
+## struct DvdDlgsDebriefing
 
 ```c
 uint32_t index
