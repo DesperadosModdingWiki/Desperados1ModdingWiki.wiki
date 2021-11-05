@@ -137,7 +137,7 @@ for (DatFileHeader.entry_count) {
 }
 ```
 
-## ```c struct DatFileHeader```
+## struct DatFileHeader
 
 ```c
 0x00   uint16_t   format_version   2
