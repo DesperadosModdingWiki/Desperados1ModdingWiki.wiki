@@ -35,7 +35,8 @@ if (first_word == 0x01)
 }
 else
 {
-    for (first_word) {
+    for (first_word)
+    {
         uint16_t y
         uint16_t x
     }
