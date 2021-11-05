@@ -24,7 +24,7 @@ for (DvdScrpHeader.entry_count) {
 ## struct DvdScrpEntry
 
 ```c
-0x00   uint16_t    first_word
+0x00   uint16_t    first_word   2
 if (first_word == 0x01) {
     0x00   uint16_t   first_word   2
     0x02   uint16_t? _unknown_02   2
