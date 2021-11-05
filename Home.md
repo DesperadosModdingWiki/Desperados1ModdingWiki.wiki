@@ -7,7 +7,7 @@ Welcome!
 * ### [Characters](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Characters)
 * ### [Files](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Files)
 * ### [File Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
-* ### [Level Loading](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Level-Loading)
+* ### [Level Loading Process](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Level-Loading-Process)
 * ### [Levels](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Levels)
 * ### [Related Work](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Related-Work)
 * ### [Shaders](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders)
