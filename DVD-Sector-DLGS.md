@@ -26,7 +26,7 @@ uint32_t entry_count
 * `version` must be 0x04.
 * `index_text` is an index that you can find in `Texts.res`, it's a list of text dialogues.
 * `index_wave` is an index that you can find in `Texts.res`, it's a list of wave file paths.
-* The `nb of entry` of the index inside `Texts.res` and `entry_count` must be equal!
+* `entry_count` must be equal to `nb of entry` of the index inside `Texts.res`!
 
 ## struct DvdDlgsTextWaveEntries
 
