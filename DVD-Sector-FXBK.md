@@ -1,7 +1,7 @@
 # General
 
 * Loading screen text: _Loading SFX_
-* Contains special effects - load FX, sounds, exclamations files
+* Contains information about special effects - FX, sounds, exclamations
 * IDA VA (virtual address?): 0x57FF70
 
 # Structure
