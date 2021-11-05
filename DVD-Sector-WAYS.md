@@ -1,6 +1,7 @@
 # General
 
-No information.
+* Loading screen text: _Loading waypoints_
+* Contains information about AI patrol routes
 
 # Structure
 
