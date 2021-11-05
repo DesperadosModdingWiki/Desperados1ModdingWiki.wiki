@@ -8,7 +8,7 @@
 
 # General
 
-* The shaders below have been slightly modified to make the code cleaner
+* The shader code below has been slightly modified to make ite more readable
 * The shaders are written in [GLSL](https://www.khronos.org/opengl/wiki/Core_Language_(GLSL))
 * OpenGL is used for rendering (SDL2 is used by the game but only for event handling)
 
