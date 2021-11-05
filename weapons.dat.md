@@ -150,3 +150,4 @@ for (DatFileHeader.entry_count) {
 ```
 
 * Which field defines the rate of fire?
+* Which field defines the rate of overheating? Or is it just implied by the rate of fire?
