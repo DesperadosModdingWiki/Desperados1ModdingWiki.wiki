@@ -8,12 +8,12 @@
 
 ## File Header
 
-```
-+0x00:     VERSION      [DWORD]
-+0x04:     NB_ELEME     [WORD]
+```c
+uint32_t version
+uint16_t entry_count
 ```
 
-* `VERSION` must be equal to 0x1C
+* `version` must be 0x1c
 
 ## Type Object
 
@@ -24,30 +24,31 @@
 
 ## Elem Header
 
-```
-+0x00:     TYPE     [WORD]
+```c
+uint16_t type
 ```
 
 ## Struct sub_492650
 
 ```
-+0x00:     Struct DVFRelation     [sizeof (Struct DVFRelation)] // value = 0x1
-+0x00:     Struct sub_58B8C0      [sizeof (Struct sub_58B8C0)] // value = 0x1
-+0x00:     UNK_BYTE_00            [BYTE] // Related to Y coordinate
-+0x00:     UNK_BYTE_01            [BYTE] // Related to X coordinate
-+0x00:     UNK_BYTE_02            [BYTE] // Related to X coordinate
+struct DvfRelation dvf_relation
+struct Sub_58b8c0  sub_58b8c0
+uint8_t unk_byte_00
+uint8_t unk_byte_01
+uint8_t unk_byte_02
 ```
 
-## Struct sub_58AFF0
+* OpenDeathValley docs say "value = 0x1" as a comment after both `dvf_relation` and `sub_58b8c0` - what does that mean?
+* `unk_byte_00` is related to Y and `unk_byte_01`-`unk_byte_02` to X coordinate according to OpenDeathValley docs.
 
+## struct Sub_58AFF0
+
+```c
+struct DvfRelation dvf_relation
+struct Sub_58b8c0 sub_58b8c0
 ```
-+0x00:     Struct DVFRelation     [sizeof (Struct DVFRelation)]
-+0x00:     Struct sub_58B8C0      [sizeof (Struct sub_58B8C0)]
-```
 
-## Struct DVFRelation
-
-* Information for relationship with DVF file
+## struct DvfRelation
 
 ```
 +0x01                       :     LENGTH_DVF_FILENAME     [WORD]
@@ -65,6 +66,8 @@ if value == 0 or value == 2
     end
 end
 ```
+
+* Information about the element's relationship with a DVF file.
 
 *  If ALT_PROFILE_PRESENT is set to TRUE, it will open an altprofile DVF file
 
