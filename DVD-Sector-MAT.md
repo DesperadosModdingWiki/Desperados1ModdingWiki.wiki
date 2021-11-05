@@ -44,28 +44,20 @@ uint16_t   entry_count
 ## struct struct DvdMatEntries_01
 
 ```c
-uint8_t   ns_type
-if (ns_type == 0x08)
-{
-    uint16_t   unk_word_00
-    uint16_t   coord_count
+uint8_t                 ns_type
+if (ns_type == 0x08):
+    uint16_t            unk_word_00
+    uint16_t            coord_count
     for (coord_count)
-    {
-        uint8_t   y
-        uint8_t   x
-    }
-}
-else
-{
-    uint32_t   unk_dword_00
-    uint32_t   unk_dword_01
-    uint8_t    unk_byte_00
-    uint32_t   unk_dword_02
-    uint16_t   coord_count
+        uint8_t         y
+        uint8_t         x
+else:
+    uint32_t            unk_dword_00
+    uint32_t            unk_dword_01
+    uint8_t             unk_byte_00
+    uint32_t            unk_dword_02
+    uint16_t            coord_count
     for (coord_count)
-    {
-        uint8_t   y
-        uint8_t   x
-    }
-}
+        uint8_t         y
+        uint8_t         x
 ```
