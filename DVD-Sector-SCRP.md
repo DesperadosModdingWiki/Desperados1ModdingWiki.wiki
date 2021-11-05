@@ -7,17 +7,19 @@
 
 ```c
 struct DvdScrpHeader
-struct DvdScrpEntry
+for (DvdScrpHeader.entry_count) {
+    struct DvdScrpEntry
+}
 ```
 
 ## struct DvdScrpHeader
 
-```
-+0x00 :     VERSION      [DWORD]
-+0x04 :     NB_ENTRY     [WORD]
+```c
+0x00   uint32_t   version       4
+0x04   uint16_t   entry_count   2
 ```
 
-* `VERSION` must be equal to 0x01
+* `version` must be `0x01`
 
 ## struct DvdScrpEntry
 
