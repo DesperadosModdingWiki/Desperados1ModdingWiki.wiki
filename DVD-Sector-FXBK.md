@@ -1,6 +1,7 @@
 # General
 
-Load FXs, Sounds, Exclamations files
+* Loading screen text: _Loading SFX_
+* Contains special effects - load FX, sounds, exclamations files
 
 * VA: 0x57FF70
 
