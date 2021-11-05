@@ -6,68 +6,67 @@
 
 # Structure
 
-```
-struct file_header
-for (file_header.nb_jumps) {
-    Struct JUMP
-    if (JUMP.unk_dword_cc > 1) {
-        for (JUMP.unk_dword_cc - 1) {
-            STRUCT_INFO_ROOF_BALCONY
-        }
-    }
-}
-struct Sounds
-struct Exclamations
+```c
+struct DvdJumpHeader header
+for (header.entry_count):
+    struct DvdJumpEntry entry
+    if (entry.unk_word_cc > 1):
+        for (JUMP.unk_word_cc - 1):
+            struct DvdJumpRoofBalcony
+struct DvdJumpSounds sounds
+struct DvdJumpExclamations exclamations
 ```
 
-## File Header
+* Do `sounds` and `exclamations` really belong here?
 
-```
-+0x00:     VERSION      [DWORD]
-+0x04:     NB_JUMPS     [WORD]
-```
+## struct DvdJumpHeader
 
-* `VERSION` must be equal to 0x01.
-
-## Struct JUMP
-
-```
-+0x00:     unk_dword_aa                 [WORD]
-+0x02:     unk_dword_bb                 [WORD]
-+0x04:     unk_dword_cc                 [WORD]
-+0x06:     pos_y                        [WORD]
-+0x08:     pos_x                        [WORD]
-+0x0A:     unk_dword_ff                 [WORD]
-+0x0C:     unk_dword_gg                 [WORD]
-+0x0E:     unk_dword_hh                 [WORD]
-+0x10:     STRUCT_INFO_ROOF_BALCONY     [] * (unk_dword_cc - 1)
-+0xXX:     unk_dword_ii                 [WORD]
-+0xXX:     unk_dword_jj                 [WORD]
-+0xXX:     STRUCT_COORDS                []
+```c
+uint32_t version
+uint16_t entry_count
 ```
 
-## STRUCT_INFO_ROOF_BALCONY
+* `version` must be 0x01.
 
-```
-+0x00:     pos_y            [WORD]
-+0x02:     pos_x            [WORD]
-+0x04:     unk_dword_cc     [WORD]
-+0x06:     unk_dword_dd     [WORD]
-+0x08:     unk_dword_ee     [WORD]
+## struct DvdJumpEntry
+
+```c
+uint16_t unk_word_aa
+uint16_t unk_word_bb
+uint16_t unk_word_cc
+uint16_t y
+uint16_t x
+uint16_t unk_word_ff
+uint16_t unk_word_gg
+uint16_t unk_word_hh
+struct DvdJumpRoofBalcony[unk_word_cc - 1] roofs_balconies
+uint16_t unk_word_ii
+uint16_t unk_word_jj
+struct DvdJumpCoordList coord_list
 ```
 
-## STRUCT_COORDS
+## struct DvdJumpRoofBalcony
 
-```
-+0x00:     nb               [WORD]
-+0x02:     STRUCT_COORD     [] * nb
+```c
+uint16_t x
+uint16_t y
+uint16_t unk_word_cc
+uint16_t unk_word_dd
+uint16_t unk_word_ee
 ```
 
-## STRUCT_COORD
+## struct DvdJumpCoordList
 
+```c
+uint16_t entry_count
+struct DvdJumpCoord[entry_count]
 ```
-+0x00:     y     [WORD]
-+0x02:     x     [WORD]
+
+## struct DvdJumpCoord
+
+```c
+uint16_t y
+uint16_t x
 ```
 
 # Example
