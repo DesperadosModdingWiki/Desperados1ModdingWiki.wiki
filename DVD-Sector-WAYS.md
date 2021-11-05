@@ -7,7 +7,7 @@
 
 ```c
 struct DvdWaysHeader
-for DvdWaysHeader.nb_entry {
+for DvdWaysHeader.entry_count {
     uint8_t waypoint_count
     for waypoint_count {
         struct DvdWaysWaypoint
@@ -18,8 +18,8 @@ for DvdWaysHeader.nb_entry {
 ## struct DvdWaysHeader
 
 ```c
-0x00   uint32_t   version    4
-0x04   uint16_t   NB_ENTRY   2
+0x00   uint32_t   version       4
+0x04   uint16_t   entry_count   2
 ```
 
 * `version` must be 0x0001
