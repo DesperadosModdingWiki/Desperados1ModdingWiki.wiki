@@ -46,7 +46,7 @@ uint16_t              unk_word_04
 * Recognized values for `type`:
 ```c
 0x00   ?
-0x01   stair
+0x01   stairs
 0x02   ladder
 0x03   wall
 ```
