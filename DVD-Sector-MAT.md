@@ -6,11 +6,11 @@
 # Structure
 
 ```c
-struct DvdMatHeader
-for (DvdMatHeader.entry_count):
-    struct DvdMatEntriesHeader
-    for (DvdMatEntries.entry_count):
-        struct DvdMatEntry
+struct DvdMatHeader header
+for (header.entry_count):
+    struct DvdMatEntriesHeader entries_header
+    for (entries_header.entry_count):
+        struct DvdMatEntry entry
 ```
 
 ## struct DvdMatHeader
