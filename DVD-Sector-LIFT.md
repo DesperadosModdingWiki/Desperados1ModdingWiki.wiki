@@ -6,51 +6,66 @@
 
 # Structure
 
-## File Header
-
-```
-+0x00: VERSION [DWORD]
-+0x04: NB_LIFTS [WORD]
-```
-
-* `VERSION` must be equal to 0x02.
-
-## Struct LIFT
-
-```
-+0x00:     sector_id         [WORD]
-+0x02:     type              [BYTE]
-+0x03:     unk_word_01       [WORD]
-+0x05:     unk_word_02       [WORD]
-+0x07:     unk_word_03       [WORD]
-+0x09:     unk_word_04       [WORD]
-+0x0B:     STRUCT_COORDS     []
-+0xXX:     StructCOORD       [0x06]
-+0xXX:     unk_word_04       [WORD]
+```c
+struct DvdLiftHeader
+for (DvdLiftHeader.entry_count)
+{
+    struct DvdLiftEntry
+}
 ```
 
-* STRUCT_COORDS is present when it is a wall that you can climb.
-* StructCOORD is the position of the character during the climbing of wall, ladder, stair, etc ...
 
-## type
+## struct DvdLiftHeader
 
-* 0x00: ????
-* 0x01: stair
-* 0x02: ladder
-* 0x03: wall
-
-## STRUCT_COORDS
-
-```
-+0x00:     nb               [WORD]
-+0x02:     STRUCT_COORD     [] * nb
+```c
+uint32_t   version
+uint16_t   entry_count
 ```
 
-## STRUCT_COORD
+* `version` must be `0x02`.
 
+## struct DvdLiftEntry
+
+```c
+uint16_t   sector_id
+uint8_t    type
+uint16_t   unk_word_01
+uint16_t   unk_word_02
+uint16_t   unk_word_03
+uint16_t   unk_word_04
+if (type == 0x03)
+{
+    struct Coords   coords
+}
+struct Coord   character_coord
+uint16_t       unk_word_04
 ```
-+0x00:     y     [WORD]
-+0x02:     x     [WORD]
+
+* `coords` is present when `type` is `0x03` (wall).
+* `coord` is the position of the character during the climbing of a wall, ladder, staircase etc.
+* Recognized values for `type`:
+```c
+0x00   ?
+0x01   stair
+0x02   ladder
+0x03   wall
+```
+
+## struct Coords
+
+```c
+uint16_t   entry_count
+for (entry_count)
+{
+    struct Coord
+}
+```
+
+## struct Coord
+
+```c
+uint16_t   y
+uint16_t   x
 ```
 
 # Example
