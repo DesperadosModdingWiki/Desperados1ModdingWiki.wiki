@@ -1,7 +1,7 @@
 # General
 
 * Loading screen text: _Loading map_
-* This sector contains the minimap
+* Contains the minimap
 * The minimap is a bz2-compressed RGB565 image
 
 # Specification
