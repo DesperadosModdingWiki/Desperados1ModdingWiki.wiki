@@ -7,11 +7,9 @@
 # Structure
 
 ```c
-struct DvdLiftHeader
-for (DvdLiftHeader.entry_count):
-    struct DvdLiftEntry
+struct DvdLiftHeader                      header
+struct DvdLiftEntry[header.entry_count]   entries
 ```
-
 
 ## struct DvdLiftHeader
 
