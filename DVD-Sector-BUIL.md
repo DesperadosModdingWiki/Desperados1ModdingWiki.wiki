@@ -1,7 +1,7 @@
 # General
 
 * Loading screen text: _Loading buildings_
-* This sector contains data about buildings, doors, trapdoors etc.
+* Contains information about buildings, doors, trapdoors etc.
 
 # Structure
 
