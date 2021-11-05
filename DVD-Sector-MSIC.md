@@ -6,47 +6,56 @@
 
 # Structure
 
-```
-struct file_header
-List <Struct MSIC Quiet>
-List <Struct MSIC Alert>
-List <Struct MSIC Fight>
-```
-
-## File Header
-
-```
-+0x00:     VERSION     [DWORD]
+```c
+struct DvdMsicHeader
+struct DvdMsicGreenEntries
+struct DvdMsicOrangeEntries
+struct DvdMsicRedEntries
 ```
 
-* `VERSION` must be equal to 0x01.
+## struct DvdMsicHeader
 
-## Struct MSIC Quiet
-
-```
-+0x00:     NB_ELEMS          [WORD]
-+0x02:     PASCAL_STRING     [] * NB_ELEMS
+```c
+uint32_t   version
 ```
 
-## Struct MSIC Alert
+* `version` must be `0x01`.
 
-```
-+0x00:     NB_ELEMS          [WORD]
-+0x02:     PASCAL_STRING     [] * NB_ELEMS
-```
+## struct DvdMsicGreenEntries
 
-## Struct MSIC Fight
-
-```
-+0x00:     NB_ELEMS          [WORD]
-+0x02:     PASCAL_STRING     [] * NB_ELEMS
+```c
+uint16_t   entry_count
+for (entry_count)
+{
+    struct DvdMsicFilename
+}
 ```
 
-## PASCAL_STRING
+## struct DvdMsicOrangeEntries
 
+```c
+uint16_t   entry_count
+for (entry_count)
+{
+    struct DvdMsicFilename
+}
 ```
-+0x00:     LENGTH_STR     [WORD]
-+0x02:     STR            [BYTE] * LENGTH_STR
+
+## struct DvdMsicRedEntries
+
+```c
+uint16_t   entry_count
+for (entry_count)
+{
+    struct DvdMsicFilename
+}
+```
+
+## struct DvdMsicFilename
+
+```c
+uint16_t       length
+char[length]   str
 ```
 
 ## Example (Level_01.dvd)
@@ -54,19 +63,19 @@ List <Struct MSIC Fight>
 ```
 Container:
     version = 1
-    StructMSICQuiet = Container:
-        nb_elems = 1
-        name = [
+    DvdMsicGreenEntries = Container:
+        entry_count = 1
+        filenames = [
         'green01.wav'
         ]
-    StructMSICAlert = Container:
-        nb_elems = 1
-        name = [
-        'orange02.wav'
-    ]
-    StructMSICFight = Container:
-        nb_elems = 1
-        name = [
-        'red00.wav'
-    ]
+    DvdMsicOrangeEntries = Container:
+        entry_count = 1
+        filenames = [
+            'orange02.wav'
+        ]
+    DvdMsicRedEntries = Container:
+        entry_count = 1
+        filenames = [
+            'red00.wav'
+        ]
 ```
