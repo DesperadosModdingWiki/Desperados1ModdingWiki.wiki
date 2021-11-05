@@ -5,67 +5,66 @@
 
 # Structure
 
-```
-struct dlgs_header
-for (dlgs_header.nb_entry) {
-    struct text_wave_entries
-}
-struct dlgs_tricks
-struct dlgs_objectives
-struct dlgs_debriefing
-+0x00 :     VERSION                [DWORD]
-+0x04 :     INDEX_TEXT            [DWORD]
-+0x08 :     INDEX_WAVE            [DWORD]
-+0x0C :     NB_ENTRY              [DWORD]
-+0x10 :     TEXT_WAVE_ENTRIES     [TEXT_WAVE_ENTRIES] * NB_ENTRY
+```c
+struct DvdDlgsHeader header
+for (header.entry_count):
+    struct DvdDlgsTextWaveEntries entries
+struct DvdDlgsTricks tricks
+struct DvdDlgsObjectives objectives
+struct DvdDlgsDebriefing debriefing
 ```
 
-* `VERSION` must be equal to 0x04
-* `INDEX_TEXT` is an Index that you can find in `Texts.res", it's a list of text dialog
-* `INDEX_WAVE` is an Index that you can find in `Texts.res", it's a list of wave file paths
-* The `nb of entry` of the index inside `Texts.res` and `NB_ENTRY` must be equal!
+## struct DvdDlgsHeader
 
-# TEXT_WAVE_ENTRIES
-
-```
-+0x00 :     UNK_DWORD_00     [DWORD]
-+0x04 :     UNK_DWORD_00     [DWORD]
-+0x08 :     UNK_DWORD_00     [DWORD]
+```c
+uint32_t version
+uint32_t index_text
+uint32_t index_wave
+uint32_t entry_count
+struct DvdDlgsTextWaveEntries[entry_count] entries
 ```
 
-TODO
+* `version` must be 0x04.
+* `index_text` is an index that you can find in `Texts.res`, it's a list of text dialogues.
+* `index_wave` is an index that you can find in `Texts.res`, it's a list of wave file paths.
+* The `nb of entry` of the index inside `Texts.res` and `entry_count` must be equal!
 
-# "Trick"
+## struct DvdDlgsTextWaveEntries
 
-The file is then followed by:
-```
-+0x00 :     INDEX        [DWORD]
-+0x04 :     NB_ENTRY     [DWORD]
-+0x08 :     ID           [DWORD] * NB_ENTRY
-```
-
-* Index can be found in `Texts.res`
-
-# "Objectives"
-
-The file is then followed by:
-```
-+0x00 :     INDEX        [DWORD]
-+0x04 :     NB_ENTRY     [DWORD]
-+0x08 :     ID           [DWORD] * NB_ENTRY
+```c
+uint32_t unk_dword_00
+uint32_t unk_dword_01
+uint32_t unk_dword_02
 ```
 
-* Index can be found in `Texts.res`
+## struct DvdDlgsTricks
 
-# "Debriefing"
-
-The file is then followed by:
-```
-+0x00 :     INDEX          [DWORD]
-+0x04 :     NB_ENTRY       [DWORD]
-+0x08 :     ID             [DWORD] * NB_ENTRY
-+0xXX :     NB_ENTRY_2     [DWORD]
-+0xXX :     ID_2           [DWORD] * NB_ENTRY_2
+```c
+uint32_t index
+uint32_t entry_count
+uint32_t[entry_count] ids
 ```
 
-* Index can be found in `Texts.res`
+* `index` can be found in `Texts.res`.
+
+## struct DvdDlgsObjectives
+
+```c
+uint32_t index
+uint32_t entry_count
+uint32_t[entry_count] ids
+```
+
+* `index` can be found in `Texts.res`.
+
+# struct DvdDlgsDebriefing
+
+```c
+uint32_t index
+uint32_t entry_count
+uint32_t[entry_count] ids
+uint32_t entry_count_2
+uint32_t[entry_count_2] ids_2
+```
+
+* `index` can be found in `Texts.res`.
