@@ -28,19 +28,19 @@ for (DvdScrpHeader.entry_count) {
 if (first_word == 0x01)
 {
     first_word --> ?
-    0x02   uint16_t? _unknown_02   2
-    0x04   uint16_t? _unknown_04   2
-    0x06   uint16_t? _unknown_06   2
-    0x08   uint16_t? _unknown_08   2
-    0x0A   uint8_t?  _unknown_0a   1
+    0x02   uint16_t? _unknown_word_01   2
+    0x04   uint16_t? _unknown_word_02   2
+    0x06   uint16_t? _unknown_word_03   2
+    0x08   uint16_t? _unknown_word_04   2
+    0x0A   uint8_t?  _unknown_byte_00   1
 }
 else
 {
     first_word --> coord_count
     0x02                     uint16_t[2]   y_and_x             4 * coord_count
-    0x02 + 4 * coord_count   uint16_t      _unknown_02         2
-    0x04 + 4 * coord_count   uint16_t      _unknown_04         2
-    0x06 + 4 * coord_count   uint8_t       classname_present   2
+    0x02 + 4 * coord_count   uint16_t      _unknown_word_01    2
+    0x04 + 4 * coord_count   uint16_t      _unknown_word_02    2
+    0x06 + 4 * coord_count   uint8_t       classname_present   1
     if (classname_present == 0x01)
     {
         0x07 + 4 * coord_count   uint16_t   classname_length    2
@@ -52,14 +52,14 @@ else
 # Example (Level1.DVD)
 
 ```
-[+] nb coordinate = 0x0006
+[+] coord_count = 0x0006
 [(920, 806), (900, 826), (922, 842), (883, 872), (846, 809), (882, 785)]
-[+] unk_word_01 = 0x0000
-[+] unk_word_02 = 0x0000
+[+] _unknown_word_01 = 0x0000
+[+] _unknown_word_02 = 0x0000
 [+] classname_present = 0x01
-[+] classename = "Zone_Boxeur_Ko_54709ec"
+[+] classname = "Zone_Boxeur_Ko_54709ec"
 ```
 
-* “Zone_Boxeur_Ko” means “boxer area”.
-* If we draw pink crosshair on those coordinate, they are near the boxer area.
-* Looks like those coordinate are here to “delimit” script execution
+* `Zone_Boxeur_Ko` means "boxer area".
+* If we draw a pink crosshair at those coordinates, it appears near the boxer area.
+* Looks like those coordinates are here to "delimit" script execution.
