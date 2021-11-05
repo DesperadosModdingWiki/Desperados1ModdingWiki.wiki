@@ -42,7 +42,8 @@ uint16_t              unk_word_04
 ```
 
 * `coords` is present when `type` is `0x03` (wall).
-* `coord` is the position of the character during the climbing of a wall, ladder, staircase etc.
+* `character_coord` is the position of the character during the climbing of a wall, ladder, staircase etc.
+* OpenDeathValley docs document the size of `character_coord` as `0x06`!
 * Recognized values for `type`:
 ```c
 0x00   ?
