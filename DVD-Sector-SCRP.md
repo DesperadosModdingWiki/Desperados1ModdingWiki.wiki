@@ -23,28 +23,25 @@ for (DvdScrpHeader.entry_count) {
 
 ## struct DvdScrpEntry
 
-Depending of the first WORD value read, entry are totally different.
-If first DWORD equal 0x01:
-
-```
-+0x00 :     FIRST_WORD      [WORD] // Equal to 1 in this case
-+0x02 :     UNK_WORD_01     [WORD]
-+0x04 :     UNK_WORD_02     [WORD]
-+0x06 :     UNK_WORD_03     [WORD]
-+0x08 :     UNK_WORD_04     [WORD]
-+0x0A :     UNK_BYTE_00     [BYTE]
-```
-
-If first WORD is different of 0x02:
-
-```
-+0x00 :                          FIRST_WORD / NB_COORDINATES     [WORD]
-+0x02 :                          Y / X                           [(WORD, WORD)] * NB_COORDINATES
-+0x02 + NB_COORDINATES * 4 :     UNK_WORD_01                     [WORD]
-+0x04 + NB_COORDINATES * 4 :     UNK_WORD_02                     [WORD]
-+0x06 + NB_COORDINATES * 4 :     CLASSNAME_PRESENT               [BYTE]
-+0x07 + NB_COORDINATES * 4 :     CLASSNAME_LENGTH                [WORD] // If CLASSNAME_PRESENT equal to 0x01
-+0x09 + NB_COORDINATES * 4 :     CLASSNAME                       [BYTE] * CLASSNAME_LENGTH
+```c
+0x00   uint16_t    first_word
+if (first_word == 0x01) {
+    0x00   uint16_t   first_word   2
+    0x02   uint16_t? _unknown_02   2
+    0x04   uint16_t? _unknown_04   2
+    0x06   uint16_t? _unknown_06   2
+    0x08   uint16_t? _unknown_08   2
+    0x0A   uint8_t?  _unknown_0a   1
+}
+else {
+    0x00                     uint16_t      coord_count         2
+    0x02                     uint16_t[2]   y_and_x             4 * coord_count
+    0x02 + 4 * coord_count   uint16_t      _unknown_02         2
+    0x04 + 4 * coord_count   uint16_t      _unknown_04         2
+    0x06 + 4 * coord_count   uint8_t       classname_present   2
+    0x07 + 4 * coord_count   uint16_t      classname_length    2
+    0x09 + 4 * coord_count   char[]        classname           classname_length
+}
 ```
 
 # Example (Level1.DVD)
