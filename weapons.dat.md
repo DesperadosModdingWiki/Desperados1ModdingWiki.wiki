@@ -124,8 +124,8 @@ uint16_t ammo_count
 uint16_t projectile_count
 uint16_t damage_area
 uint16_t unk_word_02
-uint16_t overheat
-uint16_t recover
+uint16_t overheat_speed
+uint16_t recovery_speed
 uint8_t unk_byte_01
 uint8_t unk_byte_02
 uint8_t unk_byte_03
