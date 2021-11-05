@@ -20,7 +20,7 @@ uint32_t   version
 uint16_t   entry_count
 ```
 
-* `version` must be 0x0001
+* `version` must be 0x01
 
 ## struct DvdWaysWaypoint
 
@@ -34,4 +34,4 @@ uint16_t             data_size
 uint8_t[data_size]   data
 ```
 
-* If `classname_present` is `0x01`, `data` is the name of a class that we can find in the associated `.scb` file.
+* If `classname_present` is 0x01, `data` is the name of a class that we can find in the associated `.scb` file.
