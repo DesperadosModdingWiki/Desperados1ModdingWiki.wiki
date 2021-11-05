@@ -22,7 +22,7 @@ uint16_t   entry_count
 
 * `version` must be 0x0001
 
-## strct DvdWaysWaypoint
+## struct DvdWaysWaypoint
 
 ```c
 uint16_t             y
