@@ -35,10 +35,10 @@ uint16_t   unk_word_03
 uint16_t   unk_word_04
 if (type == 0x03)
 {
-    struct Coords   coords
+    struct DvdLiftCoords   coords
 }
-struct Coord   character_coord
-uint16_t       unk_word_04
+struct DvdLiftCoord   character_coord
+uint16_t              unk_word_04
 ```
 
 * `coords` is present when `type` is `0x03` (wall).
@@ -51,7 +51,7 @@ uint16_t       unk_word_04
 0x03   wall
 ```
 
-## struct Coords
+## struct DvdLiftCoords
 
 ```c
 uint16_t   entry_count
@@ -61,7 +61,7 @@ for (entry_count)
 }
 ```
 
-## struct Coord
+## struct DvdLiftCoord
 
 ```c
 uint16_t   y
