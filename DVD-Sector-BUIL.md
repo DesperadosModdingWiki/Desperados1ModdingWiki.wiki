@@ -6,81 +6,84 @@
 # Structure
 
 ```c
-struct DvdBuilHeader
-for (DvdBuilHeader.building_count) {
-    struct DvdBuilBuildingEntry
-    for (DvdBuilBuildingEntry.door_count) {
+struct DvdBuilHeader header
+for (header.building_count):
+    struct DvdBuilBuildingEntry entry
+    for (entry.door_count):
         struct DvdBuilDoorEntry
         struct DvdBuilDoorFrontEntry
         struct DvdBuilDoorOnEntry
         struct DvdBuilDoorInEntry
-    }
-}
-uint32_t entry_count
-for (entry_count) {
+uint32_t unk_entry_count
+for (unk_entry_count):
     struct DvdBuilUnknownEntry
-}
 ```
 
 ## struct DvdBuilHeader
 
 ```c
-0x00   uint32_t   version          4
-0x04   uint16_t   building_count   2
+uint32_t version
+uint16_t building_count
 ```
+
+* `version` is untested.
 
 ## struct DvdBuilBuildingEntry
 
+```c
+uint16_t unk_word_00
+uint16_t unk_word_01
+uint16_t[unk_word_01] array_ns
+uint16_t door_count
 ```
-+0x00              : UNK_WORD_00     [WORD]
-+0x02              : UNK_WORD_01     [WORD] /* NB OF SOMETHING */
-+0x04              : ARRAY_NS        [WORD] * UNK_WORD_01
-+0x04 + UNK_WORD_01: NB_DOOR         [WORD]
-```
+
+* `unk_word_01` is the number of something
 
 ## struct DvdBuilDoorEntry
 
+```c
+uint8_t unk_byte_00
+uint8_t unk_byte_01
+uint8_t unk_byte_02
+uint8_t unk_byte_03
+uint8_t unk_byte_04
+uint8_t unk_byte_05
+uint8_t unk_byte_06
+uint8_t unk_byte_07
+uint8_t unk_byte_08
+uint8_t unk_byte_09
+uint16_t coord_count
+uint16_t[coord_count] y_x_pairs
 ```
-+0x00                    : UNK_BYTE_00       [BYTE] /* Type ? : 0x01 DOOR, 0x02, TRAPDOOR ? */
-+0x01                    : UNK_BYTE_01       [BYTE]
-+0x02                    : UNK_BYTE_02       [BYTE]
-+0x03                    : UNK_BYTE_03       [BYTE]
-+0x04                    : UNK_BYTE_04       [BYTE]
-+0x05                    : UNK_BYTE_05       [BYTE]
-+0x06                    : UNK_BYTE_06       [BYTE]
-+0x07                    : UNK_BYTE_07       [BYTE]
-+0x08                    : UNK_BYTE_08       [BYTE]
-+0x09                    : UNK_BYTE_09       [BYTE]
-+0x0A                    : NB_COORDINATE     [WORD]
-+0x0C + NB_COORDINATE * 2: [Y, X]            [WORD] * NB_COORDINATE * 2
-```
+
+* `unk_byte_00`: Type ? : 0x01 DOOR, 0x02, TRAPDOOR ?
 
 ## struct DvdBuilDoorFrontEntry
 
-```
-+0x00 :     ID_POINTS       [WORD]
-+0x02 :     Y               [WORD]
-+0x04 :     X               [WORD]
-+0x06 :     UNK_WORD_00     [WORD]
-+0x08 :     UNK_WORD_01     [WORD]
+```c
+uint16_t id_points
+uint16_t y
+uint16_t x
+uint16_t unk_word_00
+uint16_t unk_word_01
 ```
 
 ## struct DvdBuilDoorOnEntry
 
-```
-+0x00 :     Y               [WORD]
-+0x02 :     X               [WORD]
-+0x04 :     UNK_WORD_00     [WORD]
-+0x06 :     UNK_WORD_01     [WORD]
+```c
+uint16_t y
+uint16_t x
+uint16_t unk_word_00
+uint16_t unk_word_01
 ```
 
 ## struct DvdBuilDoorInsideEntry
 
-```
-+0x00 :     Y               [WORD]
-+0x02 :     X               [WORD]
-+0x04 :     UNK_WORD_00     [WORD]
-+0x06 :     UNK_WORD_01     [WORD]
+```c
+uint16_t y
+uint16_t x
+uint16_t unk_word_00
+uint16_t unk_word_01
 ```
 
 # Example
