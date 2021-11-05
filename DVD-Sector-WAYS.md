@@ -8,10 +8,12 @@
 ```c
 struct DvdWaysHeader 
 for DvdWaysHeader.entry_count:
-    uint8_t waypoint_count
+    uint16_t waypoint_count
     for waypoint_count:
         struct DvdWaysWaypoint
 ```
+
+* It is unclear whether `waypoint_count` is `uint16_t` or `uint8_t` (marked as `short` in OpenDeathValley docs).
 
 ## struct DvdWaysHeader
 
