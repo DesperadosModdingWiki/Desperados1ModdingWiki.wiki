@@ -43,8 +43,8 @@ else
     0x06 + 4 * coord_count   uint8_t       classname_present   2
     if (classname_present == 0x01)
     {
-        0x07 + 4 * coord_count   uint16_t      classname_length    2
-        0x09 + 4 * coord_count   char[]        classname           classname_length
+        0x07 + 4 * coord_count   uint16_t   classname_length    2
+        0x09 + 4 * coord_count   char[]     classname           classname_length
     }
 }
 ```
