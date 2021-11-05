@@ -2,7 +2,7 @@
 
 * Loading screen text: _Loading jump zones_
 * Contains information about jump locations where you can jump onto a horse from a roof or balcony
-* IDA VA (virtual address?): 0x004EFF80
+* IDA virtual address: 0x004EFF80
 
 # Structure
 
