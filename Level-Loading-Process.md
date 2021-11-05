@@ -19,4 +19,4 @@ During the loading screen, the following texts are/may be displayed (from Level 
 * Loading moving objects
 * Loading dialogues
 
-Each of these phases probably corresponds to a DVD file sector.
+Each of these phases corresponds to a DVD file sector.
