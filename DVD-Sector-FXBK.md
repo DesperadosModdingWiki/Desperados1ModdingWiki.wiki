@@ -4,7 +4,7 @@ Load FXs, Sounds, Exclamations files
 
 * VA: 0x57FF70
 
-## Specifications
+# Structure
 
 ```
 struct file_header
