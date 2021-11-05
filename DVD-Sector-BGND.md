@@ -4,17 +4,17 @@
 * Contains the minimap
 * The minimap is a bz2-compressed RGB565 image
 
-# Specification
+# Structure
 
-```
-+0x00                :     VERSION               [DWORD]
-+0x00                :     SIZE_FILENAME         [WORD]
-+0x02                :     FILENAME              [BYTE] * SIZE_FILENAME
-+0x02 + SIZE_FILENAME:     WIDTH                 [WORD]
-+0x04 + SIZE_FILENAME:     HEIGHT                [WORD]
-+0x06 + SIZE_FILENAME:     TYPE_COMPRESSION      [DWORD]
-+0x0A + SIZE_FILENAME:     LENGTH_COMPRESSED     [DWORD]
-+0x0E + SIZE_FILENAME:     DATA_COMPRESSED       [BYTE] * LENGTH_COMPRESSED
+```c
+uint32_t version
+uint16_t filename_length
+char[filename_length] filename
+uint16_t width
+uint16_t height
+uint32_t compression_type
+uint32_t compressed_data_length
+uint8_t[compressed_data_length] compressed_data
 ```
 
-The `VERSION` field must be equal to 0x04.
+* `version` must be 0x04.
