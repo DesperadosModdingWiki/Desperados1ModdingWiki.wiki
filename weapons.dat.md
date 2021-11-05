@@ -96,7 +96,7 @@
 
 This file contains 51-byte entries that define the properties of weapons.
 
-# Specification
+# Structure
 
 ```c
 struct DatFileHeader header
