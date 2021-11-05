@@ -1,7 +1,7 @@
 # General
 
 * Loading screen text: _Loading bonds_
-* This sector contains bonds, whatever those are - maybe patrols?
+* Contains bonds, whatever those are - maybe patrols?
 * Contains a list of coordinates?
 
 # Structure
