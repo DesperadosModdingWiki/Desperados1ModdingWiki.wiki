@@ -6,16 +6,16 @@
 # Structure
 
 ```c
-struct DvdScrpHeader
-for (DvdScrpHeader.entry_count):
-    struct DvdScrpEntry
+struct DvdScrpHeader header
+for (header.entry_count):
+    struct DvdScrpEntry entry
 ```
 
 ## struct DvdScrpHeader
 
 ```c
-uint32_t   version
-uint16_t   entry_count
+uint32_t version
+uint16_t entry_count
 ```
 
 * `version` must be 0x01
@@ -23,23 +23,23 @@ uint16_t   entry_count
 ## struct DvdScrpEntry
 
 ```c
-uint16_t                              first_word
+uint16_t first_word
 if (first_word == 0x01)
-    uint16_t                          unk_word_01
-    uint16_t                          unk_word_02
-    uint16_t                          unk_word_03
-    uint16_t                          unk_word_04
-    uint8_t                           unk_byte_00
+    uint16_t unk_word_01
+    uint16_t unk_word_02
+    uint16_t unk_word_03
+    uint16_t unk_word_04
+    uint8_t unk_byte_00
 else:
     for (first_word):
-        uint16_t                      y
-        uint16_t                      x
-    uint16_t                          unk_word_01
-    uint16_t                          unk_word_02
-    uint8_t                           classname_present
+        uint16_t y
+        uint16_t x
+    uint16_t unk_word_01
+    uint16_t unk_word_02
+    uint8_t classname_present
     if (classname_present == 0x01):
-        uint16_t                      classname_length
-        char[classname_length]        classname
+        uint16_t classname_length
+        char[classname_length] classname
 ```
 
 # Example (level_01.dvd)
