@@ -9,17 +9,17 @@
 struct DvdMatHeader
 for (DvdMatHeader.entry_count)
 {
-    struct Entries_00
-    for (Entries_00.entry_count)
+    struct DvdMatEntries_00
+    for (DvdMatEntries_00.entry_count)
     {
         uint8_t type
         if (type == 0x08)
         {
-            struct Entries_01_type_1
+            struct DvdMatEntries_01_type1
         }
         else
         {
-            struct Entries_02_type_2
+            struct DvdMatEntries_02_type2
         }
     }
 }
@@ -34,14 +34,14 @@ uint32_t   entry_count
 
 * `version` must be `0x04`
 
-## struct Entries_00
+## struct DvdMatEntries_00
 
 ```c
 uint16_t   unk_word_00
 uint16_t   entry_count
 ```
 
-## struct Entries_01
+## struct struct DvdMatEntries_01
 
 ```c
 uint8_t   ns_type
