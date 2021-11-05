@@ -7,16 +7,16 @@
 # Structure
 
 ```c
-struct DvdMsicHeader      header
-struct DvdMsicEntryList   green_entries
-struct DvdMsicEntryList   orange_entries
-struct DvdMsicEntryList   red_entries
+struct DvdMsicHeader header
+struct DvdMsicEntryList green_entries
+struct DvdMsicEntryList orange_entries
+struct DvdMsicEntryList red_entries
 ```
 
 ## struct DvdMsicHeader
 
 ```c
-uint32_t   version
+uint32_t version
 ```
 
 * `version` must be 0x01.
@@ -24,15 +24,15 @@ uint32_t   version
 ## struct DvdMsicEntryList
 
 ```c
-uint16_t                              entry_count
-struct DvdMsicFilename[entry_count]   entries
+uint16_t entry_count
+struct DvdMsicFilename[entry_count] entries
 ```
 
 ## struct DvdMsicFilename
 
 ```c
-uint16_t       filename_length
-char[length]   filename
+uint16_t filename_length
+char[length] filename
 ```
 
 ## Example (Level_01.dvd)
