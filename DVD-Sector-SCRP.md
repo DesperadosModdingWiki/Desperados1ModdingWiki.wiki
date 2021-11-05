@@ -26,7 +26,7 @@ for (DvdScrpHeader.entry_count) {
 ```c
 0x00   uint16_t    first_word   2
 if (first_word == 0x01) {
-    0x00   uint16_t   first_word   2
+    first_word --> ?
     0x02   uint16_t? _unknown_02   2
     0x04   uint16_t? _unknown_04   2
     0x06   uint16_t? _unknown_06   2
@@ -34,7 +34,7 @@ if (first_word == 0x01) {
     0x0A   uint8_t?  _unknown_0a   1
 }
 else {
-    0x00                     uint16_t      coord_count         2
+    first_word --> coord_count
     0x02                     uint16_t[2]   y_and_x             4 * coord_count
     0x02 + 4 * coord_count   uint16_t      _unknown_02         2
     0x04 + 4 * coord_count   uint16_t      _unknown_04         2
