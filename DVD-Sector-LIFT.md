@@ -16,8 +16,8 @@ for (DvdLiftHeader.entry_count):
 ## struct DvdLiftHeader
 
 ```c
-uint32_t   version
-uint16_t   entry_count
+uint32_t version
+uint16_t entry_count
 ```
 
 * `version` must be `0x02`.
@@ -25,16 +25,16 @@ uint16_t   entry_count
 ## struct DvdLiftEntry
 
 ```c
-uint16_t   sector_id
-uint8_t    type
-uint16_t   unk_word_01
-uint16_t   unk_word_02
-uint16_t   unk_word_03
-uint16_t   unk_word_04
+uint16_t sector_id
+uint8_t type
+uint16_t unk_word_01
+uint16_t unk_word_02
+uint16_t unk_word_03
+uint16_t unk_word_04
 if (type == 0x03):
-    struct DvdLiftCoords   coords
-struct DvdLiftCoord   character_coord
-uint16_t              unk_word_04
+    struct DvdLiftCoords coords
+struct DvdLiftCoord character_coord
+uint16_t unk_word_04
 ```
 
 * `coords` is present when `type` is `0x03` (wall).
