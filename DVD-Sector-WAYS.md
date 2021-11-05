@@ -6,13 +6,11 @@
 # Structure
 
 ```c
-struct DvdWaysHeader
-for DvdWaysHeader.entry_count {
+struct DvdWaysHeader 
+for DvdWaysHeader.entry_count:
     uint8_t waypoint_count
-    for waypoint_count {
+    for waypoint_count:
         struct DvdWaysWaypoint
-    }
-}
 ```
 
 ## struct DvdWaysHeader
