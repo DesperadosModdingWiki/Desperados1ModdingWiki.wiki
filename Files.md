@@ -1,7 +1,7 @@
-* Data\configuration\characters.dat
-* Data\configuration\weapons.dat
-* shaders\blit_fragment.txt
-* shaders\blit_vertex.txt
-* shaders\desperados_fragment.txt
-* shaders\fill_fragment.txt
-* shaders\video_fragment.txt
+* [Data\configuration\characters.dat](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/characters.dat)
+* [Data\configuration\weapons.dat](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/weapons.dat)
+* [shaders\blit_fragment.txt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders)
+* [shaders\blit_vertex.txt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders)
+* [shaders\desperados_fragment.txt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders)
+* [shaders\fill_fragment.txt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders)
+* [shaders\video_fragment.txt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders)
