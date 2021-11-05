@@ -60,13 +60,13 @@ char[length]   str
 
 ## Example (Level_01.dvd)
 
-```
+```python
 Container:
     version = 1
     DvdMsicGreenEntries = Container:
         entry_count = 1
         filenames = [
-        'green01.wav'
+            'green01.wav'
         ]
     DvdMsicOrangeEntries = Container:
         entry_count = 1
