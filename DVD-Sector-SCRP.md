@@ -1,7 +1,7 @@
 # General
 
-..[[DVD_File_Format#Type_Signature|SCRP]] (script) entries in the [[DVD File Format]].
-Contains scripts for a level?
+* Loading screen text: _Loading scripts_
+* Contains mission scripts
 
 # Structure
 
