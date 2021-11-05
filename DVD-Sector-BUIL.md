@@ -56,7 +56,11 @@ uint16_t coord_count
 uint16_t[coord_count] y_x_pairs
 ```
 
-* `unk_byte_00`: Type ? : 0x01 DOOR, 0x02, TRAPDOOR ?
+* Suspected values for `unk_byte_00`:
+```c
+0x01 door
+0x02 trapdoor
+```
 
 ## struct DvdBuilDoorFrontEntry
 
