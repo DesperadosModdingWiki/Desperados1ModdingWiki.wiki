@@ -1,6 +1,7 @@
 # General
 
-Contains dialog, objectives and debriefing text and sound.
+* Loading screen text: _Loading dialogues_
+* Contains dialogue, objectives and debriefing text and sound.
 
 # Structure
 
