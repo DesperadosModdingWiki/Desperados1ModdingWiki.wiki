@@ -27,7 +27,7 @@ for (DvdMatHeader.entry_count)
 
 ## struct DvdMatHeader
 
-```
+```c
 uint32_t   version
 uint32_t   entry_count
 ```
@@ -36,28 +36,36 @@ uint32_t   entry_count
 
 ## struct Entries_00
 
-```
-+0x00 :     unk_word_00     [WORD]
-+0x02 :     entry_count     [WORD]
+```c
+uint16_t   unk_word_00
+uint16_t   entry_count
 ```
 
 ## struct Entries_01
 
-```
-+0x00 :     ns_type     [BYTE]
+```c
+uint8_t   ns_type
 if (ns_type == 0x08)
 {
-    +0x01 :     unk_word_00     [WORD]
-    +0x03 :     coord_count     [WORD]
-    +0x05 :     [y, x]          [WORD] * coord_count
+    uint16_t   unk_word_00
+    uint16_t   coord_count
+    for (coord_count)
+    {
+        uint8_t   y
+        uint8_t   x
+    }
 }
 else
 {
-    +0x01 :     unk_dword_00     [DWORD]
-    +0x05 :     unk_dword_01     [DWORD]
-    +0x09 :     unk_byte_00      [BYTE]
-    +0x0A :     unk_dword_02     [DWORD]
-    +0x0E :     coord_count      [WORD]
-    +0x10 :     [y, x]           [WORD] * coord_count
+    uint32_t   unk_dword_00
+    uint32_t   unk_dword_01
+    uint8_t    unk_byte_00
+    uint32_t   unk_dword_02
+    uint16_t   coord_count
+    for (coord_count)
+    {
+        uint8_t   y
+        uint8_t   x
+    }
 }
 ```
