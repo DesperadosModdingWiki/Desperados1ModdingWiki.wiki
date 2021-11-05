@@ -2,7 +2,7 @@
 
 * Loading screen text: _Loading actors_
 * Contains information about interactable objects, such as PCs, NPCs and animals
-* IDA VA (virtual address?): 0x4ACD50
+* IDA virtual address: 0x4ACD50
 
 # Structure
 
