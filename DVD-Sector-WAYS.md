@@ -33,7 +33,7 @@ for DvdWaysHeader.entry_count:
 0x07   ?             _unknown_07          1
 0x08   uint8_t       data_is_class_name   1
 0x0a   uint16_t      data_size            2
-0x0c   uint8_t[]     data                 sizeof(uint8_t) * data_size
+0x0c   uint8_t[]     data                 data_size
 ```
 
 * `_unknown_04` + `_unknown_05` could be a single 16-bit field according to OpenDeathValley docs
