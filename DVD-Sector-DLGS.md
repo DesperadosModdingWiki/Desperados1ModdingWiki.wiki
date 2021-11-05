@@ -37,6 +37,9 @@ uint32_t unk_dword_01
 uint32_t unk_dword_02
 ```
 
+* OpenDeathValley docs say "TODO" here, but it looks like the meaning of the data in this struct has already been figured out.
+* Three unknown double words - maybe one for tricks, one for objectives and one for debriefing?
+
 ## struct DvdDlgsTricks
 
 ```c
