@@ -5,35 +5,39 @@
 
 # Structure
 
-```
-struct ways_header
-for ways_header.nb_entry {
-    short nb_waypoints
-    for nb_waypoints {
-        struct waypoint
+```c
+struct DvdWaysHeader
+for DvdWaysHeader.nb_entry {
+    uint8_t waypoint_count
+    for waypoint_count {
+        struct DvdWaysWaypoint
     }
 }
 ```
 
-## Struct WAYS
+## struct DvdWaysHeader
 
-```
-+0x00:     VERSION      [DWORD]
-+0x04:     NB_ENTRY     [WORD]
-```
-
-* `VERSION` must be equal to 0x01
-
-## Struct waypoint
-
-```
-+0x00:     Y_COORD                [WORD]
-+0x02:     X_COORD                [WORD]
-+0x04:     UNK_WORD_00            [WORD]
-+0x06:     UNK_WORD_01            [WORD]
-+0x08:     CLASS_NAME_PRESENT     [BYTE]
-+0x0A:     LENGTH_DATA            [WORD]
-+0x0C:     DATA                   [BYTE] * LENGTH_DATA
+```c
+0x00   uint32_t   version    4
+0x04   uint16_t   NB_ENTRY   2
 ```
 
-* If CLASS_NAME_PRESENT is equal t0 0x01, DATA is a classname that we can find in the associated `.scb` file
+* `version` must be 0x0001
+
+## strct DvdWaysWaypoint
+
+```c
+0x00   uint16_t?     Y_COORD              2
+0x02   uint16_t?     X_COORD              2
+0x04   ?             _unknown_04          1
+0x05   ?             _unknown_05          1
+0x06   ?             _unknown_06          1
+0x07   ?             _unknown_07          1
+0x08   bool          class_name_present   1
+0x0a   uint16_t      data_size            2
+0x0c   uint8_t[]     data                 sizeof(uint8_t) * data_size
+```
+
+* `_unknown_04` + `_unknown_05` could be a single 16-bit field according to OpenDeathValley docs
+* `_unknown_06` + `_unknown_07` could be a single 16-bit field according to OpenDeathValley docs
+* If `class_name_present` is `0x01`, `data` is a classname that we can find in the associated `.scb` file.
