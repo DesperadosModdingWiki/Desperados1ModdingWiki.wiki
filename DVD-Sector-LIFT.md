@@ -8,10 +8,8 @@
 
 ```c
 struct DvdLiftHeader
-for (DvdLiftHeader.entry_count)
-{
+for (DvdLiftHeader.entry_count):
     struct DvdLiftEntry
-}
 ```
 
 
@@ -33,10 +31,8 @@ uint16_t   unk_word_01
 uint16_t   unk_word_02
 uint16_t   unk_word_03
 uint16_t   unk_word_04
-if (type == 0x03)
-{
+if (type == 0x03):
     struct DvdLiftCoords   coords
-}
 struct DvdLiftCoord   character_coord
 uint16_t              unk_word_04
 ```
@@ -56,10 +52,8 @@ uint16_t              unk_word_04
 
 ```c
 uint16_t   entry_count
-for (entry_count)
-{
+for (entry_count):
     struct Coord
-}
 ```
 
 ## struct DvdLiftCoord
