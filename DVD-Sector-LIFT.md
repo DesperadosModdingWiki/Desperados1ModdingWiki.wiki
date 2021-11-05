@@ -51,9 +51,8 @@ uint16_t                   unk_word_04
 ## struct DvdLiftCoords
 
 ```c
-uint16_t             entry_count
-for (entry_count):
-    struct Coord
+uint16_t                    entry_count
+struct Coord[entry_count]   entries
 ```
 
 ## struct DvdLiftCoord
