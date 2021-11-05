@@ -16,8 +16,8 @@ for (DvdLiftHeader.entry_count):
 ## struct DvdLiftHeader
 
 ```c
-uint32_t version
-uint16_t entry_count
+uint32_t   version
+uint16_t   entry_count
 ```
 
 * `version` must be `0x02`.
@@ -51,7 +51,7 @@ uint16_t                   unk_word_04
 ## struct DvdLiftCoords
 
 ```c
-uint16_t   entry_count
+uint16_t             entry_count
 for (entry_count):
     struct Coord
 ```
