@@ -49,7 +49,7 @@ else
 }
 ```
 
-# Example (Level1.DVD)
+# Example (level_01.dvd)
 
 ```
 [+] coord_count = 0x0006
