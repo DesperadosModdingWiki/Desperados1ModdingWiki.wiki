@@ -101,7 +101,7 @@ This file contains 51-byte entries that define the properties of weapons.
 ```c
 struct DatFileHeader header
 for (header.entry_count):
-    struct DatWeapon
+    struct DatWeaponEntry entry
 ```
 
 ## struct DatFileHeader
@@ -113,7 +113,7 @@ uint16_t entry_count
 
 * `version` must be 0x04
 
-## struct DatWeapon
+## struct DatWeaponEntry
 
 ```c
 int32_t id
