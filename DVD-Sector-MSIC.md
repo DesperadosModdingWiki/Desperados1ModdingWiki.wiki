@@ -32,7 +32,7 @@ struct DvdMsicFilename[entry_count] entries
 
 ```c
 uint16_t filename_length
-char[length] filename
+char[filename_length] filename
 ```
 
 ## Example (Level_01.dvd)
