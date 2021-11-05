@@ -1,4 +1,5 @@
 * [.cpg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.cpg)
+* [.dat](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dat)
 * [.dvd](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvd)
 * [.dvf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvf)
 * [.dvm](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvm)
