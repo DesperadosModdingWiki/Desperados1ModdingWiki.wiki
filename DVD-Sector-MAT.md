@@ -1,6 +1,7 @@
 # General
 
-Defines the material for an area?
+* Loading screen text: _Loading materials_
+* Contains information about the materials each area consists of?
 
 # Structure
 
