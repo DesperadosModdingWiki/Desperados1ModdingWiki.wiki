@@ -15,8 +15,8 @@ for (DvdScrpHeader.entry_count) {
 ## struct DvdScrpHeader
 
 ```c
-0x00   uint32_t   version       4
-0x04   uint16_t   entry_count   2
+uint32_t   version
+uint16_t   entry_count
 ```
 
 * `version` must be `0x01`
@@ -24,27 +24,28 @@ for (DvdScrpHeader.entry_count) {
 ## struct DvdScrpEntry
 
 ```c
-0x00   uint16_t    first_word   2
+uint16_t    first_word
 if (first_word == 0x01)
 {
-    first_word --> ?
-    0x02   uint16_t? _unknown_word_01   2
-    0x04   uint16_t? _unknown_word_02   2
-    0x06   uint16_t? _unknown_word_03   2
-    0x08   uint16_t? _unknown_word_04   2
-    0x0A   uint8_t?  _unknown_byte_00   1
+    uint16_t   _unknown_word_01
+    uint16_t   _unknown_word_02
+    uint16_t   _unknown_word_03
+    uint16_t   _unknown_word_04
+    uint8_t    _unknown_byte_00
 }
 else
 {
-    first_word --> coord_count
-    0x02                     uint16_t[2]   y_and_x             4 * coord_count
-    0x02 + 4 * coord_count   uint16_t      _unknown_word_01    2
-    0x04 + 4 * coord_count   uint16_t      _unknown_word_02    2
-    0x06 + 4 * coord_count   uint8_t       classname_present   1
+    for (first_word) {
+        uint16_t y
+        uint16_t x
+    }
+    uint16_t   _unknown_word_01
+    uint16_t   _unknown_word_02
+    uint8_t    classname_present   1
     if (classname_present == 0x01)
     {
-        0x07 + 4 * coord_count   uint16_t   classname_length    2
-        0x09 + 4 * coord_count   char[]     classname           classname_length
+        uint16_t                 classname_length
+        char[classname_length]   classname
     }
 }
 ```
