@@ -1,5 +1,8 @@
 # General
 
+* Loading screen text: _Loading actors_
+* Contains information about interactable objects, such as PCs, NPCs, animals and special objects (such as the gold bag that can be picked up from the ground in level 1)
+
 ...
 IDA VA: 0x4ACD50
 
