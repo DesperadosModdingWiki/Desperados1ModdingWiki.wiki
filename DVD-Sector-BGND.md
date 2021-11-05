@@ -1,6 +1,6 @@
 # General
 
-Contains the minimap (RGB565 image bz2-compressed)
+This sector contains the minimap (RGB565 image bz2-compressed). Loading screen text: "Loading map".
 
 # Specification
 
