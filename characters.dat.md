@@ -133,7 +133,7 @@ This file contains 41-byte entries that define the properties of in-game charact
 ```c
 struct DatFileHeader
 for (DatFileHeader.entry_count) {
-    struct DatCharacter
+    struct DatCharacterEntry
 }
 ```
 
@@ -146,7 +146,7 @@ for (DatFileHeader.entry_count) {
 
 * `format_version` must be 0x0004
 
-## struct DatCharacter
+## struct DatCharacterEntry
 
 ```c
 0x00   int32_t   id            4
