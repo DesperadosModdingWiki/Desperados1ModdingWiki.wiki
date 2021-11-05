@@ -7,22 +7,14 @@
 
 ```c
 struct DvdMatHeader
-for (DvdMatHeader.entry_count)
-{
+for (DvdMatHeader.entry_count):
     struct DvdMatEntries_00
-    for (DvdMatEntries_00.entry_count)
-    {
+    for (DvdMatEntries_00.entry_count):
         uint8_t type
-        if (type == 0x08)
-        {
+        if (type == 0x08):
             struct DvdMatEntries_01_type1
-        }
-        else
-        {
+        else:
             struct DvdMatEntries_02_type2
-        }
-    }
-}
 ```
 
 ## struct DvdMatHeader
