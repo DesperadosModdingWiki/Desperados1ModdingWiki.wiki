@@ -6,18 +6,13 @@ No information.
 
 # RGB565 to RGB888 Conversion
 
-## Method 1
-
 ```c
 r8 = ((rgb565  >> 11)         << 8) / 32;
 g8 = (((rgb565 >>  5) & 0x3F) << 8) / 64;
 b8 = ((rgb565  >>  0) & 0x1F) << 8) / 32;
 ```
 
-* This method is documented in the OpenDeathValley docs.
-
-## Method 2
-
+An alternative method is documented in the OpenDeathValley docs:
 ```c
 r8 = (r5 * 527 + 23) >> 6
 g8 = (g6 * 259 + 33) >> 6
