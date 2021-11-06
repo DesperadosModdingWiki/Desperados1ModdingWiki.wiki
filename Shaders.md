@@ -125,7 +125,7 @@
 
 </details>
 
-* This shader seems to basically sample textures and mask out RGB(0, 255, 0) (color keying) as well as RGB(0, 0, 255).
+* This shader seems to basically sample textures and mask out RGB(0, 255, 0) (color keying?) as well as RGB(0, 0, 255) (alpha keying?).
 
 # fill_fragment
 
