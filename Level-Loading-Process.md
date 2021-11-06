@@ -1,4 +1,4 @@
-During the loading screen, the following texts are/may be displayed (from Level 1):
+During the loading screen, the following texts are/may be displayed (order based on Level 1 loading screen):
 * Loading parameters
 * Loading map
 * Loading pathfinder
