@@ -1,22 +1,23 @@
-During the loading screen, the following texts are/may be displayed (order based on Level 1 loading screen):
-* Loading parameters
-* Loading map
-* Loading pathfinder
-* Loading 3D elements
-* Loading areas
-* Loading waypoints
-* Loading actors
-* Loading sound
-* Loading music
-* Loading SFX info
-* Loading materials
-* Loading updates
-* Loading bonds
-* Loading links
-* Loading AI tactics
-* Loading buildings
-* Loading scripts
-* Loading moving objects
-* Loading dialogues
+During level loading, the DVD file defining the level is read. As each sector of the DVD file is read, a "Loading" text is displayed. The relationships between the DVD sectors and loading texts are as follows:
 
-Each of these phases corresponds to a DVD file sector.
+| Loading Screen Text    | DVD Sector Being Loaded |
+|------------------------|-------------------------|
+| Loading parameters     | MISC                    |
+| Loading map            | BGND                    |
+| Loading pathfinder     | MOVE                    |
+| Loading 3D elements    | SGHT                    |
+| Loading areas          | MASK                    |
+| Loading waypoints      | WAYS                    |
+| Loading actors         | ELEM                    |
+| Loading sound          | SND                     |
+| Loading music          | MSIC                    |
+| Loading SFX info       | FXBK                    |
+| Loading materials      | MAT                     |
+| Loading updates        | PAT                     |
+| Loading bonds          | BOND                    |
+| Loading links          | LIFT                    |
+| Loading AI tactics     | AI                      |
+| Loading buildings      | BUIL                    |
+| Loading scripts        | SCRP                    |
+| Loading moving objects | CART                    |
+| Loading dialogues      | DLGS                    |
