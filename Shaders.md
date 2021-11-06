@@ -30,7 +30,7 @@
 
 </details>
 
-* "Blit" here is referring to [bit blitting](https://en.wikipedia.org/wiki/Bit_blit)
+* `blit` is most likely referring to [bit blitting](https://en.wikipedia.org/wiki/Bit_blit)
 * This is probably somehow connected to [aqrit.cfg]((https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/aqrit.cfg)) because that file contains configuration variables that start with `Blt`.
 
 # blit_vertex
