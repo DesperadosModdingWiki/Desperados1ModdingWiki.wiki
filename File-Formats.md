@@ -1,34 +1,20 @@
-* [.cpg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.cpg)
-* [.dat](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dat)
-* [.dvd](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvd)
-* [.dvf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvf)
-* [.dvm](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvm)
-* [.fnt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.fnt)
-* [.fxg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.fxg)
-* [.log](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.log)
-* [.map](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.map)
-* [.pak](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.pak)
-* [.res](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.res)
-* [.sbk](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.sbk)
-* [.scb](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.scb)
-
-| Extension | Description               |                                                                              Link |
-|-----------|---------------------------|-----------------------------------------------------------------------------------|
-| .cfg      |                           | [.cfg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.cfg) |
-| .cpg      | Campaign configuration    | [.cpg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.cpg) |
-| .dat      | Arbitrary data            | [.dat](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dat) |
-| .dvd      | Level data                | [.dvd](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvd) |
-| .dvf      | Sprite and animation data | [.dvf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvf) |
-| .dvm      | Level map                 | [.dvm](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvm) |
-| .fnt      | Fonts                     | [.fnt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.fnt) |
-| .fxg      | Sound bank                | [.fxg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.fxg) |
-| .log      | Exception information     | [.log](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.log) |
-| .map      |                           | [.map](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.map) |
-| .pak      |                           | [.pak](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.pak) |
-| .res      | Resources                 | [.res](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.res) |
-| .sbk      | Sound table               | [.sbk](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.sbk) |
-| .scb      | Mission script bytecode   | [.scb](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.scb) |
-| .stf      | Link to a briefing file   | [.stf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.scb) |
-| .sxt      | Mission end sprite?       | [.sxt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.sxt) |
-| .tmp      |                           | [.tmp](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.tmp) |
-| .wav      | Wave sound file           | [.wav](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.wav) |
+| Extension                                                                         | Description               |
+|-----------------------------------------------------------------------------------|---------------------------|
+| [.cfg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.cfg) |                           |
+| [.cpg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.cpg) | Campaign configuration    |
+| [.dat](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dat) | Arbitrary data            |
+| [.dvd](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvd) | Level data                |
+| [.dvf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvf) | Sprite and animation data |
+| [.dvm](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.dvm) | Level map                 |
+| [.fnt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.fnt) | Fonts                     |
+| [.fxg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.fxg) | Sound bank                |
+| [.log](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.log) | Exception information     |
+| [.map](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.map) |                           |
+| [.pak](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.pak) |                           |
+| [.res](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.res) | Resources                 |
+| [.sbk](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.sbk) | Sound table               |
+| [.scb](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.scb) | Mission script bytecode   |
+| [.stf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.scb) | Link to a briefing file   |
+| [.sxt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.sxt) | Mission end sprite?       |
+| [.tmp](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.tmp) |                           |
+| [.wav](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.wav) | Wave sound file           |
