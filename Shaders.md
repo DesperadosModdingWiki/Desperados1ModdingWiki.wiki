@@ -62,7 +62,9 @@
 
 </details>
 
-* `sg3d` is probably referring to [SG3d](http://fatra.cnr.ncsu.edu/~hmitaso/gmslab/appdoc/sg3d42_tut.html), a tool that can produce pseudo-3D images out of 2D images. It seems likely that this is the technique by which the game's pseudo-3D rendering is implemented.
+* `sg3d` could be referring to:
+  * The [SolidGraph library](https://www.codeproject.com/articles/15554/solidgraph-cad-system).
+  * [SG3d](http://fatra.cnr.ncsu.edu/~hmitaso/gmslab/appdoc/sg3d42_tut.html), a tool that can produce pseudo-3D images out of 2D images by using masks and elevation layers - this sounds pretty similar to what Desperados is doing under the hood.
 
 # desperados_fragment
 
