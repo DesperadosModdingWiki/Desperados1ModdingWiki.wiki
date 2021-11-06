@@ -6,6 +6,7 @@ Welcome!
 
 * ### [APIs and Libraries](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/APIs-and-Libraries)
 * ### [Characters](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Characters)
+* ### [Development Screenshots](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Development-Screenshots)
 * ### [Files](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Files)
 * ### [File Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
 * ### [Level Loading Process](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Level-Loading-Process)
