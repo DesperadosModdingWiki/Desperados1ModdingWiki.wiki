@@ -67,6 +67,8 @@ General notes:
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-14.png)
 
+  * This screenshot demonstrates a jump zone, found in the JUMP section of the level 04 DVD file.
+
   ## Screenshot 15
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-15.png)
