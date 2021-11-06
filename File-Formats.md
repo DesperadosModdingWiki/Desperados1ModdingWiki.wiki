@@ -17,4 +17,5 @@
 | [.stf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.scb) | Link to a briefing file   |
 | [.sxt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.sxt) | Mission end sprite?       |
 | [.tmp](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.tmp) |                           |
+| [.txt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.txt) | Text file, shader source  |
 | [.wav](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.wav) | Wave sound file           |
