@@ -155,6 +155,8 @@ General notes:
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-36.png)
 
+  * According to [this YouTube video](https://youtu.be/B9xJWFjc0Rk?t=126) the kind of enemy sitting on the chair in this screenshot first appears in level 17. Apparently he was originally meant to appear much earlier on in the game.
+
   ## Screenshot 37
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-37.png)
