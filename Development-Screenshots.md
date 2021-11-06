@@ -153,6 +153,8 @@ General notes:
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-34.png)
 
+  * This screenshot is demonstrating an enemy patrol route.
+
   ## Screenshot 35
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-35.png)
