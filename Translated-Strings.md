@@ -1,4 +1,4 @@
-Plain-text strings that are in French should be listed here so they can be translated.
+Plain-text strings should be listed here so the strings that are in French can be translated.
 
 # Animations
 
