@@ -121,6 +121,8 @@
 
 </details>
 
+* This shader seems to basically sample textures and mask out RGB(0, 255, 0) (color keying) as well as RGB(0, 0, 255).
+
 # fill_fragment
 
 <details>
@@ -136,6 +138,8 @@
   }
   ```
 </details>
+
+* The purpose of this shader seems to be simply to fill an area with a certain color.
 
 # video_fragment
 
@@ -172,3 +176,5 @@
   ```
 
 </details>
+
+* This shader seems to convert YUV pixels contained by the .bik(?) videos to RGBA pixels.
