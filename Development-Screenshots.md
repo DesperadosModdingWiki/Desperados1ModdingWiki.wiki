@@ -4,7 +4,7 @@ These editor screenshots were originally uploaded to [gameswelt.de](https://www.
 
 General notes:
 
-* "SB" in "SB ANIMATOR" and "SB LEVEL EDITOR" means SpellBound, the developer of the game.
+* "SB" in "SB ANIMATOR" and "SB LEVEL EDITOR" means Spellbound, the developer of the game.
 
 # The Screenshots
 
