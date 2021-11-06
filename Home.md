@@ -4,6 +4,7 @@ Welcome!
 
 ## Contents
 
+* ### [APIs and Libraries](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/APIs-and-Libraries)
 * ### [Characters](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Characters)
 * ### [Files](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Files)
 * ### [File Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/File-Formats)
