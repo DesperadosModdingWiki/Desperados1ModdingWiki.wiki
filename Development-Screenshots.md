@@ -73,6 +73,8 @@ General notes:
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-15.png)
 
+  * This screenshot demonstrates a lift zone, found in the LIFT section of the level 04 DVD file.
+
   ## Screenshot 16
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-16.png)
