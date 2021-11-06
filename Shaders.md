@@ -30,7 +30,7 @@
 
 </details>
 
-* What does "blit" mean? Is it related to the `BltMirror`, `BltNoTearing` and `ForceBltNoTearing` configuration variables in aqrit.cfg?
+* What does "blit" mean? Is it related to the `BltMirror`, `BltNoTearing` and `ForceBltNoTearing` configuration variables in [aqrit.cfg](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/aqrit.cfg)?
 
 # blit_vertex
 
