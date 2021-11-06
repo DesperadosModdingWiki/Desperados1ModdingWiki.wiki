@@ -8,9 +8,8 @@
 
 # General
 
+* The game originally used DDraw (DirectDraw) for rendering, but DDraw is now deprecated and the game uses OpenGL instead. As such, the shaders are written in [GLSL](https://www.khronos.org/opengl/wiki/Core_Language_(GLSL)). The game also uses SDL2, but only for event handling, not rendering.
 * The shader code below has been slightly modified to make ite more readable
-* The shaders are written in [GLSL](https://www.khronos.org/opengl/wiki/Core_Language_(GLSL))
-* OpenGL is used for rendering (SDL2 is used by the game but only for event handling)
 
 # blit_fragment
 
