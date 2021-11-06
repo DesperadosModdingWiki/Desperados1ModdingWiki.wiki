@@ -1,8 +1,8 @@
 # General
 
-No information.
+All(?) graphics in the game are stored in the RGB565 pixel format. This means that each pixel occupies two bytes: 5 bits for red, 6 bits for green and 5 bits for blue. The green channel has been chosen to be 6-bit because the human eye is more sensitive to shades of green than shades of red or blue.
 
-
+There is no alpha (transparent) channel in RGB565 images.
 
 # RGB565 to RGB888 Conversion
 
