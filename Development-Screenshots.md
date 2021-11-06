@@ -2,7 +2,11 @@
 
 These editor screenshots were originally uploaded to [gameswelt.de](https://www.gameswelt.de/desperados-wanted-dead-or-alive/screenshots/uebersicht-182172) by Andreas Philipp on 2000-11-07. While they are of low quality, they still contain useful information for modders.
 
-# Screenshots
+General notes:
+
+* The animating program is labeled "SB ANIMATOR" and the level editor is labeled "SB LEVEL EDITOR". It is unclear what this means, but the level editor bears significant resemblance to the [SB Pro level editor](https://www.youtube.com/watch?v=_R9f-eAwb9Y). SB is short for [Steel Beasts](https://en.wikipedia.org/wiki/Steel_Beasts), a video game/tank simulator developed by eSim games in 2000, which is also when Desperados: Wanted Dead or Alive was in development. TODO: Research the possible connection between the two games. Same publisher? Same developer?
+
+# The Screenshots
 
 <details>
   <summary>48 Images</summary>
