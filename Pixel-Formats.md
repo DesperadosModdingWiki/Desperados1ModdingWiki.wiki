@@ -9,10 +9,9 @@ No information.
 ## Method 1
 
 ```c
-uint16_t rgb565_pixel;
-uint8_t r8 = (rgb565_pixel >> 11 << 8) / 32;
-uint8_t g8 = (((rgb565_pixel >> 5) & 0x3F) << 8) / 64;
-uint8_t b8 = ((rgb565_pixel & 0x1F) << 8) / 32;
+r8 = ((rgb565  >> 11)         << 8) / 32;
+g8 = (((rgb565 >>  5) & 0x3F) << 8) / 64;
+b8 = ((rgb565  >>  0) & 0x1F) << 8) / 32;
 ```
 
 * This method is documented in the OpenDeathValley docs.
