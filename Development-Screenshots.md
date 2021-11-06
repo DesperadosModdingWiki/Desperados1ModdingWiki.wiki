@@ -67,13 +67,13 @@ General notes:
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-14.png)
 
-  * This screenshot demonstrates a jump zone, found in the JUMP section of the level 04 DVD file.
+  * This screenshot demonstrates a jump zone, found in the JUMP sector of the corresponding DVD file.
 
   ## Screenshot 15
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-15.png)
 
-  * This screenshot demonstrates a lift zone, found in the LIFT section of the level 04 DVD file.
+  * This screenshot demonstrates a lift zone, found in the LIFT sector of the corresponding file.
 
   ## Screenshot 16
 
@@ -146,6 +146,8 @@ General notes:
   ## Screenshot 33
 
   ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-33.png)
+
+  * This screenshot seems to be demonstrating the inaccessible areas of the map, found in the MOVE sector of the corresponding DVD file.
 
   ## Screenshot 34
 
