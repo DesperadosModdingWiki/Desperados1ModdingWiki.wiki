@@ -2,7 +2,7 @@
 
 All(?) graphics in the game are stored in the RGB565 pixel format. This means that each pixel occupies two bytes: 5 bits for red, 6 bits for green and 5 bits for blue. The green channel has been chosen to be 6-bit because the human eye is more sensitive to shades of green than shades of red or blue.
 
-There is no alpha (transparent) channel in RGB565 images. Instead, transparency is denoted by RGB565(0, 63, 0)/RGB888(0, 255, 0) as well as RGB565(0, 0, 31)/RGB888(0, 0, 255) - these two different types of transparent serve different purposes. It is so far unclear why they need to be separated, but these two colors (fully green and fully blue) are masked away in the [desperados_fragment shader](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders#desperados_fragment). 
+There is no alpha (transparent) channel in RGB565 images. Instead, transparency is denoted by RGB565(0, 63, 0)/RGB888(0, 255, 0) as well as RGB565(0, 0, 31)/RGB888(0, 0, 255) - these two different types of transparent serve different purposes. It is so far unclear why they need to be separated, but these two colors (fully green and fully blue) are masked out (made transparent) in the [desperados_fragment shader](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders#desperados_fragment).
 
 # RGB565 to RGB888 Conversion
 
