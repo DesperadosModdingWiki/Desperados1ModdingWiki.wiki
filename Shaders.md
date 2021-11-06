@@ -62,7 +62,7 @@
 
 </details>
 
-* `sg3d` is probably referring to [SG3d](http://fatra.cnr.ncsu.edu/~hmitaso/gmslab/appdoc/sg3d42_tut.html), a tool that can produce pseudo-3D images out of 2D images. It seems likely that this is the technique through which the game's pseudo-3D rendering is implemented.
+* `sg3d` is probably referring to [SG3d](http://fatra.cnr.ncsu.edu/~hmitaso/gmslab/appdoc/sg3d42_tut.html), a tool that can produce pseudo-3D images out of 2D images. It seems likely that this is the technique by which the game's pseudo-3D rendering is implemented.
 
 # desperados_fragment
 
