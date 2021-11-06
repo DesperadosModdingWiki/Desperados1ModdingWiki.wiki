@@ -1,0 +1,3 @@
+# General
+
+These editor screenshots were originally uploaded to [gameswelt.de](https://www.gameswelt.de/desperados-wanted-dead-or-alive/screenshots/uebersicht-182172) by Andreas Philipp on 2000-11-07. While they are of low quality, they still contain useful information for modders.
