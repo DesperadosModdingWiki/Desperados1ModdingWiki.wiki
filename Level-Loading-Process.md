@@ -1,4 +1,6 @@
-During level loading, the DVD file defining the level is read. As each sector of the DVD file is read, a "Loading" text is displayed. The relationships between the DVD sectors and loading texts are as follows:
+# General
+
+During level loading, the DVD file defining the level is read. As each sector of the DVD file is read, a "Loading" text is displayed. The relationships between the loading screen text and the DVD file is as follows:
 
 | Loading Screen Text    | DVD Sector Being Loaded |
 |------------------------|-------------------------|
