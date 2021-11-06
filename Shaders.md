@@ -33,121 +33,138 @@
 
 # blit_vertex
 
-```glsl
-out     vec2 var_uv;
-in      vec4 sg3d_position0;
-uniform vec4 sg3d_transform;
-uniform vec4 sg3d_uv;
+<details>
+  <summary>blit_vertex.txt</summary>
 
-void main()
-{
-    gl_Position = sg3d_position0;
+  ```glsl
+  out     vec2 var_uv;
+  in      vec4 sg3d_position0;
+  uniform vec4 sg3d_transform;
+  uniform vec4 sg3d_uv;
+  
+  void main()
+  {
+      gl_Position = sg3d_position0;
+  
+      gl_Position.xy =
+          gl_Position.xy
+          * sg3d_transform.xy
+          + sg3d_transform.zw;
+      
+      var_uv =
+          sg3d_position0.xy
+          * sg3d_uv.xy
+          + sg3d_uv.zw;
+  }
+  ```
 
-    gl_Position.xy =
-        gl_Position.xy
-        * sg3d_transform.xy
-        + sg3d_transform.zw;
-    
-    var_uv =
-        sg3d_position0.xy
-        * sg3d_uv.xy
-        + sg3d_uv.zw;
-}
-```
+</details>
 
 # desperados_fragment
 
-```glsl
-in      vec2      var_uv;
-out     vec4      var_out;
-uniform sampler2D TEXTURE_RGB;
-uniform sampler2D TEXTURE_ALPHA;
-uniform vec4      colorkey_rgb;
-uniform vec4      alphakey_rgb;
-uniform vec4      constant_color;
-uniform vec4      alpha_constants;
+<details>
+  <summary>desperados_fragment.txt</summary>
 
-void main()
-{
-    var_out = texture(TEXTURE_RGB, var_uv);
+  ```glsl
+  in      vec2      var_uv;
+  out     vec4      var_out;
+  uniform sampler2D TEXTURE_RGB;
+  uniform sampler2D TEXTURE_ALPHA;
+  uniform vec4      colorkey_rgb;
+  uniform vec4      alphakey_rgb;
+  uniform vec4      constant_color;
+  uniform vec4      alpha_constants;
+  
+  void main()
+  {
+      var_out = texture(TEXTURE_RGB, var_uv);
+  
+  #ifdef COLORKEY
+      // color keying (cutout if color)
+      {
+          vec3 diff = var_out.rgb - colorkey_rgb.rgb;
+          if (dot(diff, diff) < 0.00005)
+          {
+              var_out.a = 0;
+          }
+      }
+  #endif
+  
+      // alpha keying (multiply background if color)
+      {
+          vec3 diff = var_out.rgb - alphakey_rgb.rgb;
+          if (dot(diff, diff) < 0.00005)
+          {
+              var_out = vec4(0, 0, 0, alphakey_rgb.a);
+          }
+      }
+  
+  #ifdef ALPHA
+  #ifdef ALPHARED
+      float alpha = texture(TEXTURE_ALPHA, var_uv).r;
+  #else
+      float alpha = texture(TEXTURE_ALPHA, var_uv).b;
+  #endif
+      var_out.a *=
+          min(alpha, alpha_constants.z)
+          * alpha_constants.x
+          + alpha_constants.y;
+  #endif
+  
+      var_out *= constant_color;
+  }
+  ```
 
-#ifdef COLORKEY
-    // color keying (cutout if color)
-    {
-        vec3 diff = var_out.rgb - colorkey_rgb.rgb;
-        if (dot(diff, diff) < 0.00005)
-        {
-            var_out.a = 0;
-        }
-    }
-#endif
-
-    // alpha keying (multiply background if color)
-    {
-        vec3 diff = var_out.rgb - alphakey_rgb.rgb;
-        if (dot(diff, diff) < 0.00005)
-        {
-            var_out = vec4(0, 0, 0, alphakey_rgb.a);
-        }
-    }
-
-#ifdef ALPHA
-#ifdef ALPHARED
-    float alpha = texture(TEXTURE_ALPHA, var_uv).r;
-#else
-    float alpha = texture(TEXTURE_ALPHA, var_uv).b;
-#endif
-    var_out.a *=
-        min(alpha, alpha_constants.z)
-        * alpha_constants.x
-        + alpha_constants.y;
-#endif
-
-    var_out *= constant_color;
-}
-```
+</details>
 
 # fill_fragment
 
+<details>
+  <summary>fill_fragment.txt</summary>
 
-```glsl
-out     vec4 var_out;
-uniform vec4 fillcolor;
-
-void main()
-{
-    var_out = fillcolor;
-}
-```
+  ```glsl
+  out     vec4 var_out;
+  uniform vec4 fillcolor;
+  
+  void main()
+  {
+      var_out = fillcolor;
+  }
+  ```
+</details>
 
 # video_fragment
 
+<details>
+  <summary>video_fragment.txt</summary>
 
-```glsl
-in      vec2      var_uv;
-out     vec4      var_out;
-uniform sampler2D TEXTURE_VIDEO_Y;
-uniform sampler2D TEXTURE_VIDEO_U;
-uniform sampler2D TEXTURE_VIDEO_V;
+  ```glsl
+  in      vec2      var_uv;
+  out     vec4      var_out;
+  uniform sampler2D TEXTURE_VIDEO_Y;
+  uniform sampler2D TEXTURE_VIDEO_U;
+  uniform sampler2D TEXTURE_VIDEO_V;
+  
+  const mat3 yuv2rgb = mat3(
+      1.000,  0.000,  1.596,
+      1.000, -0.391, -0.813,
+      1.000,  2.018,  0.000
+  );
+  
+  void main()
+  {
+      float y = texture(TEXTURE_VIDEO_Y, var_uv).x;
+      float u = texture(TEXTURE_VIDEO_U, var_uv).x;
+      float v = texture(TEXTURE_VIDEO_V, var_uv).x;
+  
+      vec3 rgb = vec3(
+          1.1643 * (y - 0.0625),
+          u - 0.5,
+          v - 0.5
+      ) * yuv2rgb;
+  
+      var_out = vec4(rgb, 1.0);
+  }
+  ```
 
-const mat3 yuv2rgb = mat3(
-    1.000,  0.000,  1.596,
-    1.000, -0.391, -0.813,
-    1.000,  2.018,  0.000
-);
-
-void main()
-{
-    float y = texture(TEXTURE_VIDEO_Y, var_uv).x;
-    float u = texture(TEXTURE_VIDEO_U, var_uv).x;
-    float v = texture(TEXTURE_VIDEO_V, var_uv).x;
-
-    vec3 rgb = vec3(
-        1.1643 * (y - 0.0625),
-        u - 0.5,
-        v - 0.5
-    ) * yuv2rgb;
-
-    var_out = vec4(rgb, 1.0);
-}
-```
+</details>
