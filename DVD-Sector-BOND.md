@@ -1,7 +1,7 @@
 # General
 
 * Loading screen text: _Loading bonds_
-* Contains bonds, whatever those are - maybe patrols?
+* Contains bonds, whatever those are - maybe patrols? Or sections of the map that are connected, e.g. the entry and exit point of a staircase or ladder?
 * Contains a list of coordinates?
 
 # Structure
