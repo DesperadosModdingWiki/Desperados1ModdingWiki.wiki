@@ -65,6 +65,7 @@
 * `sg3d` could be referring to:
   * The [SolidGraph library](https://www.codeproject.com/articles/15554/solidgraph-cad-system).
   * [SG3d](http://fatra.cnr.ncsu.edu/~hmitaso/gmslab/appdoc/sg3d42_tut.html), a tool that can produce pseudo-3D images out of 2D images by using masks and elevation layers - this sounds pretty similar to what Desperados is doing under the hood.
+* SG3d and SolidGraph could be related, who knows.
 
 # desperados_fragment
 
