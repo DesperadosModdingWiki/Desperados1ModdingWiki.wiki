@@ -5,8 +5,8 @@ These editor screenshots were originally uploaded to [gameswelt.de](https://www.
 # Screenshots
 
 <details>
-  <summary>48 Images</summary>
-
-    ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-01.png)
-
+  <summary>Summary</summary>
+  
+  ![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/development/screenshot-01.png)
+  
 </details>
