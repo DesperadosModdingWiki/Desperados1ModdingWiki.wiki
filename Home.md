@@ -13,6 +13,7 @@ Welcome!
 * ### [Levels](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Levels)
 * ### [Miscellaneous Notes](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Miscellaneous-Notes)
 * ### [Mission Script Virtual Machine](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Mission-Script-Virtual-Machine)
+* ### [Pixel Formats](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Pixel-Formats)
 * ### [Related Work](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Related-Work)
 * ### [Shaders](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Shaders)
 * ### [Translated Strings](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Translated-Strings)
