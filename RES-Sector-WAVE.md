@@ -1,20 +1,32 @@
-## ‘WAVE’
+# General
 
-### Resource Header
+This sector contains a list of paths to .wave files.
 
+# Structure
+
+```c
+struct WaveSectorHeader header
+for (header.entry_count):
+    struct WaveEntry entry
 ```
+
+## struct WaveSectorHeader
+
+```c
+uint32_t unk_dword_00
+uint16_t entry_count
 + 0x00: UNK_DWORD_00 [DWORD]
 + 0x04: NB_ENTRY [WORD]
 ```
 
-Entries are path to wave file in this format:
+## struct WaveEntry
 
-```
-+ 0x00: LENGTH [WORD]
-+ 0x02: PATH_STR [BYTE] * LENGTH
+```c
+uint16_t path_length
+char[path_length] wav_path
 ```
 
-### Example (Expressions.res)
+# Example (expressions.res)
 
 ```
 00000000 53 52 45 53 00 01 00 00 33 00 00 00 57 41 56 45 SRES....3...WAVE
