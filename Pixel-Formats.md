@@ -20,7 +20,7 @@ g8 = (((rgb565 >>  5) & 0x3F) << 8) / 64;
 b8 = ((rgb565  >>  0) & 0x1F) << 8) / 32;
 ```
 
-TODO: Compare the two methods to see which one is more accurate.
+TODO: Compare the two methods to see which one is more accurate (or if they even are different).
 
 # RGB888 to RGB565 Conversion
 
