@@ -1,6 +1,6 @@
 # Contents
 
-```
+```python
 ;;; www.bitpatch.com ;;;
 
 RealDDrawPath            = AUTO
