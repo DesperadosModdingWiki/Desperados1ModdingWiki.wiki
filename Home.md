@@ -29,10 +29,11 @@ Welcome! This wiki is intended for all Desperados: Wanted Dead or Alive modding 
 
 ## Special Thanks
 
-All the following people were instrumental in the creation of this base of knowledge:
+The following people were instrumental in the creation of this base of knowledge:
 
 * The OpenDeathValley team
   * [w4kfu](https://github.com/w4kfu)
   * [swick](https://github.com/swick)
 * herbert3000
 * YetiWizard (also known as Specop75)
+* [ihonen](https://github.com/ihonen)
