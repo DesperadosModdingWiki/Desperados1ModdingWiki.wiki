@@ -1,10 +1,15 @@
 # List of Files
 
-* shaders\blit_fragment.txt
-* shaders\blit_vertex.txt
-* shaders\desperados_fragment.txt
-* shaders\fill_fragment.txt
-* shaders\video_fragment.txt
+<details>
+  <summary>*.txt</summary>
+
+  * shaders\blit_fragment.txt
+  * shaders\blit_vertex.txt
+  * shaders\desperados_fragment.txt
+  * shaders\fill_fragment.txt
+  * shaders\video_fragment.txt
+
+</details>
 
 # General
 
