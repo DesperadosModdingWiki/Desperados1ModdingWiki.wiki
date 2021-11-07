@@ -22,3 +22,7 @@ Welcome!
 ## TODO
 
 * ### [TODO: Research](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/TODO:-Research)
+
+## Contributing
+
+* Everyone's contribution is welcome! Please contact one of the [DesperadosModdingWiki members](https://github.com/orgs/DesperadosModdingWiki/people) if you wish to become a contributor.
