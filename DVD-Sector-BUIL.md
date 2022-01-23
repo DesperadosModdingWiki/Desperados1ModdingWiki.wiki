@@ -14,7 +14,7 @@ for (header.building_count):
         struct DvdBuilDoorFrontEntry
         struct DvdBuilDoorOnEntry
         struct DvdBuilDoorInEntry
-uint32_t unk_entry_count
+uint16_t unk_entry_count
 for (unk_entry_count):
     struct DvdBuilUnknownEntry
 ```
