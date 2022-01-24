@@ -20,6 +20,8 @@ for (unk_entry_count):
 ```
 
 * It seems that the unknown entries are strongly related to temporary obstacles in the map, such as locked doors, structures that can be blown up and mission/task areas the player has to stay within (such as in the tutorial levels).
+* The unknown entries can also be related to fixed positions of characters.
+* The size of the unknown entries after the entry count seems to be a multiple of 40 bytes in most cases, so that is probably a pretty good starting point for further investigation.
 
 ## struct DvdBuilHeader
 
