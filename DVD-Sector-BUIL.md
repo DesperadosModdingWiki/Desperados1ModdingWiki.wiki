@@ -19,6 +19,8 @@ for (unk_entry_count):
     struct DvdBuilUnknownEntry
 ```
 
+* It seems that the unknown entries are strongly related to temporary obstacles in the map, such as locked doors, structures that can be blown up and mission/task areas the player has to stay within (such as in the tutorial levels).
+
 ## struct DvdBuilHeader
 
 ```c
