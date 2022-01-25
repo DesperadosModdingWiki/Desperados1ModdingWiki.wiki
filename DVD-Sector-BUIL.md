@@ -43,6 +43,7 @@ uint16_t door_count
 ```
 
 * `unk_word_01` is the number of something
+* It looks like `unk_word_01` could be the number of characters inside the building. The following entries could be information about the characters.
 
 ## struct DvdBuilDoorEntry
 
