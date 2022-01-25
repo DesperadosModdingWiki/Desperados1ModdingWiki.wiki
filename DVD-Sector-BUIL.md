@@ -44,11 +44,11 @@ uint16_t door_count
 
 Trying to figure out the meaning of the flags:
 
-| Level | People | Color | Locked | Flags    |
-|-------|--------|-------|--------|----------|
-| 01    | 0      | G     | N      | 00000101 |
-| 01    | 1      | B     | N      | 00100011 |
-| 09    | 2      | R     | Y      | 00011100 |
+| Level | People | Color | Locked | Unlockable | Flags    |
+|-------|--------|-------|--------|------------|----------|
+| 01    | 0      | G     | N      |            | 00000101 |
+| 01    | 1      | B     | N      |            | 00100011 |
+| 09    | 2      | R     | N      |            | 00011100 |
 
 ## struct DvdBuilDoorEntry
 
