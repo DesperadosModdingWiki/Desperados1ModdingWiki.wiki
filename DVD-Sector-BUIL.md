@@ -38,7 +38,7 @@ uint16_t[unk_word_01] array_ns
 uint16_t door_count
 ```
 
-* `unk_word_00` seems to be a bunch of boolean flags OR'd into a single byte (things like whether the door is locked or not)
+* `unk_word_00` seems to be a bunch of boolean flags
 * `unk_word_01` seems to be the number of characters in the building at the beginning of a level
 * `array_ns` seems to contain some kind of running ID for each character - maybe the ID by which the character is referred to within the context of the level in question?
 
