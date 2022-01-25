@@ -42,14 +42,6 @@ uint16_t door_count
 * `unk_word_01` seems to be the number of characters in the building at the beginning of a level
 * `array_ns` seems to contain some kind of running ID for each character - maybe the ID by which the character is referred to within the context of the level in question?
 
-Trying to figure out the meaning of the flags:
-
-| Level | People | Color | Locked | Unlockable | Flags    |
-|-------|--------|-------|--------|------------|----------|
-| 01    | 0      | G     | N      |            | 00000101 |
-| 01    | 1      | B     | N      |            | 00100011 |
-| 09    | 2      | R     | N      |            | 00011100 |
-
 ## struct DvdBuilDoorEntry
 
 ```c
