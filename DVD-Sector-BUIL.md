@@ -31,6 +31,7 @@ uint16_t building_count
 ```
 
 * `version` is untested.
+* `building_count` isn't the number of buildings on the map. Instead, in this context "building" simply means an indoor space that has one or more doors connected to one another that can be used to enter and exit the building.
 
 ## struct DvdBuilBuildingEntry
 
