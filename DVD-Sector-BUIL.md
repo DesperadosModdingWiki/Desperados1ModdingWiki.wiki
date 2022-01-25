@@ -76,6 +76,8 @@ uint16_t unk_word_00
 uint16_t unk_word_01
 ```
 
+* This is the position at which the character will stand when you exit the building through this door (by clicking on the door).
+
 ## struct DvdBuilDoorOnEntry
 
 ```c
@@ -85,6 +87,8 @@ uint16_t unk_word_00
 uint16_t unk_word_01
 ```
 
+* This is probably the position at which the character is considered to either enter or exit the building.
+
 ## struct DvdBuilDoorInsideEntry
 
 ```c
@@ -93,6 +97,8 @@ uint16_t x
 uint16_t unk_word_00
 uint16_t unk_word_01
 ```
+
+* This is the position at which the character will stand once inside the building.
 
 # Example
 
