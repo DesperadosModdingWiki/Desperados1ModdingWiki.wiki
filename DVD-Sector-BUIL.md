@@ -38,8 +38,9 @@ uint16_t[unk_word_01] array_ns
 uint16_t door_count
 ```
 
-* `unk_word_01` is the number of something
-* It looks like `unk_word_01` could be the number of characters inside the building. The following entries could be information about the characters.
+* `unk_word_00` seems to be a bunch of boolean flags OR'd into a single byte (things like whether the door is locked or not)
+* `unk_word_01` seems to be the number of characters in the building at the beginning of a level
+* `array_ns` seems to contain some kind of running ID for each character - maybe the ID by which the character is referred to within the context of the level in question?
 
 ## struct DvdBuilDoorEntry
 
@@ -55,7 +56,7 @@ uint8_t unk_byte_07
 uint8_t unk_byte_08
 uint8_t unk_byte_09
 uint16_t coord_count
-uint16_t[coord_count] y_x_pairs
+uint16_t[coord_count * 2] x_y_pairs
 ```
 
 * Suspected values for `unk_byte_00`:
