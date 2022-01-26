@@ -42,7 +42,7 @@ uint16_t num_doors
 ## struct Door
 
 ```c
-uint8_t unk_byte_00
+uint8_t type
 uint8_t unk_byte_01
 uint8_t unk_byte_02
 uint8_t unk_byte_03
@@ -75,11 +75,7 @@ uint16_t in_elevation_level
 * "On" is probably the position at which the character is considered to either enter or exit the building.
 * "In" is the position at which the character will stand once inside the building.
 
-* Suspected values for `unk_byte_00`:
-```c
-0x01 door?
-0x02 trapdoor?
-```
+* `type` is 0x01 for doors and 0x02 for trapdoors, although there is one trapdoor in Fortezza that has the type 0x02. This seems to at least affect the entry animation.
 
 # Example
 
