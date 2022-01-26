@@ -76,6 +76,7 @@ uint16_t in_elevation_level
 * "In" is the position at which the character will stand once inside the building.
 
 * `type` is 0x01 for doors and 0x02 for trapdoors, although there is one trapdoor in Fortezza that has the type 0x02. This seems to at least affect the entry animation.
+* `unk_byte_01` seems to be 0x01 for every door in the game (level 16 is still unchecked due to technical issues I'm having)
 
 # Example
 
