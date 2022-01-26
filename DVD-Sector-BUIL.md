@@ -33,14 +33,14 @@ uint16_t building_count
 
 ```c
 uint16_t unk_word_00
-uint16_t unk_word_01
-uint16_t[unk_word_01] array_ns
-uint16_t door_count
+uint16_t num_characters
+uint16_t[num_characters] character_ids
+uint16_t num_doors
 ```
 
 * `unk_word_00` seems to be a bunch of boolean flags
 * `unk_word_01` seems to be the number of characters in the building at the beginning of a level
-* `array_ns` seems to contain some kind of running ID for each character - maybe the ID by which the character is referred to within the context of the level in question?
+* `character_ids` seems to contain some kind of running ID for each character - maybe the ID by which the character is referred to within the context of the level in question?
 
 ## struct DvdBuilDoorEntry
 
@@ -55,49 +55,32 @@ uint8_t unk_byte_06
 uint8_t unk_byte_07
 uint8_t unk_byte_08
 uint8_t unk_byte_09
-uint16_t coord_count
-uint16_t[coord_count * 2] x_y_pairs
+uint16_t num_outline_coords
+uint16_t[num_outline_coords * 2] (outline_x, outline_y)
+uint16_t num_pos_coords
+uint16_t front_x
+uint16_t front_y
+uint16_t unk_word_00
+uint16_t front_elevation_level
+uint16_t on_x
+uint16_t on_y
+uint16_t unk_word_02
+uint16_t on_elevation_level
+uint16_t in_x
+uint16_t in_y
+uint16_t unk_word_00
+uint16_t in_elevation_level
 ```
+
+* "Front" is the position at which the character will stand when you exit the building through this door (by clicking on the door).
+* "On" is probably the position at which the character is considered to either enter or exit the building.
+* "In" is the position at which the character will stand once inside the building.
 
 * Suspected values for `unk_byte_00`:
 ```c
 0x01 door?
 0x02 trapdoor?
 ```
-
-## struct DvdBuilDoorFrontEntry
-
-```c
-uint16_t id_points
-uint16_t y
-uint16_t x
-uint16_t unk_word_00
-uint16_t unk_word_01
-```
-
-* This is the position at which the character will stand when you exit the building through this door (by clicking on the door).
-
-## struct DvdBuilDoorOnEntry
-
-```c
-uint16_t y
-uint16_t x
-uint16_t unk_word_00
-uint16_t unk_word_01
-```
-
-* This is probably the position at which the character is considered to either enter or exit the building.
-
-## struct DvdBuilDoorInsideEntry
-
-```c
-uint16_t y
-uint16_t x
-uint16_t unk_word_00
-uint16_t unk_word_01
-```
-
-* This is the position at which the character will stand once inside the building.
 
 # Example
 
