@@ -59,15 +59,15 @@ for num_outline_coords:
 uint16_t num_pos_coords
 uint16_t front_x
 uint16_t front_y
-uint16_t unk_word_00
+uint16_t front_z
 uint16_t front_elevation_level
 uint16_t on_x
 uint16_t on_y
-uint16_t unk_word_02
+uint16_t on_z
 uint16_t on_elevation_level
 uint16_t in_x
 uint16_t in_y
-uint16_t unk_word_00
+uint16_t in_z
 uint16_t in_elevation_level
 ```
 
