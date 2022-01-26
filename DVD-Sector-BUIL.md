@@ -78,6 +78,7 @@ uint16_t in_elevation_level
 * `type` is 0x01 for doors and 0x02 for trapdoors, although there is one trapdoor in Fortezza that has the type 0x02. This seems to at least affect the entry animation.
 * `unk_byte_01` seems to be 0x01 for every door in the game (level 16 is still unchecked due to technical issues I'm having)
 * `unk_byte_04` seems to have something to do with locking/unlocking
+* `unk_byte_05` probably determines whether entering through the door will make a sound, because it is conveniently 0x01 for doors close to sleeping enemies on level 10
 * `unk_byte_06`, `unk_byte_07`, `unk_byte_08` and `unk_byte_09` seem to be 0x00 for every door in the game
 
 # Example
