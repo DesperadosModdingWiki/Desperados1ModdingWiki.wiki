@@ -44,8 +44,8 @@ uint16_t num_doors
 ```c
 uint8_t type
 uint8_t unk_byte_01
-uint8_t unk_byte_02
-uint8_t unk_byte_03
+uint8_t locked
+uint8_t lockpickable
 uint8_t unk_byte_04
 uint8_t unk_byte_05
 uint8_t unk_byte_06
