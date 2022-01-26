@@ -6,30 +6,27 @@
 # Structure
 
 ```c
-struct DvdBuilHeader header
-for (header.building_count):
-    struct DvdBuilBuildingEntry entry
-    for (entry.door_count):
-        struct DvdBuilDoorEntry
-        struct DvdBuilDoorFrontEntry
-        struct DvdBuilDoorOnEntry
-        struct DvdBuilDoorInEntry
-uint16_t special_door_count
+struct BuilHeader
+for (BuilHeader.num_buildings):
+    struct Building
+    for (Building.num_doors)
+        struct Door
+uint16_t num_special_doors
 for (special_door_count):
-    struct DvdBuilSpecialDoorEntry
+    struct SpecialDoor
 ```
 
-## struct DvdBuilHeader
+## struct BuilHeader
 
 ```c
 uint32_t version
-uint16_t building_count
+uint16_t num_buildings
 ```
 
 * `version` is untested.
-* `building_count` isn't the number of buildings on the map. Instead, in this context "building" simply means an indoor space that has one or more doors connected to one another that can be used to enter and exit the building.
+* `num_buildings` isn't the number of buildings on the map. Instead, in this context "building" simply means an indoor space that has one or more doors connected to one another that can be used to enter and exit the building.
 
-## struct DvdBuilBuildingEntry
+## struct Building
 
 ```c
 uint16_t unk_word_00
@@ -42,7 +39,7 @@ uint16_t num_doors
 * `unk_word_01` seems to be the number of characters in the building at the beginning of a level
 * `character_ids` seems to contain some kind of running ID for each character - maybe the ID by which the character is referred to within the context of the level in question?
 
-## struct DvdBuilDoorEntry
+## struct Door
 
 ```c
 uint8_t unk_byte_00
@@ -56,7 +53,9 @@ uint8_t unk_byte_07
 uint8_t unk_byte_08
 uint8_t unk_byte_09
 uint16_t num_outline_coords
-uint16_t[num_outline_coords * 2] (outline_x, outline_y)
+for num_outline_coords:
+    uint16_t outline_x
+    uint16_t outline_y
 uint16_t num_pos_coords
 uint16_t front_x
 uint16_t front_y
