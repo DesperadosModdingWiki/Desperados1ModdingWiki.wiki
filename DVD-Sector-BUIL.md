@@ -12,7 +12,7 @@ for (BuilHeader.num_buildings):
     for (Building.num_doors)
         struct Door
 uint16_t num_special_doors
-for (special_door_count):
+for (num_special_doors):
     struct SpecialDoor
 ```
 
