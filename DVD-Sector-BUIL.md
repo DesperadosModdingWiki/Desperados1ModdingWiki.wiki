@@ -24,7 +24,8 @@ uint32_t version
 ```
 
 * `version`
-  * Possible values are untested
+  * Presumably the data format revision
+  * Always `0x00000004`
 
 ## struct BuildingsHeader
 
