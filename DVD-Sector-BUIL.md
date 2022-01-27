@@ -111,7 +111,7 @@ if (unk_word_00 != 0xffff)
   * The second coordinate is the "on" coordinate of the door, i.e. probably the position at which the character is considered to have either exited or entered through the door
   * The third coordinate is the "in" coordinate of the door, i.e. the position at which the character will stand after entering through the door
 * `unk_word_00`
-  * 0xffff for all normal doors
+  * 0xffff for all normal doors except one door in level 16
 * `unk_byte_10`
   * Normal doors don't have this field at all
 * `unk_byte_11`
