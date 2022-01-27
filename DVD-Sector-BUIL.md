@@ -148,7 +148,7 @@ uint16_t num_special_doors
 # Research
 
 What kinds of properties could a door have? These could help with figuring out the meaning of each field a door has:
-* Whether the door is completely obstructed, i.e. it doesn't even show the lockpick when hovering over the door while Doc is selected
+* Whether the door is completely obstructed, i.e. it doesn't even show the lockpick when hovering over the door while Doc is selected (for example, see the door behind Carlos in level 15)
 * Whether enemies can pass through the door
 * Whether NPCs in general can pass through the door
 * Whether horses and/or other animals can pass through the door
