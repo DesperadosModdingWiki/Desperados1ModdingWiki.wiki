@@ -17,7 +17,7 @@ for (header.entry_count):
 
 ```c
 uint32_t version
-uint32_t entry_count
+uint16_t entry_count
 ```
 
 * `version` must be `0x04`
