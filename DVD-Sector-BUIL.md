@@ -6,38 +6,33 @@
 # Structure
 
 ```c
-struct BuilHeader
-for (BuilHeader.num_buildings):
+struct FileHeader
+for (num_buildings):
     struct Building
     for (Building.num_doors)
         struct Door
 uint16_t num_special_doors
 for (num_special_doors):
-    struct SpecialDoor
+    struct Door
 ```
 
-## struct BuilHeader
-
-```c
-uint32_t version
-uint16_t num_buildings
-```
+## struct FileHeader
 
 * `version` is untested.
-* `num_buildings` isn't the number of buildings on the map. Instead, in this context "building" simply means an indoor space that has one or more doors connected to one another that can be used to enter and exit the building.
+* Note that `num_buildings` isn't the number of "physical" buildings on the map, just the number of indoors spaces where characters are not visible to the outside world
 
 ## struct Building
 
 ```c
 uint16_t unk_word_00
 uint16_t num_characters
-uint16_t[num_characters] character_ids
+uint16_t[num_characters] character_id
 uint16_t num_doors
 ```
 
 * `unk_word_00` seems to be a bunch of boolean flags
-* `unk_word_01` seems to be the number of characters in the building at the beginning of a level
-* `character_ids` seems to contain some kind of running ID for each character - maybe the ID by which the character is referred to within the context of the level in question?
+* `num_characters` is the number of characters that spawn inside the building when the level starts
+* `character_id` seems to contain a unique (per level) character ID
 
 ## struct Door
 
@@ -45,7 +40,7 @@ uint16_t num_doors
 uint8_t type
 uint8_t unk_byte_01
 uint8_t locked
-uint8_t lockpickable
+uint8_t doc_can_open
 uint8_t unk_byte_04
 uint8_t unk_byte_05
 uint8_t unk_byte_06
@@ -56,32 +51,28 @@ uint16_t num_outline_coords
 for num_outline_coords:
     uint16_t outline_x
     uint16_t outline_y
-uint16_t num_pos_coords
-uint16_t front_x
-uint16_t front_y
-uint16_t front_z
-uint16_t front_elevation_level
-uint16_t on_x
-uint16_t on_y
-uint16_t on_z
-uint16_t on_elevation_level
-uint16_t in_x
-uint16_t in_y
-uint16_t in_z
-uint16_t in_elevation_level
+uint16_t num_entry_coords
+for num_entry_coords:
+    uint16_t x
+    uint16_t y
+    uint16_t z
+    uint16_t elevation_level
+uint16_t unk_word_00
+if (unk_word_00 != 0xffff)
+    uint8_t unk_byte_10
+    uint8_t unk_byte_11
 ```
 
 * "Front" is the position at which the character will stand when you exit the building through this door (by clicking on the door).
 * "On" is probably the position at which the character is considered to either enter or exit the building.
 * "In" is the position at which the character will stand once inside the building.
 
-* `type` is 0x01 for doors and 0x02 for trapdoors, although there is one trapdoor in Fortezza that has the type 0x02. This seems to at least affect the entry animation.
-* `unk_byte_01` through `unk_byte_05` are clearly boolean flags
-* `unk_byte_01` seems to be 0x01 for every door in the game (level 16 is still unchecked due to technical issues I'm having)
-* `unk_byte_04` seems to have something to do with locking/unlocking
-* `unk_byte_05` could be about sound, because it's conveniently 0x01 for a couple of doors next to sleeping enemies in level 10
-* `unk_byte_06`, `unk_byte_07`, `unk_byte_08` and `unk_byte_09` seem to be 0x00 for every door in the game
-
-# Example
-
-No example yet.
+* Possible values for `type`:
+  * 0x00: Invisible door (no frame)
+  * 0x01: Normal door
+  * 0x02: Trapdoor
+  * 0x03: Special door (mission checkpoint? script execution?)
+* The value of `type` affects at least the character animation that is played when the door is passed through
+  * There is a single trapdoor in level 13 that has a `type` of 0x01 and the animation that is played is the same as when using a regular door
+* `unk_byte_01` is 0x01 for all normal doors
+* `unk_byte_06`, `unk_byte_07`, `unk_byte_08` and `unk_byte_09` are 0x00 for all normal doors
