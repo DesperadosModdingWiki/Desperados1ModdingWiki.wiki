@@ -44,9 +44,15 @@ uint16_t[num_characters] character_id
 uint16_t num_doors
 ```
 
-* `unk_word_00` seems to be a bunch of boolean flags
-* `num_characters` is the number of characters that spawn inside the building when the level starts
-* `character_id` seems to contain a unique (per level) character ID
+* `unk_word_00`
+  * Unknown
+  * Seems to be a bunch of boolean flags
+* `num_characters`
+  * The number of characters that spawn inside the building when the level starts
+* `character_id`
+  * Seems to be a unique (per level) character ID or something to that effect
+* `num_doors`
+  * The number of interconnected doors the building has
 
 ## struct Door
 
@@ -63,8 +69,8 @@ uint8_t unk_byte_08
 uint8_t unk_byte_09
 uint16_t num_outline_coords
 for num_outline_coords:
-    uint16_t outline_x
-    uint16_t outline_y
+    uint16_t x
+    uint16_t y
 uint16_t num_entry_coords
 for num_entry_coords:
     uint16_t x
@@ -106,6 +112,16 @@ if (unk_word_00 != 0xffff)
 * `unk_byte_09`
   * Unknown
   * 0x00 for all normal doors
+* `num_outline_coords`
+  * How many coordinates form the frame of the door, if any
+* `num_entry_coords`
+  * How many entry position coordinates the door has
+  * Always 0x03
+  * The first coordinate is the "out" coordinate of the door, i.e. the position at which the character will stand after exiting through the door
+  * The second coordinate is the "on" coordinate of the door, i.e. probably the position at which the character is considered to have either exited or entered through the door
+  * The third coordinate is the "in" coordinate of the door, i.e. the position at which the character will stand after entering through the door
+* `elevation_level`
+  * It looks like the levels have been split into multiple elevation levels and this is the elevation level the character will be at when entering/exiting through the door
 * `unk_word_00`
   * Unknown
   * 0xffff for all normal doors
