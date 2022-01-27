@@ -69,14 +69,10 @@ uint8_t unk_byte_08
 uint8_t unk_byte_09
 uint16_t num_outline_coords
 for num_outline_coords:
-    uint16_t x
-    uint16_t y
+    struct Coord2d
 uint16_t num_entry_coords
 for num_entry_coords:
-    uint16_t x
-    uint16_t y
-    uint16_t z
-    uint16_t elevation_level
+    struct Coord3d
 uint16_t unk_word_00
 if (unk_word_00 != 0xffff)
     uint8_t unk_byte_10
@@ -114,14 +110,31 @@ if (unk_word_00 != 0xffff)
   * The first coordinate is the "out" coordinate of the door, i.e. the position at which the character will stand after exiting through the door
   * The second coordinate is the "on" coordinate of the door, i.e. probably the position at which the character is considered to have either exited or entered through the door
   * The third coordinate is the "in" coordinate of the door, i.e. the position at which the character will stand after entering through the door
-* `elevation_level`
-  * It looks like the levels have been split into multiple elevation levels and this is the elevation level the character will be at when entering/exiting through the door
 * `unk_word_00`
   * 0xffff for all normal doors
 * `unk_byte_10`
   * Normal doors don't have this field at all
 * `unk_byte_11`
   * Normal doors don't have this field at all
+
+## struct Coord2d
+
+```c
+uint16_t x
+uint16_t y
+```
+
+## struct Coord3d
+
+```c
+uint16_t x
+uint16_t y
+uint16_t z
+uint16_t elevation_level
+```
+
+* `elevation_level`
+  * It looks like the levels have been split into multiple elevation levels and this is the elevation level the character will be at when entering or exiting through the door
 
 ## struct SpecialDoorsHeader
 
