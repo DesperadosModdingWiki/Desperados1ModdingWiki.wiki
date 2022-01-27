@@ -7,19 +7,33 @@
 
 ```c
 struct FileHeader
-for (FileHeader.num_buildings):
+struct BuildingsHeader
+for (BuildingsHeader.num_buildings):
     struct Building
     for (Building.num_doors)
         struct Door
-uint16_t num_special_doors
-for (num_special_doors):
+struct SpecialDoorsHeader
+for (SpecialDoorsHeader.num_special_doors):
     struct Door
 ```
 
 ## struct FileHeader
 
-* `version` is untested.
-* Note that `num_buildings` isn't the number of "physical" buildings on the map, just the number of indoors spaces where characters are not visible to the outside world
+```c
+uint32_t version
+```
+
+* `version`
+  * Possible values are untested
+
+## struct BuildingsHeader
+
+```c
+uint16_t num_buildings
+```
+
+* `num_buildings`
+  * The number of indoor spaces on the map
 
 ## struct Building
 
@@ -101,3 +115,12 @@ if (unk_word_00 != 0xffff)
 * `unk_byte_11`
   * Unknown
   * Normal doors don't have this field at all
+
+## struct SpecialDoorsHeader
+
+```c
+uint16_t num_special_doors
+```
+
+* `num_special_doors`
+  * The number of doors or pseudo-doors that aren't part of any building
