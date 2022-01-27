@@ -7,7 +7,7 @@
 
 ```c
 struct FileHeader
-for (num_buildings):
+for (FileHeader.num_buildings):
     struct Building
     for (Building.num_doors)
         struct Door
