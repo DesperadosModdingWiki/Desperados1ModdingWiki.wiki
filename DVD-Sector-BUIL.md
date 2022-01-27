@@ -147,7 +147,10 @@ uint16_t num_special_doors
 
 # Research
 
-What kinds of properties could a door have? These could help with figuring out the meaning of each field a door has:
+What kinds of properties could a building have?
+* Whether sound from outside is heard by characters inside the building
+
+What kinds of properties could a door have?
 * Whether the door is completely obstructed, i.e. it doesn't even show the lockpick when hovering over the door while Doc is selected
 * Whether enemies can pass through the door
 * Whether NPCs in general can pass through the door
