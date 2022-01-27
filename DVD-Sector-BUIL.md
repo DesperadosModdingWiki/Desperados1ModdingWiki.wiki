@@ -80,7 +80,7 @@ if (unk_word_00 != 0xffff)
 ```
 * `type`
   * Possible values:
-    * 0x00: Invisible door (no visible frame - can have an invisible frame, however)
+    * 0x00: Invisible door (no visible frame - can have an invisible frame, however, such as the gate in the middle of level 24)
     * 0x01: Normal door
     * 0x02: Trapdoor
     * 0x03: Special door (mission checkpoint? script execution?)
