@@ -46,7 +46,6 @@ uint16_t num_doors
 ```
 
 * `unk_word_00`
-  * Unknown
   * Seems to be a bunch of boolean flags
 * `num_characters`
   * The number of characters that spawn inside the building when the level starts
@@ -91,27 +90,21 @@ if (unk_word_00 != 0xffff)
     * 0x03: Special door (mission checkpoint? script execution?)
   * Affects at least the character animation that is played when a playable character enters or exits the building
 * `unk_byte_01`
-  * Unknown
   * 0x01 for all normal doors
 * `locked`
   * Whether the door is locked or not
 * `doc_can_open`
   * Whether Doc can unlock the door with his lockpick
 * `unk_byte_04`
-  * Unknown, could have something to do with locking
+  * Could have something to do with locking
 * `unk_byte_05`
-  * Unknown
 * `unk_byte_06`
-  * Unknown
   * 0x00 for all normal doors
 * `unk_byte_07`
-  * Unknown
   * 0x00 for all normal doors
 * `unk_byte_08`
-  * Unknown
   * 0x00 for all normal doors
 * `unk_byte_09`
-  * Unknown
   * 0x00 for all normal doors
 * `num_outline_coords`
   * How many coordinates form the frame of the door, if any
@@ -124,13 +117,10 @@ if (unk_word_00 != 0xffff)
 * `elevation_level`
   * It looks like the levels have been split into multiple elevation levels and this is the elevation level the character will be at when entering/exiting through the door
 * `unk_word_00`
-  * Unknown
   * 0xffff for all normal doors
 * `unk_byte_10`
-  * Unknown
   * Normal doors don't have this field at all
 * `unk_byte_11`
-  * Unknown
   * Normal doors don't have this field at all
 
 ## struct SpecialDoorsHeader
