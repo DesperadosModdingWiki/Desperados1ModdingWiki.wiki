@@ -39,14 +39,17 @@ uint16_t num_buildings
 ## struct Building
 
 ```c
-uint16_t unk_word_00
+uint8_t unk_byte_00
+uint8_t unk_Byte_01
 uint16_t num_characters
 uint16_t[num_characters] character_id
 uint16_t num_doors
 ```
 
-* `unk_word_00`
-  * Seems to be a bunch of boolean flags
+* `unk_byte_00`
+  * Always 0x00
+* `unk_byte_01`
+  * Looks like a bunch of boolean flags
 * `num_characters`
   * The number of characters that spawn inside the building when the level starts
 * `character_id`
