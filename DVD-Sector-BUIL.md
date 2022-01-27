@@ -6,7 +6,7 @@
 # Structure
 
 ```c
-struct FileHeader
+struct BuilSectorHeader
 struct BuildingsHeader
 for (BuildingsHeader.num_buildings):
     struct Building
@@ -17,7 +17,7 @@ for (SpecialDoorsHeader.num_special_doors):
     struct Door
 ```
 
-## struct FileHeader
+## struct BuilSectorHeader
 
 ```c
 uint32_t version
