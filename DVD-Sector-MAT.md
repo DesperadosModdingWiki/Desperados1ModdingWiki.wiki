@@ -28,9 +28,15 @@ uint16_t num_sections
 ## struct SectionHeader
 
 ```c
-uint16_t unk_word_00
+uint8_t unk_byte_00
+uint8_t unk_byte_01
 uint16_t num_entries
 ```
+
+* `unk_byte_00`
+  * Often 0xff, but not always
+* `unk_byte_01`
+  * Always one of: 0x00, 0x01, 0x02, 0xff
 
 ## struct Material
 
@@ -50,6 +56,37 @@ uint16_t coord_count
 for (coord_count):
     struct Coord2d
 ```
+
+* `type`
+  * Possible values:
+    * 0x00: Unknown, this is only(?) used in level 3
+    * 0x01: Wood
+    * 0x03: Grass
+    * 0x05: Water
+    * 0x06: Brush
+    * 0x08: Light
+      * This can be used for both particularly bright (such as the area around a lamp in night missions) as well as particularly dark spots (shadows)
+* `unk_word_00`
+  * Always 0x00 if `type` is not 0x08
+  * Almost always 0x00 if `type` is 0x08
+* `unk_byte_00`
+  * Always 0x00
+* `unk_byte_01`
+  * Always 0x80
+* `unk_byte_02`
+  * Always 0x3f
+* `unk_byte_03`
+  * Always 0x00
+* `unk_byte_04`
+  * Always 0x00
+* `unk_byte_05`
+  * Always 0x80
+* `unk_byte_06`
+  * Always 0x3f
+* `unk_byte_07`
+  * Always 0x64
+* `unk_dword_00`
+  * Always 0x00000000
 
 ## struct Coord2d
 
