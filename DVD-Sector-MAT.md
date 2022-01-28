@@ -9,7 +9,7 @@
 struct MatSectorheader
 for (MatSectorheader.num_sections):
     struct SectionHeader
-    for (SectionHeader.num_entries):
+    for (SectionHeader.num_zones):
         struct MaterialZone
 ```
 
@@ -30,7 +30,7 @@ uint16_t num_sections
 ```c
 uint8_t unk_byte_00
 uint8_t unk_byte_01
-uint16_t num_entries
+uint16_t num_zones
 ```
 
 * `unk_byte_00`
