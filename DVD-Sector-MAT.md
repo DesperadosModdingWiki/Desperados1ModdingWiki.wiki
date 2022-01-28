@@ -21,7 +21,7 @@ uint16_t num_sections
 ```
 
 * `version`
-  * Always`0x04`
+  * Always`0x00000004`
 * `num_sections`
   * So far unknown what a section really is, other than a bunch of material zones
 
