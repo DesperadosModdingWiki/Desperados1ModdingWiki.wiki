@@ -34,7 +34,7 @@ uint16_t num_entries
 ```
 
 * `unk_byte_00`
-  * Often 0xff, but not always
+  * Often `0xff`, but not always
 * `unk_byte_01`
   * Possible values:
     * `0x00`
