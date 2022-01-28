@@ -38,10 +38,14 @@ uint16_t num_entries
 uint8_t type
 uint16_t unk_word_00
 if (type != 0x08):
-    uint16_t unk_word_01
+    uint8_t unk_byte_00
+    uint8_t unk_byte_01
+    uint8_t unk_byte_02
+    uint8_t unk_byte_03
+    uint8_t unk_byte_04
+    uint8_t unk_byte_05
+    uint8_t unk_byte_06
     uint32_t unk_dword_00
-    uint8_t  unk_byte_00
-    uint32_t unk_dword_01
 uint16_t coord_count
 for (coord_count):
     struct Coord2d
