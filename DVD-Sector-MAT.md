@@ -56,8 +56,8 @@ if (type != 0x08):
     uint8_t unk_byte_05
     uint8_t unk_byte_06
     uint32_t unk_dword_00
-uint16_t coord_count
-for (coord_count):
+uint16_t num_outline_coords
+for (num_outline_coords):
     struct Coord2d
 ```
 
