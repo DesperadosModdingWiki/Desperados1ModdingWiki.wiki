@@ -63,12 +63,12 @@ for (coord_count):
 
 * `type`
   * Possible values:
-    * 0x00: Unknown, this is only(?) used in level 3
-    * 0x01: Wood
-    * 0x03: Grass
-    * 0x05: Water
-    * 0x06: Brush
-    * 0x08: Light
+    * `0x00`: Unknown, this is only(?) used in level 3
+    * `0x01`: Wood
+    * `0x03`: Grass
+    * `0x05`: Water
+    * `0x06`: Brush
+    * `0x08`: Light
       * This can be used for both particularly bright (such as the area around a lamp in night missions) and particularly dark spots (shadows); however, those pitch-black areas in some night levels don't seem to be related to this
 * `unk_word_00`
   * Always 0x00 if `type` is not 0x08
