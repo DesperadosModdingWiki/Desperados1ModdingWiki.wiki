@@ -36,7 +36,11 @@ uint16_t num_entries
 * `unk_byte_00`
   * Often 0xff, but not always
 * `unk_byte_01`
-  * Always one of: 0x00, 0x01, 0x02, 0xff
+  * Possible values:
+    * `0x00`
+    * `0x01`
+    * `0x02`
+    * `0xff`
 
 ## struct Material
 
