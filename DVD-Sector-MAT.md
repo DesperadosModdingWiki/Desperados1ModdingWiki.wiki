@@ -10,7 +10,7 @@ struct MatSectorheader
 for (MatSectorheader.num_sections):
     struct SectionHeader
     for (SectionHeader.num_entries):
-        struct Material
+        struct MaterialZone
 ```
 
 ## struct MatSectorHeader
@@ -42,12 +42,12 @@ uint16_t num_entries
     * `0x02`
     * `0xff`
 
-## struct Material
+## struct MaterialZone
 
 ```c
-uint8_t type
+uint8_t material_type
 uint16_t unk_word_00
-if (type != 0x08):
+if (material_type != 0x08):
     uint8_t unk_byte_00
     uint8_t unk_byte_01
     uint8_t unk_byte_02
@@ -61,7 +61,7 @@ for (num_outline_coords):
     struct Coord2d
 ```
 
-* `type`
+* `material_type`
   * Possible values:
     * `0x00`: Unknown, this is only(?) used in level 3
     * `0x01`: Wood
