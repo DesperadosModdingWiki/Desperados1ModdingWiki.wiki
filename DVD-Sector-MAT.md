@@ -6,43 +6,50 @@
 # Structure
 
 ```c
-struct DvdMatHeader header
-for (header.entry_count):
-    struct DvdMatEntriesHeader entries_header
-    for (entries_header.entry_count):
-        struct DvdMatEntry entry
+struct MatSectorheader
+for (MatSectorheader.num_sections):
+    struct SectionHeader
+    for (SectionHeader.num_entries):
+        struct Material
 ```
 
-## struct DvdMatHeader
+## struct MatSectorHeader
 
 ```c
 uint32_t version
-uint16_t entry_count
+uint16_t num_sections
 ```
 
-* `version` must be `0x04`
+* `version`
+  * Always`0x04`
+* `num_sections`
+  * So far unknown what a section really is
 
-## struct DvdMatEntriesHeader
+## struct SectionHeader
 
 ```c
 uint16_t unk_word_00
-uint16_t entry_count
+uint16_t num_entries
 ```
 
-## struct DvdMatEntry
+## struct Material
 
 ```c
-uint8_t ns_type
-if (ns_type == 0x08):
-    uint16_t unk_word_00
-    uint16_t coord_count
-else:
+uint8_t type
+uint16_t unk_word_00
+if (type != 0x08):
+    uint16_t unk_word_01
     uint32_t unk_dword_00
-    uint32_t unk_dword_01
     uint8_t  unk_byte_00
-    uint32_t unk_dword_02
-    uint16_t coord_count
+    uint32_t unk_dword_01
+uint16_t coord_count
 for (coord_count):
-    uint8_t y
-    uint8_t x
+    struct Coord2d
+```
+
+## struct Coord2d
+
+```c
+uint16_t x
+uint16_t y
 ```
