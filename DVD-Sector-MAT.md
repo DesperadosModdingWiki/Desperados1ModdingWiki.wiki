@@ -74,23 +74,23 @@ for (coord_count):
   * Always `0x00` if `type` is not `0x08`
   * Almost always `0x00` if `type` is `0x08`
 * `unk_byte_00`
-  * Always 0x00
+  * Always `0x00`
 * `unk_byte_01`
-  * Always 0x80
+  * Always `0x80`
 * `unk_byte_02`
-  * Always 0x3f
+  * Always `0x3f`
 * `unk_byte_03`
-  * Always 0x00
+  * Always `0x00`
 * `unk_byte_04`
-  * Always 0x00
+  * Always `0x00`
 * `unk_byte_05`
-  * Always 0x80
+  * Always `0x80`
 * `unk_byte_06`
-  * Always 0x3f
+  * Always `0x3f`
 * `unk_byte_07`
-  * Always 0x64
+  * Always `0x64`
 * `unk_dword_00`
-  * Always 0x00000000
+  * Always `0x00000000`
 
 ## struct Coord2d
 
