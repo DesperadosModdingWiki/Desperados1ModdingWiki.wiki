@@ -40,7 +40,7 @@ uint16_t num_buildings
 
 ```c
 uint8_t unk_byte_00
-uint8_t unk_Byte_01
+uint8_t unk_byte_01
 uint16_t num_characters
 uint16_t[num_characters] character_id
 uint16_t num_doors
