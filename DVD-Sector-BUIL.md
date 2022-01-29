@@ -120,7 +120,7 @@ for num_access_coords:
 
 ## struct Unknown
 
-```
+```c
 uint16_t unk_word_00
 if (unk_word_00 != 0xffff)
     uint8_t unk_byte_10
