@@ -59,7 +59,8 @@ if (material_type != 0x08):
     uint32_t unk_dword_00
 uint16_t num_outline_coords
 for (num_outline_coords):
-    struct Coord2d
+    uint16_t x
+    uint16_t y
 ```
 
 * `material_type`
@@ -71,7 +72,9 @@ for (num_outline_coords):
     * `0x06`: Brush
     * `0x08`: Light
       * This can be used for both particularly bright (such as the area around a lamp in night missions) and particularly dark spots (shadows); however, those pitch-black areas in some night levels don't seem to be related to this
+      * It is not yet known what fields determine whether this is a light or shadow - it could be determined by the section header
 * `elevation_level`
+  * See [Coordinate System](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Coordinate-System)
 * `unk_byte_00`
   * Always `0x00`
 * `unk_byte_01`
@@ -90,10 +93,3 @@ for (num_outline_coords):
   * Always `0x64`
 * `unk_dword_00`
   * Always `0x00000000`
-
-## struct Coord2d
-
-```c
-uint16_t x
-uint16_t y
-```
