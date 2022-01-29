@@ -73,12 +73,13 @@ struct Unknown
 * `unk_byte_01`
   * `0x01` for all normal doors
 * `locked`
-  * Whether the door is locked or not
+  * Boolean: whether the door is locked or not
 * `doc_can_open`
-  * Whether Doc can unlock the door with his lockpick
+  * Boolean: whether Doc can unlock the door with his lockpick
 * `unk_byte_04`
   * Could have something to do with locking
 * `unk_byte_05`
+  * Unknown
 * `unk_byte_06`, `unk_byte_07`, `unk_byte_08`, `unk_byte_09`
   * `0x00` for all normal doors
 
