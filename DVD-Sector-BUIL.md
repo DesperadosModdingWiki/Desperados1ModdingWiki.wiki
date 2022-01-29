@@ -108,13 +108,7 @@ if (unk_word_00 != 0xffff)
 * `unk_byte_04`
   * Could have something to do with locking
 * `unk_byte_05`
-* `unk_byte_06`
-  * `0x00` for all normal doors
-* `unk_byte_07`
-  * `0x00` for all normal doors
-* `unk_byte_08`
-  * `0x00` for all normal doors
-* `unk_byte_09`
+* `unk_byte_06`, `unk_byte_07`, `unk_byte_08`, `unk_byte_09`
   * `0x00` for all normal doors
 * `num_outline_coords`
   * How many coordinates form the frame of the door, if any
