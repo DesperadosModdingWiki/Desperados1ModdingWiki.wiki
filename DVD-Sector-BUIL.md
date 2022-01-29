@@ -60,6 +60,7 @@ uint8_t unk_byte_08
 uint8_t unk_byte_09
 struct DoorFrame
 struct DoorAccess
+struct Unknown
 ```
 * `type`
   * Possible values:
@@ -104,10 +105,6 @@ for num_access_coords:
     uint16_t y
     uint16_t z
     uint16_t elevation
-uint16_t unk_word_00
-if (unk_word_00 != 0xffff)
-    uint8_t unk_byte_10
-    uint8_t unk_byte_11
 ```
 
 * `num_access_coords`
@@ -120,12 +117,20 @@ if (unk_word_00 != 0xffff)
 * `elevation`
   * Most likely determines the elevation level at which the character will be when entering or exiting the door
   * See [Coordinate System](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Coordinate-System)
+
+## struct Unknown
+
+```
+uint16_t unk_word_00
+if (unk_word_00 != 0xffff)
+    uint8_t unk_byte_10
+    uint8_t unk_byte_11
+```
+
 * `unk_word_00`
   * 0xffff for all normal doors and trapdoors except one door in level 16 (the one in the bank that is connected to the secret passage under the statue)
 * `unk_byte_10`
-  * Normal doors don't have this field at all
 * `unk_byte_11`
-  * Normal doors don't have this field at all
 
 # Research
 
