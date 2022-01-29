@@ -2,8 +2,8 @@
 
 * Loading screen text: _Loading materials_
 * Contains information about surfaces that have a material that differs from the default
-  * Can affect the noise your characters make when walking on the surface
-  * Can affect the visibility of your characters when standing on the surface (brighter/darker than default)
+  * Can affect the noise your characters make when moving on the surface
+  * Can affect the visibility of your characters when on the surface (brighter/darker than default)
 
 # Structure
 
