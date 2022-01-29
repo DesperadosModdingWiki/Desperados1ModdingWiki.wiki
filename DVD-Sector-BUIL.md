@@ -6,35 +6,21 @@
 # Structure
 
 ```c
-struct BuilSectorHeader
-struct BuildingsHeader
-for (BuildingsHeader.num_buildings):
+uint32_t version
+uint16_t num_buildings
+for (num_buildings):
     struct Building
-    for (Building.num_doors)
-        struct Door
-struct SpecialDoorsHeader
-for (SpecialDoorsHeader.num_special_doors):
+uint16_t num_nonbuilding_doors
+for (num_nonbuilding_doors):
     struct Door
 ```
 
-## struct BuilSectorHeader
-
-```c
-uint32_t version
-```
-
 * `version`
-  * Presumably the data format revision
-  * Always `0x00000004`
-
-## struct BuildingsHeader
-
-```c
-uint16_t num_buildings
-```
-
+  * Always `4`
 * `num_buildings`
-  * The number of indoor spaces on the map
+  * The number of indoor spaces in the level
+* `num_nonbuilding_doors`
+  * The number of doors in the level that are not part of any building
 
 ## struct Building
 
@@ -44,6 +30,8 @@ uint8_t unk_byte_01
 uint16_t num_characters
 uint16_t[num_characters] character_id
 uint16_t num_doors
+for (num_doors)
+    struct Door
 ```
 
 * `unk_byte_00`
