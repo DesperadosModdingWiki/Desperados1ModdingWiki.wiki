@@ -21,7 +21,7 @@ uint16_t num_sections
 ```
 
 * `version`
-  * Always`0x00000004`
+  * Always`4`
 * `num_sections`
   * So far unknown what a section really is, other than a bunch of material zones
   * It looks like a "section" could actually be a layer in the editor. This would probably mean that the game engine doesn't care about the sections themselves, and it can also mean that there's more metadata in the game files that the engine doesn't care about. That could explain why there seem to be so many values that don't seem to matter or are the same for all entries, such as the unknown bytes of material entries
