@@ -58,27 +58,8 @@ uint8_t unk_byte_06
 uint8_t unk_byte_07
 uint8_t unk_byte_08
 uint8_t unk_byte_09
-uint16_t num_outline_coords
-for num_outline_coords:
-    uint16_t outline_x
-    uint16_t outline_y
-uint16_t num_access_coords
-uint16_t out_x
-uint16_t out_y
-uint16_t out_z
-uint16_t out_elevation
-uint16_t at_x
-uint16_t at_y
-uint16_t at_z
-uint16_t at_elevation
-uint16_t in_x
-uint16_t in_y
-uint16_t in_z
-uint16_t in_elevation
-uint16_t unk_word_00
-if (unk_word_00 != 0xffff)
-    uint8_t unk_byte_10
-    uint8_t unk_byte_11
+struct DoorFrame
+struct DoorAccess
 ```
 * `type`
   * Possible values:
@@ -98,8 +79,41 @@ if (unk_word_00 != 0xffff)
 * `unk_byte_05`
 * `unk_byte_06`, `unk_byte_07`, `unk_byte_08`, `unk_byte_09`
   * `0x00` for all normal doors
+
+## struct DoorFrame
+
+```c
+uint16_t num_outline_coords
+for num_outline_coords:
+    uint16_t outline_x
+    uint16_t outline_y
+```
+
 * `num_outline_coords`
   * How many coordinates form the frame of the door, if any
+
+## struct DoorAccess
+
+```c
+uint16_t num_access_coords
+uint16_t out_x
+uint16_t out_y
+uint16_t out_z
+uint16_t out_elevation
+uint16_t at_x
+uint16_t at_y
+uint16_t at_z
+uint16_t at_elevation
+uint16_t in_x
+uint16_t in_y
+uint16_t in_z
+uint16_t in_elevation
+uint16_t unk_word_00
+if (unk_word_00 != 0xffff)
+    uint8_t unk_byte_10
+    uint8_t unk_byte_11
+```
+
 * `num_access_coords`
   * How many "access coordinates" the door has
   * Always `0x03`
