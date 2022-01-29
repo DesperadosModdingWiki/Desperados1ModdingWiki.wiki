@@ -128,7 +128,7 @@ if (unk_word_00 != 0xffff)
 ```
 
 * `unk_word_00`
-  * 0xffff for all normal doors and trapdoors except one door in level 16 (the one in the bank that is connected to the secret passage under the statue)
+  * `0xffff` for all normal doors and trapdoors except one door in level 16 (the one in the bank that is connected to the secret passage under the statue)
 * `unk_byte_10`
 * `unk_byte_11`
 
