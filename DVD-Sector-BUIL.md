@@ -47,7 +47,7 @@ uint16_t num_doors
 ```
 
 * `unk_byte_00`
-  * Always 0x00
+  * Always `0x00`
 * `unk_byte_01`
   * Looks like a bunch of boolean flags
 * `num_characters`
@@ -94,13 +94,13 @@ if (unk_word_00 != 0xffff)
 ```
 * `type`
   * Possible values:
-    * 0x00: Invisible door (no visible frame - can have an invisible frame, however, such as the gate in the middle of level 24)
-    * 0x01: Normal door
-    * 0x02: Trapdoor
-    * 0x03: Special door (mission checkpoint? script execution?)
+    * `0x00`: Invisible door (no visible frame - can have an invisible frame, however, such as the gate in the middle of level 24)
+    * `0x01`: Normal door
+    * `0x02`: Trapdoor
+    * `0x03`: Special door (mission checkpoint? script execution?)
   * Affects at least the character animation that is played when a playable character enters or exits the building
 * `unk_byte_01`
-  * 0x01 for all normal doors
+  * `0x01` for all normal doors
 * `locked`
   * Whether the door is locked or not
 * `doc_can_open`
@@ -109,18 +109,18 @@ if (unk_word_00 != 0xffff)
   * Could have something to do with locking
 * `unk_byte_05`
 * `unk_byte_06`
-  * 0x00 for all normal doors
+  * `0x00` for all normal doors
 * `unk_byte_07`
-  * 0x00 for all normal doors
+  * `0x00` for all normal doors
 * `unk_byte_08`
-  * 0x00 for all normal doors
+  * `0x00` for all normal doors
 * `unk_byte_09`
-  * 0x00 for all normal doors
+  * `0x00` for all normal doors
 * `num_outline_coords`
   * How many coordinates form the frame of the door, if any
 * `num_access_coords`
   * How many "access coordinates" the door has
-  * Always 0x03
+  * Always `0x03`
   * The first coordinate is the "out" coordinate of the door, i.e. the position at which the character will stand after exiting through the door
   * The second coordinate is the "at" coordinate of the door, i.e. probably the position at which the character is considered to have either exited or entered through the door
   * The third coordinate is the "in" coordinate of the door, i.e. the position at which the character will stand after entering through the door
