@@ -47,7 +47,7 @@ uint16_t num_zones
 
 ```c
 uint8_t material_type
-uint16_t unk_word_00
+uint16_t elevation_level
 if (material_type != 0x08):
     uint8_t unk_byte_00
     uint8_t unk_byte_01
@@ -71,9 +71,7 @@ for (num_outline_coords):
     * `0x06`: Brush
     * `0x08`: Light
       * This can be used for both particularly bright (such as the area around a lamp in night missions) and particularly dark spots (shadows); however, those pitch-black areas in some night levels don't seem to be related to this
-* `unk_word_00`
-  * Always `0x00` if `type` is not `0x08`
-  * Almost always `0x00` if `type` is `0x08`
+* `elevation_level`
 * `unk_byte_00`
   * Always `0x00`
 * `unk_byte_01`
