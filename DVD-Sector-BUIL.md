@@ -28,9 +28,10 @@ for (num_nonbuilding_doors):
 uint8_t unk_byte_00
 uint8_t unk_byte_01
 uint16_t num_characters
-uint16_t[num_characters] character_id
+for (num_characters):
+    character_id
 uint16_t num_doors
-for (num_doors)
+for (num_doors):
     struct Door
 ```
 
@@ -85,7 +86,7 @@ struct Unknown
 
 ```c
 uint16_t num_outline_coords
-for num_outline_coords:
+for (num_outline_coords):
     uint16_t x
     uint16_t y
 ```
@@ -100,7 +101,7 @@ for num_outline_coords:
 
 ```c
 uint16_t num_access_coords
-for num_access_coords:
+for (num_access_coords):
     uint16_t x
     uint16_t y
     uint16_t z
