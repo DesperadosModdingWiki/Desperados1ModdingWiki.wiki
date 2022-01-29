@@ -142,5 +142,5 @@ What kinds of properties could a building have?
 What kinds of properties could a door have?
 * Whether the door is completely obstructed, i.e. it doesn't even show the lockpick when hovering over the door while Doc is selected
 * Whether enemies can pass through the door
-* Whether NPCs in general can pass through the door
+* Whether civilians can pass through the door
 * Whether horses and/or other animals can pass through the door
