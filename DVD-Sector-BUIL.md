@@ -85,29 +85,25 @@ struct DoorAccess
 ```c
 uint16_t num_outline_coords
 for num_outline_coords:
-    uint16_t outline_x
-    uint16_t outline_y
+    uint16_t x
+    uint16_t y
 ```
 
 * `num_outline_coords`
-  * How many coordinates form the frame of the door, if any
+  * How many coordinates determine the shape of the door frame
+  * Can be 0
+* `x`, `y`
+  * The coordinates of the points that, when connected, constitute the door frame shape
 
 ## struct DoorAccess
 
 ```c
 uint16_t num_access_coords
-uint16_t out_x
-uint16_t out_y
-uint16_t out_z
-uint16_t out_elevation
-uint16_t at_x
-uint16_t at_y
-uint16_t at_z
-uint16_t at_elevation
-uint16_t in_x
-uint16_t in_y
-uint16_t in_z
-uint16_t in_elevation
+for num_access_coords:
+    uint16_t x
+    uint16_t y
+    uint16_t z
+    uint16_t elevation
 uint16_t unk_word_00
 if (unk_word_00 != 0xffff)
     uint8_t unk_byte_10
@@ -117,12 +113,13 @@ if (unk_word_00 != 0xffff)
 * `num_access_coords`
   * How many "access coordinates" the door has
   * Always `0x03`
+* `x`, `y`, `z`
   * The first coordinate is the "out" coordinate of the door, i.e. the position at which the character will stand after exiting through the door
   * The second coordinate is the "at" coordinate of the door, i.e. probably the position at which the character is considered to have either exited or entered through the door
   * The third coordinate is the "in" coordinate of the door, i.e. the position at which the character will stand after entering through the door
-* `x`, `y`, `z`, `elevation`
+* `elevation`
+  * Most likely determines the elevation level at which the character will be when entering or exiting the door
   * See [Coordinate System](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Coordinate-System)
-  * `elevation` determines the elevation level at which the character will be when entering or exiting the door
 * `unk_word_00`
   * 0xffff for all normal doors and trapdoors except one door in level 16 (the one in the bank that is connected to the secret passage under the statue)
 * `unk_byte_10`
