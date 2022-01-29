@@ -20,7 +20,7 @@ for (num_nonbuilding_doors):
 * `num_buildings`
   * The number of indoor spaces in the level
 * `num_nonbuilding_doors`
-  * The number of doors in the level that are not part of any building
+  * The number of doors (or, in many cases, pseudo-doors) in the level that are not part of any building
 
 ## struct Building
 
@@ -115,15 +115,6 @@ if (unk_word_00 != 0xffff)
   * Normal doors don't have this field at all
 * `unk_byte_11`
   * Normal doors don't have this field at all
-
-## struct SpecialDoorsHeader
-
-```c
-uint16_t num_special_doors
-```
-
-* `num_special_doors`
-  * The number of doors or pseudo-doors that aren't part of any building
 
 # Research
 
