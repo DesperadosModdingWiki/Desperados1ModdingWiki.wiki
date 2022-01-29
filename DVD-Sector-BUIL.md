@@ -29,7 +29,7 @@ uint8_t unk_byte_00
 uint8_t unk_byte_01
 uint16_t num_characters
 for (num_characters):
-    character_id
+    uint16_t character_id
 uint16_t num_doors
 for (num_doors):
     struct Door
