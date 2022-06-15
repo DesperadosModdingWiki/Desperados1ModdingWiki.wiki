@@ -12,11 +12,34 @@ IDA func: sub_618050
 
 The VM can call the following native (C/C++) functions:
 
-
 <details>
   <summary>Native functions</summary>
 
     ```
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
     ???
     ???
     ???
@@ -197,7 +220,10 @@ The VM can call the following native (C/C++) functions:
 
 </details>
 
+* There should be 200 of these, but the names of only 168 are known at the time of writing
+  * The first 32 functions are unknown
 * TODO: Figure out why the functions start with a capital `I` - usually identifiers named like this are names of interface classes
+  * This could be potentially useful information
 
 ## ByteCode
 
