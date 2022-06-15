@@ -15,7 +15,6 @@ The VM can call the following native (C/C++) functions:
 <details>
   <summary>Native functions</summary>
 
-    ```c++
     [  0] [0x00] ???
     [  1] [0x01] ???
     [  2] [0x02] ???
@@ -216,7 +215,6 @@ The VM can call the following native (C/C++) functions:
     [197] [0xC5] IForceCheckVictory;
     [198] [0xC6] IForceEmergencyBoxForMotionArea;
     [199] [0xC7] ISetUserInputPossibleForHorse;
-    ```
 
 </details>
 
