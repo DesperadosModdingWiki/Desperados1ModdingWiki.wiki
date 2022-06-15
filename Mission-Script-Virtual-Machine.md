@@ -187,6 +187,7 @@ The VM can call the following native (C/C++) functions:
 
 </details>
 
+* TODO: Figure out why the functions start with a capital `I` - usually identifiers named like this are names of interface classes
 
 ## ByteCode
 
