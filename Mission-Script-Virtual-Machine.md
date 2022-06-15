@@ -15,38 +15,38 @@ The VM can call the following native (C/C++) functions:
 <details>
   <summary>Native functions</summary>
 
-    [  0] [0x00] ???
-    [  1] [0x01] ???
-    [  2] [0x02] ???
-    [  3] [0x03] ???
-    [  4] [0x04] ???
-    [  5] [0x05] ???
-    [  6] [0x06] ???
-    [  7] [0x07] ???
-    [  8] [0x08] ???
-    [  9] [0x09] ???
-    [ 10] [0x0A] ???
-    [ 11] [0x0B] ???
-    [ 12] [0x0C] ???
-    [ 13] [0x0D] ???
-    [ 14] [0x0E] ???
-    [ 15] [0x0F] ???
-    [ 16] [0x10] ???
-    [ 17] [0x11] ???
-    [ 18] [0x12] ???
-    [ 19] [0x13] ???
-    [ 20] [0x14] ???
-    [ 21] [0x15] ???
-    [ 22] [0x16] ???
-    [ 23] [0x17] ???
-    [ 24] [0x18] ???
-    [ 25] [0x19] ???
-    [ 26] [0x1A] ???
-    [ 27] [0x1B] ???
-    [ 28] [0x1C] ???
-    [ 29] [0x1D] ???
-    [ 30] [0x1E] ???
-    [ 31] [0x1F] ???
+    [  0] [0x00] ISetCameraJumpTo
+    [  1] [0x01] ISetCameraScrollSlowlyTo
+    [  2] [0x02] ISetCameraScrollTo
+    [  3] [0x03] IStartDialog
+    [  4] [0x04] IDisplayConsole
+    [  5] [0x05] IPrintConsole
+    [  6] [0x06] IDisplayMap
+    [  7] [0x07] ISetZoomLevel
+    [  8] [0x08] IGetOverallEnemyAlert
+    [  9] [0x09] IIsAnyEnemyDead
+    [ 10] [0x0A] IIsAnyCivilianDead
+    [ 11] [0x0B] IIsActorEqual
+    [ 12] [0x0C] IGetNumberOfActorsInEngine
+    [ 13] [0x0D] IInflictPain
+    [ 14] [0x0E] IFreezeAll
+    [ 15] [0x0F] IGetOverallCivilianAlert
+    [ 16] [0x10] IIsActorObject
+    [ 17] [0x11] IIsActorAnimation
+    [ 18] [0x12] IGetLocation
+    [ 19] [0x13] IGetActor
+    [ 20] [0x14] IIsActorEnemy
+    [ 21] [0x15] IIsActorNPC
+    [ 22] [0x16] IIsActorPC
+    [ 23] [0x17] IIsActorCharacter
+    [ 24] [0x18] IGetActorPosture
+    [ 25] [0x19] IIsNull
+    [ 26] [0x1A] IIsActorAnimal
+    [ 27] [0x1B] IIsActorCivilian
+    [ 28] [0x1C] IGetDoc
+    [ 29] [0x1D] IGetSam
+    [ 30] [0x1E] IGetCooper
+    [ 31] [0x1F] ISetActorPosture
     [ 32] [0x20] IGetKate;
     [ 33] [0x21] IGetSanchez;
     [ 34] [0x22] IGetMia;
@@ -218,8 +218,6 @@ The VM can call the following native (C/C++) functions:
 
 </details>
 
-* There should be 200 of these, but the names of only 168 are known at the time of writing
-  * The first 32 functions are unknown
 * TODO: Figure out why the functions start with a capital `I` - usually identifiers named like this are names of interface classes
   * This could be potentially useful information
 
