@@ -15,6 +15,7 @@ The VM can call the following native (C/C++) functions:
 
 <details>
   <summary>Native functions</summary>
+
     ```
     IGetMia;
     IGetActorLocation;
@@ -183,6 +184,7 @@ The VM can call the following native (C/C++) functions:
     IForceEmergencyBoxForMotionArea;
     ISetUserInputPossibleForHorse;
     ```
+
 </details>
 
 
