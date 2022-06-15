@@ -17,6 +17,14 @@ The VM can call the following native (C/C++) functions:
   <summary>Native functions</summary>
 
     ```
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
+    ???
     IGetKate;
     IGetSanchez;
     IGetMia;
