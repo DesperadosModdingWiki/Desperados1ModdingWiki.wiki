@@ -240,11 +240,11 @@ This is how bytecode is stored in the game memory. Notice that this is different
 
 ### 0x00 – `Empty`
 
-* Is not allowed and will set the VM PC to `0xFFFFFFFF`
+Is not allowed and will set the VM PC to `0xFFFFFFFF`
 
 ### 0x01 – `Nop`
 
-* Does nothing besides incrementing the VM PC by 1
+Does nothing besides incrementing the VM PC by 1
 
 ### 0x02 – `Param op1`
 
@@ -256,12 +256,10 @@ Copy variable from Function arguments / Volatile variable / temporary variable t
 
 ### 0x03 – `BeginFunction op1, op2`
 
-* Opcode: 0x03 (3)
-* Nb of operands: 2
-* Operand 0x01: SIZE OF VOLATILE VARIABLE (Size: WORD)
-* Operand 0x02: SIZE OF TEMPORARY VARIABLE (Size: WORD)
+Allocates space for variables on the VM stack(?). Is executed upon entry to any(?) function.
 
-Entry point for every function in order to allocate enough place for the different variables
+* `Op1`: SIZE OF VOLATILE VARIABLE (size: WORD)
+* `Op2`: SIZE OF TEMPORARY VARIABLE (size: WORD)
 
 ### 0x04 – `EndFunction`
 
