@@ -240,11 +240,11 @@ This is how bytecode is stored in the game memory. Notice that this is different
 
 ### 0x00 – `Empty`
 
-Is not allowed and will set the VM PC to `0xFFFFFFFF`
+Is not allowed and will set the VM PC to `0xFFFFFFFF`.
 
 ### 0x01 – `Nop`
 
-Does nothing besides incrementing the VM PC by 1
+Does nothing besides incrementing the VM PC by 1.
 
 ### 0x02 – `Param op1`
 
@@ -335,10 +335,16 @@ PUSH op1
 
 ### 0x0C – `NativeCall op1`
 
+Calls a **native** function.
+
+* `op1`: The ID of the native function (see [Native Functions](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Mission-Script-Virtual-Machine#native-functions)). The ID is used to index an array of function pointers that will yield the native function to call.
+
 * Opcode: 0x0C (12)
 * Nb of operands: 0x01
 * Operand 0x01: Index (Size: Immediate32)
 
+<details>
+  <summary>Old stuff</summar>
 This opcode will call a function stored in a table of address function at dword_6938A4. (see [[Script Function]])
 ```
 .text:00613CB3 8B 46 40 mov eax, [esi+40h] // [esi+CVMScript.VM_pc] ; Actual PC
@@ -349,6 +355,7 @@ This opcode will call a function stored in a table of address function at dword_
 .text:00613CC2 8D 4E 48 lea ecx, [esi+48h] // [esi+CVMScript.field_48] ; Function arguments
 .text:00613CC5 FF 14 90 call dword ptr [eax+edx*4] // Operand 1 is used as an index
 ```
+</details>
 
 ```
 CALL [Index]
