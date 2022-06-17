@@ -5,7 +5,7 @@ IDA func: sub_618050
 ## Operand flags
 
 Not much is known about this at this point, but the operands can have some kind of additional flag(s) associated with them:
-```c
+```
 0x0000: UNKNOWN            (?)
 0x4000: CLASS ATTRIBUTES   (class_var)
 0x8000: VOLATILE VARIABLE  (vol_var)
@@ -227,7 +227,7 @@ The VM can call the following native (C/C++) functions:
 * TODO: Figure out why the functions start with a capital `I` - usually identifiers named like this are names of interface classes
   * This could be potentially useful information
 
-## ByteCode
+## struct InMemoryByteCode
 
 `Warning: /!bytecode in game memory are not stored in the same way as in the file /!`
 
@@ -238,25 +238,15 @@ The VM can call the following native (C/C++) functions:
 
 ## Opcode
 
-Max Opcode: 0x2C (44)
-
 ## 0x00 – `Empty`
 
-* Opcode: 0x00 (0)
-* Nb of operands: 0
-
-```
-"VMCore::Empty: Operation not allowed.\n"
-```
-
-This opcode is not allowed and will set the VM PC to 0xFFFFFFFF
+* No operands
+* This opcode is not allowed and will set the VM PC to `0xFFFFFFFF`
 
 ## 0x01 – `Nop`
 
-* Opcode: 0x01 (1)
-* Nb of operands: 0
-
-This opcode do nothing, it will only increment VM PC by 1
+* No operands
+* This opcode does nothing besides incrementing the VM PC by 1
 
 ## 0x02 – `Param`
 
