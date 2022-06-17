@@ -229,7 +229,7 @@ The VM can call the following native (C/C++) functions:
 
 ## struct InMemoryByteCode
 
-`Warning: /!bytecode in game memory are not stored in the same way as in the file /!`
+This is how bytecode is stored in the game memory. Notice that this is different from the way it is stored in an SCB file!
 
 ```
 + 0x00: OPCODE [DWORD]
