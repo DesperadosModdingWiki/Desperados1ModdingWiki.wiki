@@ -2,231 +2,6 @@
 
 IDA func: sub_618050
 
-## Operand flags
-
-Not much is known about this at this point, but the operands can have some kind of additional flag(s) associated with them:
-```
-0x0000: UNKNOWN            (?)
-0x4000: CLASS ATTRIBUTES   (class_var)
-0x8000: VOLATILE VARIABLE  (vol_var)
-0xC000: TEMPORARY VARIABLE (temp_var)
-```
-
-Presumably class attributes are class member variables and temporary variables are local variables, but what are volatile variables? Or could it be that temporary variables are function parameters and volatile variables are local variables? To be researched.
-
-## Native functions
-
-The VM can call the following native (C/C++) functions:
-
-<details>
-  <summary>Native functions</summary>
-
-    [  0] [0x00] ISetCameraJumpTo
-    [  1] [0x01] ISetCameraScrollSlowlyTo
-    [  2] [0x02] ISetCameraScrollTo
-    [  3] [0x03] IStartDialog
-    [  4] [0x04] IDisplayConsole
-    [  5] [0x05] IPrintConsole
-    [  6] [0x06] IDisplayMap
-    [  7] [0x07] ISetZoomLevel
-    [  8] [0x08] IGetOverallEnemyAlert
-    [  9] [0x09] IIsAnyEnemyDead
-    [ 10] [0x0A] IIsAnyCivilianDead
-    [ 11] [0x0B] IIsActorEqual
-    [ 12] [0x0C] IGetNumberOfActorsInEngine
-    [ 13] [0x0D] IInflictPain
-    [ 14] [0x0E] IFreezeAll
-    [ 15] [0x0F] IGetOverallCivilianAlert
-    [ 16] [0x10] IIsActorObject
-    [ 17] [0x11] IIsActorAnimation
-    [ 18] [0x12] IGetLocation
-    [ 19] [0x13] IGetActor
-    [ 20] [0x14] IIsActorEnemy
-    [ 21] [0x15] IIsActorNPC
-    [ 22] [0x16] IIsActorPC
-    [ 23] [0x17] IIsActorCharacter
-    [ 24] [0x18] IGetActorPosture
-    [ 25] [0x19] IIsNull
-    [ 26] [0x1A] IIsActorAnimal
-    [ 27] [0x1B] IIsActorCivilian
-    [ 28] [0x1C] IGetDoc
-    [ 29] [0x1D] IGetSam
-    [ 30] [0x1E] IGetCooper
-    [ 31] [0x1F] ISetActorPosture
-    [ 32] [0x20] IGetKate;
-    [ 33] [0x21] IGetSanchez;
-    [ 34] [0x22] IGetMia;
-    [ 35] [0x23] IGetActorLocation;
-    [ 36] [0x24] ISetActorLocation;
-    [ 37] [0x25] IIsInside;
-    [ 38] [0x26] IIsInsideBuilding;
-    [ 39] [0x27] IGetAnyActorInside;
-    [ 40] [0x28] ISwitchProfile;
-    [ 41] [0x29] IGetMovementStyle;
-    [ 42] [0x2A] IDeactivate;
-    [ 43] [0x2B] IActivate;
-    [ 44] [0x2C] ISetActionAvailable;
-    [ 45] [0x2D] IIsActionAvailable;
-    [ 46] [0x2E] ISetPersistentProperty;
-    [ 47] [0x2F] IGetPersistentProperty;
-    [ 48] [0x30] ISetAIAlertStatus;
-    [ 49] [0x31] IGetAIAlertStatus;
-    [ 50] [0x32] ISetAIState;
-    [ 51] [0x33] IGetAIState;
-    [ 52] [0x34] ISetAIAttitude;
-    [ 53] [0x35] IGetAIAttitude;
-    [ 54] [0x36] ISetAILevel;
-    [ 55] [0x37] ISetViewCone;
-    [ 56] [0x38] IStareActor;
-    [ 57] [0x39] IStareLocation;
-    [ 58] [0x3A] IAssignPath;
-    [ 59] [0x3B] IAssignPost;
-    [ 60] [0x3C] ILockAI;
-    [ 61] [0x3D] IUnlockAI;
-    [ 62] [0x3E] IForceBattleDecision;
-    [ 63] [0x3F] IMakeNoise;
-    [ 64] [0x40] IFreeze;
-    [ 65] [0x41] IGetTheRider;
-    [ 66] [0x42] IGetTheHorse;
-    [ 67] [0x43] IIsAnimationActive;
-    [ 68] [0x44] ISetAnimationState;
-    [ 69] [0x45] IIsPatchApplied;
-    [ 70] [0x46] IApplyPatch;
-    [ 71] [0x47] IIsHorseUsed;
-    [ 72] [0x48] IStartSequenceRecording;
-    [ 73] [0x49] IEndSequenceRecording;
-    [ 74] [0x4A] IIncrementSequenceLevel;
-    [ 75] [0x4B] IStart;
-    [ 76] [0x4C] IThanx;
-    [ 77] [0x4D] IThen;
-    [ 78] [0x4E] IRecordCameraScrollTo;
-    [ 79] [0x4F] IRecordCameraJumpTo;
-    [ 80] [0x50] IRecordSetZoom;
-    [ 81] [0x51] IRecordDisplayMap;
-    [ 82] [0x52] IRecordStartBriefing;
-    [ 83] [0x53] IRecordEndBriefing;
-    [ 84] [0x54] IRecordActionAvailable;
-    [ 85] [0x55] IRecordCharacterAvailable;
-    [ 86] [0x56] IRecordLockCameraOn;
-    [ 87] [0x57] IRecordClearCameraLock;
-    [ 88] [0x58] IRecordPlayDialog;
-    [ 89] [0x59] IRecordMove;
-    [ 90] [0x5A] IRecordLeaveGame;
-    [ 91] [0x5B] IRecordTurnTo;
-    [ 92] [0x5C] IRecordMountHorse;
-    [ 93] [0x5D] IRecordDismountHorse;
-    [ 94] [0x5E] IRecordFireAt;
-    [ 95] [0x5F] IRecordPlayAnim;
-    [ 96] [0x60] IRecordPlayAnimLoop;
-    [ 97] [0x61] IRecordPlayAnimFreeze;
-    [ 98] [0x62] IRecordLockAI;
-    [ 99] [0x63] IRecordUnlockAI;
-    [100] [0x64] IRecordLockUser;
-    [101] [0x65] IRecordUnLockUser;
-    [102] [0x66] IRecordTimer;
-    [103] [0x67] IRecordSeekActor;
-    [104] [0x68] IRecordStopSeek;
-    [105] [0x69] IRecordSendCustomEvent;
-    [106] [0x6A] IRecordAction;
-    [107] [0x6B] IInitGlobal;
-    [108] [0x6C] ISetGlobal;
-    [109] [0x6D] IGetGlobal;
-    [110] [0x6E] ISuspendAllSoundSources;
-    [111] [0x6F] IResumeAllSoundSources;
-    [112] [0x70] IGetSoundSource;
-    [113] [0x71] IActivateSoundSource;
-    [114] [0x72] IDeactivateSoundSource;
-    [115] [0x73] IDestroySoundSource;
-    [116] [0x74] ICleanFromHisBuildingBeforeTeleport;
-    [117] [0x75] IAddToHisNewBuildingAfterTeleport;
-    [118] [0x76] ICleanFromScriptZoneBeforeTeleport;
-    [119] [0x77] IAddToScriptZoneAfterTeleport;
-    [120] [0x78] ILockNearestDoorForPCs;
-    [121] [0x79] ILockNearestDoorForVillains;
-    [122] [0x7A] ILockNearestDoorForCivilians;
-    [123] [0x7B] IThis;
-    [124] [0x7C] IGetActorDirection;
-    [125] [0x7D] ISetActorDirection;
-    [126] [0x7E] IStopActor;
-    [127] [0x7F] IGetDistance;
-    [128] [0x80] IGetCurrentAction;
-    [129] [0x81] IIsActorCart;
-    [130] [0x82] ISetPathWalkingStyle;
-    [131] [0x83] IRecordReplaceAnim;
-    [132] [0x84] IRecordRestoreAnim;
-    [133] [0x85] ISees;
-    [134] [0x86] IGetActorIndex;
-    [135] [0x87] IJoinArmy;
-    [136] [0x88] IDeclareWar;
-    [137] [0x89] IGetArmy;
-    [138] [0x8A] ISetSoldierSeesSoldier;
-    [139] [0x8B] ISetSoldierSeesArmy;
-    [140] [0x8C] ISetArmySeesSoldier;
-    [141] [0x8D] ISetArmySeesArmy;
-    [142] [0x8E] IGetNumberOfVisibleSoldiers;
-    [143] [0x8F] IGetVisibleSoldier;
-    [144] [0x90] IGetNearestVisibleSoldier;
-    [145] [0x91] ICreateListOfRecentlySeenSoldiers;
-    [146] [0x92] IGetNumberOfRecentlySeenSoldiers;
-    [147] [0x93] IGetRecentlySeenSoldier;
-    [148] [0x94] IGetNearestRecentlySeenSoldier;
-    [149] [0x95] IPutSnakeOnMap;
-    [150] [0x96] IPutWatchOnMap;
-    [151] [0x97] IRecordTakeCorpse;
-    [152] [0x98] IRecordMoveIntoBuilding;
-    [153] [0x99] IRecordCameraMoveTo;
-    [154] [0x9A] IRecordEnterBarrel;
-    [155] [0x9B] IRecordLeaveBarrel;
-    [156] [0x9C] IRecordEnterGame;
-    [157] [0x9D] IRecordLeaveCorpse;
-    [158] [0x9E] ISetUltimateWillOnHorse;
-    [159] [0x9F] ICallKnife;
-    [160] [0xA0] IResetAnim;
-    [161] [0xA1] IRecordJumpOnHorse;
-    [162] [0xA2] IEnableHorseUseFor;
-    [163] [0xA3] IDefineAnimalAlert;
-    [164] [0xA4] IRecordTieCorpse;
-    [165] [0xA5] IPutActorInBulding;
-    [166] [0xA6] ISetBuildingActive;
-    [167] [0xA7] IRecordStartMobileElement;
-    [168] [0xA8] IRecordStopMobileElement;
-    [169] [0xA9] ISetNearestDoorDocLockPickable;
-    [170] [0xAA] IDisplayHint;
-    [171] [0xAB] IHideHint;
-    [172] [0xAC] IPutActorInBarrel;
-    [173] [0xAD] ISetSkipData;
-    [174] [0xAE] IForbidHorseForAI;
-    [175] [0xAF] IRecordSpeak;
-    [176] [0xB0] IRecordFireLocation;
-    [177] [0xB1] IRand;
-    [178] [0xB2] IResetPatch;
-    [179] [0xB3] IPrototypeFilterEvent;
-    [180] [0xB4] IAddSentence;
-    [181] [0xB5] IDoneSentence;
-    [182] [0xB6] IChooseVictoryDefeatText;
-    [183] [0xB7] IEnableViewCone;
-    [184] [0xB8] ISetPCAsUnwantedFor;
-    [185] [0xB9] ISpecialAutorisation;
-    [186] [0xBA] IRecordSpeakPC;
-    [187] [0xBB] ISelectPC;
-    [188] [0xBC] ISetBuildingAsTrainWaggon;
-    [189] [0xBD] IRecordSeekActorCustomEvent;
-    [190] [0xBE] IActivateDoorMouseSector;
-    [191] [0xBF] IGetOutlineDisplay;
-    [192] [0xC0] ISetOutlineDisplay;
-    [193] [0xC1] ICustomizeMinimapDisplay;
-    [194] [0xC2] IGetDoorStateForPC;
-    [195] [0xC3] IRecordLeaveGameDirectionnal;
-    [196] [0xC4] ISetCorpseExistsInBuilding;
-    [197] [0xC5] IForceCheckVictory;
-    [198] [0xC6] IForceEmergencyBoxForMotionArea;
-    [199] [0xC7] ISetUserInputPossibleForHorse;
-
-</details>
-
-* TODO: Figure out why the functions start with a capital `I` - usually identifiers named like this are names of interface classes
-  * This could be potentially useful information
-
 ## Opcodes
 
 ### 0x00 – `Empty`
@@ -737,6 +512,231 @@ mov (float)op1, ((float)op2 == (double)op3)
 ```
 mov (float)op1, ((float)op2 != (double)op3)
 ```
+
+## Operand flags
+
+Not much is known about this at this point, but the operands can have some kind of additional flag(s) associated with them:
+```
+0x0000: UNKNOWN            (?)
+0x4000: CLASS ATTRIBUTES   (class_var)
+0x8000: VOLATILE VARIABLE  (vol_var)
+0xC000: TEMPORARY VARIABLE (temp_var)
+```
+
+Presumably class attributes are class member variables and temporary variables are local variables, but what are volatile variables? Or could it be that temporary variables are function parameters and volatile variables are local variables? To be researched.
+
+## Native functions
+
+The VM can call the following native (C/C++) functions:
+
+<details>
+  <summary>Native functions</summary>
+
+    [  0] [0x00] ISetCameraJumpTo
+    [  1] [0x01] ISetCameraScrollSlowlyTo
+    [  2] [0x02] ISetCameraScrollTo
+    [  3] [0x03] IStartDialog
+    [  4] [0x04] IDisplayConsole
+    [  5] [0x05] IPrintConsole
+    [  6] [0x06] IDisplayMap
+    [  7] [0x07] ISetZoomLevel
+    [  8] [0x08] IGetOverallEnemyAlert
+    [  9] [0x09] IIsAnyEnemyDead
+    [ 10] [0x0A] IIsAnyCivilianDead
+    [ 11] [0x0B] IIsActorEqual
+    [ 12] [0x0C] IGetNumberOfActorsInEngine
+    [ 13] [0x0D] IInflictPain
+    [ 14] [0x0E] IFreezeAll
+    [ 15] [0x0F] IGetOverallCivilianAlert
+    [ 16] [0x10] IIsActorObject
+    [ 17] [0x11] IIsActorAnimation
+    [ 18] [0x12] IGetLocation
+    [ 19] [0x13] IGetActor
+    [ 20] [0x14] IIsActorEnemy
+    [ 21] [0x15] IIsActorNPC
+    [ 22] [0x16] IIsActorPC
+    [ 23] [0x17] IIsActorCharacter
+    [ 24] [0x18] IGetActorPosture
+    [ 25] [0x19] IIsNull
+    [ 26] [0x1A] IIsActorAnimal
+    [ 27] [0x1B] IIsActorCivilian
+    [ 28] [0x1C] IGetDoc
+    [ 29] [0x1D] IGetSam
+    [ 30] [0x1E] IGetCooper
+    [ 31] [0x1F] ISetActorPosture
+    [ 32] [0x20] IGetKate;
+    [ 33] [0x21] IGetSanchez;
+    [ 34] [0x22] IGetMia;
+    [ 35] [0x23] IGetActorLocation;
+    [ 36] [0x24] ISetActorLocation;
+    [ 37] [0x25] IIsInside;
+    [ 38] [0x26] IIsInsideBuilding;
+    [ 39] [0x27] IGetAnyActorInside;
+    [ 40] [0x28] ISwitchProfile;
+    [ 41] [0x29] IGetMovementStyle;
+    [ 42] [0x2A] IDeactivate;
+    [ 43] [0x2B] IActivate;
+    [ 44] [0x2C] ISetActionAvailable;
+    [ 45] [0x2D] IIsActionAvailable;
+    [ 46] [0x2E] ISetPersistentProperty;
+    [ 47] [0x2F] IGetPersistentProperty;
+    [ 48] [0x30] ISetAIAlertStatus;
+    [ 49] [0x31] IGetAIAlertStatus;
+    [ 50] [0x32] ISetAIState;
+    [ 51] [0x33] IGetAIState;
+    [ 52] [0x34] ISetAIAttitude;
+    [ 53] [0x35] IGetAIAttitude;
+    [ 54] [0x36] ISetAILevel;
+    [ 55] [0x37] ISetViewCone;
+    [ 56] [0x38] IStareActor;
+    [ 57] [0x39] IStareLocation;
+    [ 58] [0x3A] IAssignPath;
+    [ 59] [0x3B] IAssignPost;
+    [ 60] [0x3C] ILockAI;
+    [ 61] [0x3D] IUnlockAI;
+    [ 62] [0x3E] IForceBattleDecision;
+    [ 63] [0x3F] IMakeNoise;
+    [ 64] [0x40] IFreeze;
+    [ 65] [0x41] IGetTheRider;
+    [ 66] [0x42] IGetTheHorse;
+    [ 67] [0x43] IIsAnimationActive;
+    [ 68] [0x44] ISetAnimationState;
+    [ 69] [0x45] IIsPatchApplied;
+    [ 70] [0x46] IApplyPatch;
+    [ 71] [0x47] IIsHorseUsed;
+    [ 72] [0x48] IStartSequenceRecording;
+    [ 73] [0x49] IEndSequenceRecording;
+    [ 74] [0x4A] IIncrementSequenceLevel;
+    [ 75] [0x4B] IStart;
+    [ 76] [0x4C] IThanx;
+    [ 77] [0x4D] IThen;
+    [ 78] [0x4E] IRecordCameraScrollTo;
+    [ 79] [0x4F] IRecordCameraJumpTo;
+    [ 80] [0x50] IRecordSetZoom;
+    [ 81] [0x51] IRecordDisplayMap;
+    [ 82] [0x52] IRecordStartBriefing;
+    [ 83] [0x53] IRecordEndBriefing;
+    [ 84] [0x54] IRecordActionAvailable;
+    [ 85] [0x55] IRecordCharacterAvailable;
+    [ 86] [0x56] IRecordLockCameraOn;
+    [ 87] [0x57] IRecordClearCameraLock;
+    [ 88] [0x58] IRecordPlayDialog;
+    [ 89] [0x59] IRecordMove;
+    [ 90] [0x5A] IRecordLeaveGame;
+    [ 91] [0x5B] IRecordTurnTo;
+    [ 92] [0x5C] IRecordMountHorse;
+    [ 93] [0x5D] IRecordDismountHorse;
+    [ 94] [0x5E] IRecordFireAt;
+    [ 95] [0x5F] IRecordPlayAnim;
+    [ 96] [0x60] IRecordPlayAnimLoop;
+    [ 97] [0x61] IRecordPlayAnimFreeze;
+    [ 98] [0x62] IRecordLockAI;
+    [ 99] [0x63] IRecordUnlockAI;
+    [100] [0x64] IRecordLockUser;
+    [101] [0x65] IRecordUnLockUser;
+    [102] [0x66] IRecordTimer;
+    [103] [0x67] IRecordSeekActor;
+    [104] [0x68] IRecordStopSeek;
+    [105] [0x69] IRecordSendCustomEvent;
+    [106] [0x6A] IRecordAction;
+    [107] [0x6B] IInitGlobal;
+    [108] [0x6C] ISetGlobal;
+    [109] [0x6D] IGetGlobal;
+    [110] [0x6E] ISuspendAllSoundSources;
+    [111] [0x6F] IResumeAllSoundSources;
+    [112] [0x70] IGetSoundSource;
+    [113] [0x71] IActivateSoundSource;
+    [114] [0x72] IDeactivateSoundSource;
+    [115] [0x73] IDestroySoundSource;
+    [116] [0x74] ICleanFromHisBuildingBeforeTeleport;
+    [117] [0x75] IAddToHisNewBuildingAfterTeleport;
+    [118] [0x76] ICleanFromScriptZoneBeforeTeleport;
+    [119] [0x77] IAddToScriptZoneAfterTeleport;
+    [120] [0x78] ILockNearestDoorForPCs;
+    [121] [0x79] ILockNearestDoorForVillains;
+    [122] [0x7A] ILockNearestDoorForCivilians;
+    [123] [0x7B] IThis;
+    [124] [0x7C] IGetActorDirection;
+    [125] [0x7D] ISetActorDirection;
+    [126] [0x7E] IStopActor;
+    [127] [0x7F] IGetDistance;
+    [128] [0x80] IGetCurrentAction;
+    [129] [0x81] IIsActorCart;
+    [130] [0x82] ISetPathWalkingStyle;
+    [131] [0x83] IRecordReplaceAnim;
+    [132] [0x84] IRecordRestoreAnim;
+    [133] [0x85] ISees;
+    [134] [0x86] IGetActorIndex;
+    [135] [0x87] IJoinArmy;
+    [136] [0x88] IDeclareWar;
+    [137] [0x89] IGetArmy;
+    [138] [0x8A] ISetSoldierSeesSoldier;
+    [139] [0x8B] ISetSoldierSeesArmy;
+    [140] [0x8C] ISetArmySeesSoldier;
+    [141] [0x8D] ISetArmySeesArmy;
+    [142] [0x8E] IGetNumberOfVisibleSoldiers;
+    [143] [0x8F] IGetVisibleSoldier;
+    [144] [0x90] IGetNearestVisibleSoldier;
+    [145] [0x91] ICreateListOfRecentlySeenSoldiers;
+    [146] [0x92] IGetNumberOfRecentlySeenSoldiers;
+    [147] [0x93] IGetRecentlySeenSoldier;
+    [148] [0x94] IGetNearestRecentlySeenSoldier;
+    [149] [0x95] IPutSnakeOnMap;
+    [150] [0x96] IPutWatchOnMap;
+    [151] [0x97] IRecordTakeCorpse;
+    [152] [0x98] IRecordMoveIntoBuilding;
+    [153] [0x99] IRecordCameraMoveTo;
+    [154] [0x9A] IRecordEnterBarrel;
+    [155] [0x9B] IRecordLeaveBarrel;
+    [156] [0x9C] IRecordEnterGame;
+    [157] [0x9D] IRecordLeaveCorpse;
+    [158] [0x9E] ISetUltimateWillOnHorse;
+    [159] [0x9F] ICallKnife;
+    [160] [0xA0] IResetAnim;
+    [161] [0xA1] IRecordJumpOnHorse;
+    [162] [0xA2] IEnableHorseUseFor;
+    [163] [0xA3] IDefineAnimalAlert;
+    [164] [0xA4] IRecordTieCorpse;
+    [165] [0xA5] IPutActorInBulding;
+    [166] [0xA6] ISetBuildingActive;
+    [167] [0xA7] IRecordStartMobileElement;
+    [168] [0xA8] IRecordStopMobileElement;
+    [169] [0xA9] ISetNearestDoorDocLockPickable;
+    [170] [0xAA] IDisplayHint;
+    [171] [0xAB] IHideHint;
+    [172] [0xAC] IPutActorInBarrel;
+    [173] [0xAD] ISetSkipData;
+    [174] [0xAE] IForbidHorseForAI;
+    [175] [0xAF] IRecordSpeak;
+    [176] [0xB0] IRecordFireLocation;
+    [177] [0xB1] IRand;
+    [178] [0xB2] IResetPatch;
+    [179] [0xB3] IPrototypeFilterEvent;
+    [180] [0xB4] IAddSentence;
+    [181] [0xB5] IDoneSentence;
+    [182] [0xB6] IChooseVictoryDefeatText;
+    [183] [0xB7] IEnableViewCone;
+    [184] [0xB8] ISetPCAsUnwantedFor;
+    [185] [0xB9] ISpecialAutorisation;
+    [186] [0xBA] IRecordSpeakPC;
+    [187] [0xBB] ISelectPC;
+    [188] [0xBC] ISetBuildingAsTrainWaggon;
+    [189] [0xBD] IRecordSeekActorCustomEvent;
+    [190] [0xBE] IActivateDoorMouseSector;
+    [191] [0xBF] IGetOutlineDisplay;
+    [192] [0xC0] ISetOutlineDisplay;
+    [193] [0xC1] ICustomizeMinimapDisplay;
+    [194] [0xC2] IGetDoorStateForPC;
+    [195] [0xC3] IRecordLeaveGameDirectionnal;
+    [196] [0xC4] ISetCorpseExistsInBuilding;
+    [197] [0xC5] IForceCheckVictory;
+    [198] [0xC6] IForceEmergencyBoxForMotionArea;
+    [199] [0xC7] ISetUserInputPossibleForHorse;
+
+</details>
+
+* TODO: Figure out why the functions start with a capital `I` - usually identifiers named like this are names of interface classes
+  * This could be potentially useful information
 
 ## Opcodes in game memory
 
