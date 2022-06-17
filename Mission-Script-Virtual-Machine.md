@@ -5,7 +5,7 @@ IDA func: sub_618050
 ## Operand flags
 
 Not much is known about this at this point, but the operands can have some kind of additional flag(s) associated with them:
-```
+```c
 0x0000: UNKNOWN            (?)
 0x4000: CLASS ATTRIBUTES   (class_var)
 0x8000: VOLATILE VARIABLE  (vol_var)
