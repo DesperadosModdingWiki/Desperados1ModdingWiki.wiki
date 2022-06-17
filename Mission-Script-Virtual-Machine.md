@@ -344,17 +344,17 @@ Calls a **native** function.
 * Operand 0x01: Index (Size: Immediate32)
 
 <details>
-  <summary>Old stuff</summar>
-This opcode will call a function stored in a table of address function at dword_6938A4. (see [[Script Function]])
-```
-.text:00613CB3 8B 46 40 mov eax, [esi+40h] // [esi+CVMScript.VM_pc] ; Actual PC
-.text:00613CB6 8B 50 04 mov edx, [eax+4] // Operand 1
-.text:00613CB9 A1 A4 38 69 00 mov eax, dword_6938A4 // Table of function (table initialized by sub_5E3BF0: size 0x320 (800) == 200 functions!)
-.text:00613CBE 57 push edi
-.text:00613CBF 8B 7E 3C mov edi, [esi+3Ch]
-.text:00613CC2 8D 4E 48 lea ecx, [esi+48h] // [esi+CVMScript.field_48] ; Function arguments
-.text:00613CC5 FF 14 90 call dword ptr [eax+edx*4] // Operand 1 is used as an index
-```
+  <summary>Old stuff</summary>
+    This opcode will call a function stored in a table of address function at dword_6938A4. (see [[Script Function]])
+    ```
+    .text:00613CB3 8B 46 40 mov eax, [esi+40h] // [esi+CVMScript.VM_pc] ; Actual PC
+    .text:00613CB6 8B 50 04 mov edx, [eax+4] // Operand 1
+    .text:00613CB9 A1 A4 38 69 00 mov eax, dword_6938A4 // Table of function (table initialized by sub_5E3BF0: size 0x320 (800) == 200 functions!)
+    .text:00613CBE 57 push edi
+    .text:00613CBF 8B 7E 3C mov edi, [esi+3Ch]
+    .text:00613CC2 8D 4E 48 lea ecx, [esi+48h] // [esi+CVMScript.field_48] ; Function arguments
+    .text:00613CC5 FF 14 90 call dword ptr [eax+edx*4] // Operand 1 is used as an index
+    ```
 </details>
 
 ```
