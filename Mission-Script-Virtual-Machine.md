@@ -236,19 +236,17 @@ The VM can call the following native (C/C++) functions:
 + 0x04: OPERANDS [QWORD]
 ```
 
-## Opcode
+## Opcodes
 
-## 0x00 – `Empty`
+### 0x00 – `Empty`
 
-* No operands
-* This opcode is not allowed and will set the VM PC to `0xFFFFFFFF`
+* Is not allowed and will set the VM PC to `0xFFFFFFFF`
 
-## 0x01 – `Nop`
+### 0x01 – `Nop`
 
-* No operands
-* This opcode does nothing besides incrementing the VM PC by 1
+* Does nothing besides incrementing the VM PC by 1
 
-## 0x02 – `Param`
+### 0x02 – `Param op1`
 
 * Opcode: 0x02 (2)
 * Nb of operands: 1
@@ -256,7 +254,7 @@ The VM can call the following native (C/C++) functions:
 
 Copy variable from Function arguments / Volatile variable / temporary variable to field 0x0C of VM
 
-## 0x03 – `BeginFunction`
+### 0x03 – `BeginFunction op1, op2`
 
 * Opcode: 0x03 (3)
 * Nb of operands: 2
@@ -265,7 +263,7 @@ Copy variable from Function arguments / Volatile variable / temporary variable t
 
 Entry point for every function in order to allocate enough place for the different variables
 
-## 0x04 – `EndFunction`
+### 0x04 – `EndFunction`
 
 * Opcode: 0x04 (4)
 * Nb of operands: 0
@@ -276,26 +274,26 @@ Entry point for every function in order to allocate enough place for the differe
 
 This opcode will increment VM PC by 1
 
-## 0x05 – `Call`
+### 0x05 – `Call op1`
 
 * Opcode: 0x05 (5)
 * Nb of operands: 1
 * Operand 0x01: Address function (Size: DWORD)
 * TODO: Looks like a CALL to another function of the current class
 
-## 0x06 – `Return`
+### 0x06 – `Return`
 
 * Opcode: 0x06 (6)
 
 TODO
 
-## 0x07 – `ReturnVal`
+### 0x07 – `ReturnVal`
 
 * Opcode: 0x07 (7)
 
 TODO
 
-## 0x08 – `GetParam`
+### 0x08 – `GetParam op1, op2`
 
 * Opcode: 0x08 (8)
 * Nb of operands: 2
@@ -306,7 +304,7 @@ TODO
 MOV op1, op2
 ```
 
-## 0x09 – `SetParam`
+### 0x09 – `SetParam op1, op2`
 
 * Opcode: 0x09 (9)
 * Nb of operands: 2
@@ -317,7 +315,7 @@ MOV op1, op2
 MOV op2, op1
 ```
 
-## 0x0A – `GetReturn`
+### 0x0A – `GetReturn op1`
 
 * Opcode: 0x0A (10)
 * Nb of operands: 1
@@ -325,7 +323,7 @@ MOV op2, op1
 
 TODO
 
-## 0x0B – `NativeParam`
+### 0x0B – `NativeParam op1`
 
 * Opcode: 0x0B (11)
 * Nb of operands: 1
@@ -337,7 +335,7 @@ Push argument for external CALL
 PUSH op1
 ```
 
-## 0x0C – `NativeCall`
+### 0x0C – `NativeCall op1`
 
 * Opcode: 0x0C (12)
 * Nb of operands: 0x01
@@ -358,7 +356,7 @@ This opcode will call a function stored in a table of address function at dword_
 CALL [Index]
 ```
 
-## 0x0D – `NativeGetReturn`
+### 0x0D – `NativeGetReturn op1`
 
 * Opcode: 0x0D (13)
 * Nb of operands: 1
@@ -366,7 +364,7 @@ CALL [Index]
 
 Save return value from external function called before
 
-## 0x0E – `Goto`
+### 0x0E – `Goto op1`
 
 * Opcode: 0x0E (14)
 * Nb of operands: 1
@@ -378,7 +376,7 @@ Jmp to desired address
 JMP Imm32
 ```
 
-## 0x0F – `IfNotZeroGoto`
+### 0x0F – `IfNotZeroGoto op1, op2`
 
 * Opcode: 0x0F (15)
 * Nb of operands: 2
@@ -391,7 +389,7 @@ Conditional jump if value is TRUE.
 TEST op1, op1 ; JZ Imm32
 ```
 
-## 0x10 – `IfZeroGoto`
+### 0x10 – `IfZeroGoto op1, op2`
 
 * Opcode: 0x10 (16)
 * Nb of operands: 2
@@ -404,7 +402,7 @@ Conditional jump if value is FALSE.
 TEST op1, op1 ; JNZ Imm32
 ```
 
-## 0x11 – `Affect0Integer`
+### 0x11 – `Affect0Integer op1, op2`
 
 * Opcode: 0x11 (17)
 * Nb of operands: 2
@@ -417,7 +415,7 @@ mov from op2 to op1
 mov op1, op2
 ```
 
-## 0x12 – `Affect0Float`
+### 0x12 – `Affect0Float op1, op2`
 
 * Opcode: 0x12 (18)
 * Nb of operands: 2
@@ -432,7 +430,7 @@ mov op1, op2
 
 TODO: check why same as 0x11
 
-## 0x13 – `Affect0ConstantInteger`
+### 0x13 – `Affect0ConstantInteger op1, op2`
 
 * Opcode: 0x13 (19)
 * Nb of operands: 2
@@ -445,7 +443,7 @@ mov Immediate to op1
 mov op1, Imm32
 ```
 
-## 0x14 – `Affect0ConstantFloat`
+### 0x14 – `Affect0ConstantFloat op1, op2`
 
 * Opcode: 0x14 (20)
 * Nb of operands: 2
@@ -460,7 +458,7 @@ mov op1, Imm32
 
 TODO: check why same as 0x13
 
-## 0x15 – `Affect1MinusInteger`
+### 0x15 – `Affect1MinusInteger op1, op2`
 
 * Opcode: 0x15 (21)
 * Nb of operands: 2
@@ -471,7 +469,7 @@ TODO: check why same as 0x13
 sub op1, op2
 ```
 
-## 0x16 – `Affect1MinusFloat`
+### 0x16 – `Affect1MinusFloat op1, op2`
 
 * Opcode: 0x16 (22)
 * Nb of operands: 2
@@ -482,7 +480,7 @@ sub op1, op2
 sub (float)op1, (float)op2
 ```
 
-## 0x17 – `Affect1CastToInteger`
+### 0x17 – `Affect1CastToInteger op1, op2`
 
 * Opcode: 0x17 (23)
 * Nb of operands: 2
@@ -493,7 +491,7 @@ sub (float)op1, (float)op2
 mov (float)op1, (float)op2
 ```
 
-## 0x18 – `Affect1CastToFloat`
+### 0x18 – `Affect1CastToFloat op1, op2`
 
 * Opcode: 0x18 (24)
 * Nb of operands: 2
@@ -504,7 +502,7 @@ mov (float)op1, (float)op2
 mov (float)op1, (double)op2
 ```
 
-## 0x19 – `Affect2IntegerAdd`
+### 0x19 – `Affect2IntegerAdd op1, op2, op3`
 
 * Opcode: 0x19 (25)
 * Nb of operands: 3
@@ -516,7 +514,7 @@ mov (float)op1, (double)op2
 mov op1, (op2 + op3)
 ```
 
-## 0x1A – `Affect2IntegerSub`
+### 0x1A – `Affect2IntegerSub op1, op2, op3`
 
 * Opcode: 0x1A (26)
 * Nb of operands: 3
@@ -528,7 +526,7 @@ mov op1, (op2 + op3)
 mov op1, (op2 - op3)
 ```
 
-## 0x1B – `Affect2IntegerMult`
+### 0x1B – `Affect2IntegerMult op1, op2, op3`
 
 * Opcode: 0x1B (27)
 * Nb of operands: 3
@@ -540,7 +538,7 @@ mov op1, (op2 - op3)
 mov op1, (op2 * op3)
 ```
 
-## 0x1C – `Affect2IntegerDiv`
+### 0x1C – `Affect2IntegerDiv op1, op2, op3`
 
 * Opcode: 0x1C (28)
 * Nb of operands: 3
@@ -552,7 +550,7 @@ mov op1, (op2 * op3)
 mov op1, (op2 / op3).. code-block:: text
 ```
 
-## 0x1D – `Affect2FloatAdd`
+### 0x1D – `Affect2FloatAdd op1, op2, op3`
 
 * Opcode: 0x1D (29)
 * Nb of operands: 3
@@ -564,7 +562,7 @@ mov op1, (op2 / op3).. code-block:: text
 mov (float)op1, ((float)op2 + (float)op3)
 ```
 
-## 0x1E – `Affect2FloatSub`
+### 0x1E – `Affect2FloatSub op1, op2, op3`
 
 * Opcode: 0x1E (30)
 * Nb of operands: 3
@@ -576,7 +574,7 @@ mov (float)op1, ((float)op2 + (float)op3)
 mov (float)op1, ((float)op2 - (float)op3)
 ```
 
-## 0x1F – `Affect2FloatMult`
+### 0x1F – `Affect2FloatMult op1, op2, op3`
 
 * Opcode: 0x1F (31)
 * Nb of operands: 3
@@ -588,7 +586,7 @@ mov (float)op1, ((float)op2 - (float)op3)
 mov (float)op1, ((float)op2 * (float)op3)
 ```
 
-## 0x20 – `Affect2FloatDiv`
+### 0x20 – `Affect2FloatDiv op1, op2, op3`
 
 * Opcode: 0x20 (32)
 * Nb of operands: 3
@@ -600,7 +598,7 @@ mov (float)op1, ((float)op2 * (float)op3)
 mov (float)op1, ((float)op2 / (float)op3)
 ```
 
-## 0x21 – `Affect2IntegerInfEq`
+### 0x21 – `Affect2IntegerInfEq op1, op2, op3`
 
 * Opcode: 0x21 (33)
 * Nb of operands: 3
@@ -612,7 +610,7 @@ mov (float)op1, ((float)op2 / (float)op3)
 mov op1, (op2 <= op3)
 ```
 
-## 0x22 – `Affect2IntegerInf`
+### 0x22 – `Affect2IntegerInf op1, op2, op3`
 
 * Opcode: 0x22 (34)
 * Nb of operands: 3
@@ -624,7 +622,7 @@ mov op1, (op2 <= op3)
 mov op1, (op2 < op3)
 ```
 
-## 0x23 – `Affect2IntegerSupEq`
+### 0x23 – `Affect2IntegerSupEq op1, op2, op3`
 
 * Opcode: 0x23 (35)
 * Nb of operands: 3
@@ -636,7 +634,7 @@ mov op1, (op2 < op3)
 mov op1, (op2 >= op3)
 ```
 
-## 0x24 – `Affect2IntegerSup`
+## 0x24 – `Affect2IntegerSup op1, op2, op3`
 
 * Opcode: 0x24 (36)
 * Nb of operands: 3
@@ -648,7 +646,7 @@ mov op1, (op2 >= op3)
 mov op1, (op2 > op3)
 ```
 
-## 0x25 – `Affect2IntegerNEq`
+## 0x25 – `Affect2IntegerNEq op1, op2, op3`
 
 * Opcode: 0x25 (37)
 * Nb of operands: 3
@@ -660,7 +658,7 @@ mov op1, (op2 > op3)
 mov op1, (op2 != op3)
 ```
 
-## 0x26 – `Affect2IntegerEq`
+## 0x26 – `Affect2IntegerEq op1, op2, op3`
 
 * Opcode: 0x26 (38)
 * Nb of operands: 3
@@ -672,7 +670,7 @@ mov op1, (op2 != op3)
 mov op1, (op2 == op3)
 ```
 
-## 0x27 – `Affect2FloatInfEq`
+## 0x27 – `Affect2FloatInfEq op1, op2, op3`
 
 * Opcode: 0x27 (39)
 * Nb of operands: 3
@@ -684,7 +682,7 @@ mov op1, (op2 == op3)
 mov (float)op1, ((float)op2 > (double)op3)
 ```
 
-## 0x28 – `Affect2FloatInf`
+## 0x28 – `Affect2FloatInf op1, op2, op3`
 
 * Opcode: 0x28 (40)
 * Nb of operands: 3
@@ -696,7 +694,7 @@ mov (float)op1, ((float)op2 > (double)op3)
 mov (float)op1, ((float)op2 >= (double)op3)
 ```
 
-## 0x29 – `Affect2FloatSupEq`
+## 0x29 – `Affect2FloatSupEq op1, op2, op3`
 
 * Opcode: 0x29 (41)
 * Nb of operands: 3
@@ -708,7 +706,7 @@ mov (float)op1, ((float)op2 >= (double)op3)
 mov (float)op1, ((float)op2 < (double)op3)
 ```
 
-## 0x2A – `Affect2FloatSup`
+## 0x2A – `Affect2FloatSup op1, op2, op3`
 
 * Opcode: 0x2A (42)
 * Nb of operands: 3
@@ -720,7 +718,7 @@ mov (float)op1, ((float)op2 < (double)op3)
 mov (float)op1, ((float)op2 <= (double)op3)
 ```
 
-## 0x2B – `Affect2FloatNEq`
+## 0x2B – `Affect2FloatNEq op1, op2, op3`
 
 * Opcode: 0x2B (43)
 * Nb of operands: 3
@@ -732,7 +730,7 @@ mov (float)op1, ((float)op2 <= (double)op3)
 mov (float)op1, ((float)op2 == (double)op3)
 ```
 
-## 0x2C – `Affect2FloatEq`
+## 0x2C – `Affect2FloatEq op1, op2, op3`
 
 * Opcode: 0x2C (44)
 * Nb of operands: 3
