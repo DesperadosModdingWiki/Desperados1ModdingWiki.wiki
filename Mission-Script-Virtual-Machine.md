@@ -40,10 +40,11 @@ This opcode will increment VM PC by 1
 
 ### 0x05 – `Call op1`
 
-* Opcode: 0x05 (5)
-* Nb of operands: 1
-* Operand 0x01: Address function (Size: DWORD)
-* TODO: Looks like a CALL to another function of the current class
+Calls a **non-native** (bytecode) function of the current class(?) at address `op1`.
+
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   | 4    | The (VM) address of the function to be called
 
 ### 0x06 – `Return`
 
