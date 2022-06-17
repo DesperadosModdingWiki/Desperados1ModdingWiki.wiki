@@ -2,11 +2,17 @@
 
 IDA func: sub_618050
 
-## Operand flag
-* 0x0000: UNKNOW ?
-* 0x4000: CLASS ATTRIBUTES (class_var)
-* 0x8000: VOLATILE VARIABLE (vol_var)
-* 0xC000: TEMPORARY VARIABLE (temp_var)
+## Operand flags
+
+Not much is known about this at this point, but the operands can have some kind of additional flag(s) associated with them:
+```
+0x0000: UNKNOWN            (?)
+0x4000: CLASS ATTRIBUTES   (class_var)
+0x8000: VOLATILE VARIABLE  (vol_var)
+0xC000: TEMPORARY VARIABLE (temp_var)
+```
+
+Presumably class attributes are class member variables and temporary variables are local variables, but what are volatile variables? Or could it be that temporary variables are function parameters and volatile variables are local variables? To be researched.
 
 ## Native functions
 
