@@ -227,15 +227,6 @@ The VM can call the following native (C/C++) functions:
 * TODO: Figure out why the functions start with a capital `I` - usually identifiers named like this are names of interface classes
   * This could be potentially useful information
 
-## struct InMemoryByteCode
-
-This is how bytecode is stored in the game memory. Notice that this is different from the way it is stored in an SCB file!
-
-```
-+ 0x00: OPCODE [DWORD]
-+ 0x04: OPERANDS [QWORD]
-```
-
 ## Opcodes
 
 ### 0x00 – `Empty`
@@ -745,4 +736,13 @@ mov (float)op1, ((float)op2 == (double)op3)
 
 ```
 mov (float)op1, ((float)op2 != (double)op3)
+```
+
+## Opcodes in game memory
+
+This is how bytecode is stored in the game memory. Notice that this is different from the way it is stored in an SCB file!
+
+```
++ 0x00: OPCODE [DWORD]
++ 0x04: OPERANDS [QWORD]
 ```
