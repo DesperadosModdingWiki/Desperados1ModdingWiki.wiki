@@ -75,7 +75,7 @@ Operand | Size  | Description
 
 * Opcode: 0x0A (10)
 * Nb of operands: 1
-* Operand 0x01: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
 
 TODO
 
@@ -83,7 +83,7 @@ TODO
 
 * Opcode: 0x0B (11)
 * Nb of operands: 1
-* Operand 0x01: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
 
 Push argument for external CALL
 
@@ -123,7 +123,7 @@ CALL [Index]
 
 * Opcode: 0x0D (13)
 * Nb of operands: 1
-* Operand 0x01: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
 
 Save return value from external function called before
 
@@ -143,7 +143,7 @@ JMP Imm32
 
 * Opcode: 0x0F (15)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
 * Operand 0x02: Address (Size: DWORD)
 
 Conditional jump if value is TRUE.
@@ -156,7 +156,7 @@ TEST op1, op1 ; JZ Imm32
 
 * Opcode: 0x10 (16)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
 * Operand 0x02: Address (Size: DWORD)
 
 Conditional jump if value is FALSE.
@@ -169,8 +169,8 @@ TEST op1, op1 ; JNZ Imm32
 
 * Opcode: 0x11 (17)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
 
 mov from op2 to op1
 
@@ -182,8 +182,8 @@ mov op1, op2
 
 * Opcode: 0x12 (18)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
 
 mov from op2 to op1
 
@@ -197,7 +197,7 @@ TODO: check why same as 0x11
 
 * Opcode: 0x13 (19)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
 * Operand 0x02: Immediate (Size: DWORD)
 
 mov Immediate to op1
@@ -210,7 +210,7 @@ mov op1, Imm32
 
 * Opcode: 0x14 (20)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
 * Operand 0x02: Immediate (Size: DWORD)
 
 mov Immediate to op1
@@ -225,8 +225,8 @@ TODO: check why same as 0x13
 
 * Opcode: 0x15 (21)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
 
 ```
 sub op1, op2
@@ -236,8 +236,8 @@ sub op1, op2
 
 * Opcode: 0x16 (22)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
 
 ```
 sub (float)op1, (float)op2
@@ -247,8 +247,8 @@ sub (float)op1, (float)op2
 
 * Opcode: 0x17 (23)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
 
 ```
 mov (float)op1, (float)op2
@@ -258,8 +258,8 @@ mov (float)op1, (float)op2
 
 * Opcode: 0x18 (24)
 * Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
 
 ```
 mov (float)op1, (double)op2
@@ -269,9 +269,9 @@ mov (float)op1, (double)op2
 
 * Opcode: 0x19 (25)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 + op3)
@@ -281,9 +281,9 @@ mov op1, (op2 + op3)
 
 * Opcode: 0x1A (26)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 - op3)
@@ -293,9 +293,9 @@ mov op1, (op2 - op3)
 
 * Opcode: 0x1B (27)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 * op3)
@@ -305,9 +305,9 @@ mov op1, (op2 * op3)
 
 * Opcode: 0x1C (28)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 / op3).. code-block:: text
@@ -317,9 +317,9 @@ mov op1, (op2 / op3).. code-block:: text
 
 * Opcode: 0x1D (29)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 + (float)op3)
@@ -329,9 +329,9 @@ mov (float)op1, ((float)op2 + (float)op3)
 
 * Opcode: 0x1E (30)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 - (float)op3)
@@ -341,9 +341,9 @@ mov (float)op1, ((float)op2 - (float)op3)
 
 * Opcode: 0x1F (31)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 * (float)op3)
@@ -353,9 +353,9 @@ mov (float)op1, ((float)op2 * (float)op3)
 
 * Opcode: 0x20 (32)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 / (float)op3)
@@ -365,9 +365,9 @@ mov (float)op1, ((float)op2 / (float)op3)
 
 * Opcode: 0x21 (33)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 <= op3)
@@ -377,9 +377,9 @@ mov op1, (op2 <= op3)
 
 * Opcode: 0x22 (34)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 < op3)
@@ -389,9 +389,9 @@ mov op1, (op2 < op3)
 
 * Opcode: 0x23 (35)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 >= op3)
@@ -401,9 +401,9 @@ mov op1, (op2 >= op3)
 
 * Opcode: 0x24 (36)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 > op3)
@@ -413,9 +413,9 @@ mov op1, (op2 > op3)
 
 * Opcode: 0x25 (37)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 != op3)
@@ -425,9 +425,9 @@ mov op1, (op2 != op3)
 
 * Opcode: 0x26 (38)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov op1, (op2 == op3)
@@ -437,9 +437,9 @@ mov op1, (op2 == op3)
 
 * Opcode: 0x27 (39)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 > (double)op3)
@@ -449,9 +449,9 @@ mov (float)op1, ((float)op2 > (double)op3)
 
 * Opcode: 0x28 (40)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 >= (double)op3)
@@ -461,9 +461,9 @@ mov (float)op1, ((float)op2 >= (double)op3)
 
 * Opcode: 0x29 (41)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 < (double)op3)
@@ -473,9 +473,9 @@ mov (float)op1, ((float)op2 < (double)op3)
 
 * Opcode: 0x2A (42)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 <= (double)op3)
@@ -485,9 +485,9 @@ mov (float)op1, ((float)op2 <= (double)op3)
 
 * Opcode: 0x2B (43)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 == (double)op3)
@@ -497,9 +497,9 @@ mov (float)op1, ((float)op2 == (double)op3)
 
 * Opcode: 0x2C (44)
 * Nb of operands: 3
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: WORD)
-* Operand 0x03: Displacement (Size: WORD)
+* Operand 0x01: Offset (Size: WORD)
+* Operand 0x02: Offset (Size: WORD)
+* Operand 0x03: Offset (Size: WORD)
 
 ```
 mov (float)op1, ((float)op2 != (double)op3)
