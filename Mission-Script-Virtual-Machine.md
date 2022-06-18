@@ -118,49 +118,37 @@ Operand | Size | Description
 
 ### `0x0D – NativeGetReturn op1`
 
-* Opcode: 0x0D (13)
-* Nb of operands: 1
-* Operand 0x01: Offset (Size: WORD)
+Saves the return value of a **native** function call.
 
-Save return value from external function called before
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    4 | Offset
 
 ### `0x0E – Goto op1`
 
-* Opcode: 0x0E (14)
-* Nb of operands: 1
-* Operand 0x01: Address (Size: DWORD)
+Jumps to the desired (VM) address.
 
-Jmp to desired address
-
-```
-JMP Imm32
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    4 | Address (32-bit immediate)
 
 ### `0x0F – IfNotZeroGoto op1, op2`
 
-* Opcode: 0x0F (15)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Address (Size: DWORD)
+Jumps to the desired address if the first operand is not zero.
 
-Conditional jump if value is TRUE.
-
-```
-TEST op1, op1 ; JZ Imm32
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    4 | Address (32-bit immediate?)
 
 ### `0x10 – IfZeroGoto op1, op2 (UNUSED)`
 
-* Opcode: 0x10 (16)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Address (Size: DWORD)
+Jumps to the desired address if the first operand is zero.
 
-Conditional jump if value is FALSE.
-
-```
-TEST op1, op1 ; JNZ Imm32
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    4 | Address (32-bit immediate?)
 
 ### `0x11 – Affect0Integer op1, op2`
 
