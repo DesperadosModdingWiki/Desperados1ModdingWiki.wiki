@@ -254,197 +254,171 @@ Operand | Size | Description
 
 Divides `op2` by `op3` and stores the result in `op1`.
 
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
+
 ### `0x1D – Affect2FloatAdd op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x1D (29)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Adds `op3` to `op2` and stores the result in `op1`.
 
-```
-mov (float)op1, ((float)op2 + (float)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x1E – Affect2FloatSub op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x1E (30)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Subtracts `op3` from `op2` and stores the result in `op1`.
 
-```
-mov (float)op1, ((float)op2 - (float)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x1F – Affect2FloatMult op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x1F (31)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Multiplies `op2` by `op3` and stores the result in `op1`.
 
-```
-mov (float)op1, ((float)op2 * (float)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x20 – Affect2FloatDiv op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x20 (32)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Divides `op2` by `op3` and stores the result in `op1`.
 
-```
-mov (float)op1, ((float)op2 / (float)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x21 – Affect2IntegerInfEq op1, op2, op3`
 
-* Opcode: 0x21 (33)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 <= op3` (0 or 1).
 
-```
-mov op1, (op2 <= op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x22 – Affect2IntegerInf op1, op2, op3`
 
-* Opcode: 0x22 (34)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 < op3` (0 or 1).
 
-```
-mov op1, (op2 < op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x23 – Affect2IntegerSupEq op1, op2, op3`
 
-* Opcode: 0x23 (35)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 >= op3` (0 or 1).
 
-```
-mov op1, (op2 >= op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x24 – Affect2IntegerSup op1, op2, op3`
 
-* Opcode: 0x24 (36)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 > op3` (0 or 1).
 
-```
-mov op1, (op2 > op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x25 – Affect2IntegerNEq op1, op2, op3`
 
-* Opcode: 0x25 (37)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 != op3` (0 or 1).
 
-```
-mov op1, (op2 != op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x26 – Affect2IntegerEq op1, op2, op3`
 
-* Opcode: 0x26 (38)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 == op3` (0 or 1).
 
-```
-mov op1, (op2 == op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x27 – Affect2FloatInfEq op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x27 (39)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 <= op3` (0.0f or 1.0f).
 
-```
-mov (float)op1, ((float)op2 > (double)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x28 – Affect2FloatInf op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x28 (40)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 < op3` (0.0f or 1.0f).
 
-```
-mov (float)op1, ((float)op2 >= (double)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x29 – Affect2FloatSupEq op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x29 (41)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 >= op3` (0.0f or 1.0f).
 
-```
-mov (float)op1, ((float)op2 < (double)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x2A – Affect2FloatSup op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x2A (42)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 > op3` (0.0f or 1.0f).
 
-```
-mov (float)op1, ((float)op2 <= (double)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x2B – Affect2FloatNEq op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x2B (43)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 != op3` (0.0f or 1.0f).
 
-```
-mov (float)op1, ((float)op2 == (double)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x2C – Affect2FloatEq op1, op2, op3 (UNUSED)`
 
-* Opcode: 0x2C (44)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Loads `op1` with the result of the boolean expression `op2 == op3` (0.0f or 1.0f).
 
-```
-mov (float)op1, ((float)op2 != (double)op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ## Operand flags
 
