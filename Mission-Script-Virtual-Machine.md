@@ -152,7 +152,7 @@ Conditional jump if value is TRUE.
 TEST op1, op1 ; JZ Imm32
 ```
 
-### `0x10 – IfZeroGoto op1, op2`
+### `0x10 – IfZeroGoto op1, op2 (UNUSED)`
 
 * Opcode: 0x10 (16)
 * Nb of operands: 2
@@ -178,7 +178,7 @@ mov from op2 to op1
 mov op1, op2
 ```
 
-### `0x12 – Affect0Float op1, op2`
+### `0x12 – Affect0Float op1, op2 (UNUSED)`
 
 * Opcode: 0x12 (18)
 * Nb of operands: 2
@@ -232,7 +232,7 @@ TODO: check why same as 0x13
 sub op1, op2
 ```
 
-### `0x16 – Affect1MinusFloat op1, op2`
+### `0x16 – Affect1MinusFloat op1, op2 (UNUSED)`
 
 * Opcode: 0x16 (22)
 * Nb of operands: 2
@@ -243,7 +243,7 @@ sub op1, op2
 sub (float)op1, (float)op2
 ```
 
-### `0x17 – Affect1CastToInteger op1, op2`
+### `0x17 – Affect1CastToInteger op1, op2 (UNUSED)`
 
 * Opcode: 0x17 (23)
 * Nb of operands: 2
@@ -254,7 +254,7 @@ sub (float)op1, (float)op2
 mov (float)op1, (float)op2
 ```
 
-### `0x18 – Affect1CastToFloat op1, op2`
+### `0x18 – Affect1CastToFloat op1, op2 (UNUSED)`
 
 * Opcode: 0x18 (24)
 * Nb of operands: 2
@@ -313,7 +313,7 @@ mov op1, (op2 * op3)
 mov op1, (op2 / op3).. code-block:: text
 ```
 
-### `0x1D – Affect2FloatAdd op1, op2, op3`
+### `0x1D – Affect2FloatAdd op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x1D (29)
 * Nb of operands: 3
@@ -325,7 +325,7 @@ mov op1, (op2 / op3).. code-block:: text
 mov (float)op1, ((float)op2 + (float)op3)
 ```
 
-### `0x1E – Affect2FloatSub op1, op2, op3`
+### `0x1E – Affect2FloatSub op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x1E (30)
 * Nb of operands: 3
@@ -337,7 +337,7 @@ mov (float)op1, ((float)op2 + (float)op3)
 mov (float)op1, ((float)op2 - (float)op3)
 ```
 
-### `0x1F – Affect2FloatMult op1, op2, op3`
+### `0x1F – Affect2FloatMult op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x1F (31)
 * Nb of operands: 3
@@ -349,7 +349,7 @@ mov (float)op1, ((float)op2 - (float)op3)
 mov (float)op1, ((float)op2 * (float)op3)
 ```
 
-### `0x20 – Affect2FloatDiv op1, op2, op3`
+### `0x20 – Affect2FloatDiv op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x20 (32)
 * Nb of operands: 3
@@ -433,7 +433,7 @@ mov op1, (op2 != op3)
 mov op1, (op2 == op3)
 ```
 
-### `0x27 – Affect2FloatInfEq op1, op2, op3`
+### `0x27 – Affect2FloatInfEq op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x27 (39)
 * Nb of operands: 3
@@ -445,7 +445,7 @@ mov op1, (op2 == op3)
 mov (float)op1, ((float)op2 > (double)op3)
 ```
 
-### `0x28 – Affect2FloatInf op1, op2, op3`
+### `0x28 – Affect2FloatInf op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x28 (40)
 * Nb of operands: 3
@@ -457,7 +457,7 @@ mov (float)op1, ((float)op2 > (double)op3)
 mov (float)op1, ((float)op2 >= (double)op3)
 ```
 
-### `0x29 – Affect2FloatSupEq op1, op2, op3`
+### `0x29 – Affect2FloatSupEq op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x29 (41)
 * Nb of operands: 3
@@ -469,7 +469,7 @@ mov (float)op1, ((float)op2 >= (double)op3)
 mov (float)op1, ((float)op2 < (double)op3)
 ```
 
-### `0x2A – Affect2FloatSup op1, op2, op3`
+### `0x2A – Affect2FloatSup op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x2A (42)
 * Nb of operands: 3
@@ -481,7 +481,7 @@ mov (float)op1, ((float)op2 < (double)op3)
 mov (float)op1, ((float)op2 <= (double)op3)
 ```
 
-### `0x2B – Affect2FloatNEq op1, op2, op3`
+### `0x2B – Affect2FloatNEq op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x2B (43)
 * Nb of operands: 3
@@ -493,7 +493,7 @@ mov (float)op1, ((float)op2 <= (double)op3)
 mov (float)op1, ((float)op2 == (double)op3)
 ```
 
-### `0x2C – Affect2FloatEq op1, op2, op3`
+### `0x2C – Affect2FloatEq op1, op2, op3 (UNUSED)`
 
 * Opcode: 0x2C (44)
 * Nb of operands: 3
