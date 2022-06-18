@@ -14,29 +14,26 @@ Does nothing besides incrementing the VM PC by 1.
 
 ### 0x02 – `Param op1`
 
-* Opcode: 0x02 (2)
-* Nb of operands: 1
-* Operand 0x01: Displacement (Size: WORD)
+Copies a function argument/volatile variable/temporary variable to field `0x0C` of the VM.
 
-Copy variable from Function arguments / Volatile variable / temporary variable to field 0x0C of VM
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   | 4    | Offset
 
 ### 0x03 – `BeginFunction op1, op2`
 
 Allocates space for variables on the VM stack(?). Is executed upon entry to any(?) function.
 
-* `Op1`: SIZE OF VOLATILE VARIABLE (size: WORD)
-* `Op2`: SIZE OF TEMPORARY VARIABLE (size: WORD)
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   | 4    | Size of volatile variable(s?)
+`op2`   | 4    | Size of temporary variables(s?
 
 ### 0x04 – `EndFunction`
 
-* Opcode: 0x04 (4)
-* Nb of operands: 0
+Increments the VM PC by 1.
 
-```
-"VMCore::EndFunction: Operation not allowed (add a Return !!!).\n"
-```
-
-This opcode will increment VM PC by 1
+When executed, the following error message is printed: `VMCore::EndFunction: Operation not allowed (add a Return !!!).`
 
 ### 0x05 – `Call op1`
 
