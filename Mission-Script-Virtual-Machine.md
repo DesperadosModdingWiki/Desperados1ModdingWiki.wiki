@@ -1,7 +1,5 @@
 # General
 
-IDA func: sub_618050
-
 ## Opcodes
 
 ### `0x00 – Empty`
