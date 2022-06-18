@@ -16,7 +16,7 @@ Copies a function argument/volatile variable/temporary variable to field `0x0C` 
 
 Operand | Size | Description
 --------|------|----------------------------------------------
-`op1`   | 4    | Offset
+`op1`   |    2 | Offset
 
 ### `0x03 – BeginFunction op1, op2`
 
@@ -24,8 +24,8 @@ Allocates space for variables on the VM stack(?). Is executed upon entry to any(
 
 Operand | Size | Description
 --------|------|----------------------------------------------
-`op1`   | 4    | Size of volatile variable(s?)
-`op2`   | 4    | Size of temporary variables(s?
+`op1`   |    2 | Size of volatile variable(s?)
+`op2`   |    2 | Size of temporary variables(s?
 
 ### `0x04 – EndFunction`
 
@@ -39,7 +39,7 @@ Calls a **non-native** (bytecode) function of the current class(? what is the "c
 
 Operand | Size | Description
 --------|------|----------------------------------------------
-`op1`   | 4    | The (VM) address of the function to be called
+`op1`   |    4 | The (VM) address of the function to be called
 
 ### `0x06 – Return`
 
@@ -57,19 +57,19 @@ TODO: Research.
 
 "MOV op1, op2"
 
-Operand | Size  | Description
---------|-------|----------------------------------------------
-`op1`   | WORD  | Offset
-`op2`   | DWORD | Offset
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    4 | Offset
 
 ### `0x09 – SetParam op1, op2`
 
 "MOV op2, op1"
 
-Operand | Size  | Description
---------|-------|----------------------------------------------
-`op1`   | WORD  | Offset
-`op2`   | DWORD | Offset
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    4 | Offset
 
 ### `0x0A – GetReturn op1`
 
