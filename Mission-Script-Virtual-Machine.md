@@ -25,7 +25,7 @@ Allocates space for variables on the VM stack(?). Is executed upon entry to any(
 Operand | Size | Description
 --------|------|----------------------------------------------
 `op1`   |    2 | Size of volatile variable(s?)
-`op2`   |    2 | Size of temporary variables(s?
+`op2`   |    2 | Size of temporary variables(s?)
 
 ### `0x04 – EndFunction`
 
@@ -81,25 +81,21 @@ TODO
 
 ### `0x0B – NativeParam op1`
 
-* Opcode: 0x0B (11)
-* Nb of operands: 1
-* Operand 0x01: Offset (Size: WORD)
+Pushes an argument for a **native** function call onto the VM stack(?).
 
-Push argument for external CALL
-
-```
-PUSH op1
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
 
 ### `0x0C – NativeCall op1`
 
-Calls a **native** function.
+Calls a **native** function (see [Native Functions](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Mission-Script-Virtual-Machine#native-functions)).
 
-* `op1`: The ID of the native function (see [Native Functions](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/Mission-Script-Virtual-Machine#native-functions)). The ID is used to index an array of function pointers that will yield the native function to call.
+The ID indicated by the operand is used to index an array of function pointers that will yield the native function to call.
 
-* Opcode: 0x0C (12)
-* Nb of operands: 0x01
-* Operand 0x01: Index (Size: Immediate32)
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    4 | Native function ID (32-bit immediate)
 
 <details>
   <summary>Old stuff</summary>
