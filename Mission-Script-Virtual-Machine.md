@@ -37,7 +37,7 @@ When executed, the following error message is printed: `VMCore::EndFunction: Ope
 
 ### 0x05 – `Call op1`
 
-Calls a **non-native** (bytecode) function of the current class(?) at address `op1`.
+Calls a **non-native** (bytecode) function of the current class(? what is the "current" class?).
 
 Operand | Size | Description
 --------|------|----------------------------------------------
@@ -45,26 +45,24 @@ Operand | Size | Description
 
 ### 0x06 – `Return`
 
-* Opcode: 0x06 (6)
+Presumably returns from a function without returning a value.
 
-TODO
+TODO: Research.
 
 ### 0x07 – `ReturnVal`
 
-* Opcode: 0x07 (7)
+Presumably returns from a function while also returning a value.
 
-TODO
+TODO: Research.
 
 ### 0x08 – `GetParam op1, op2`
 
-* Opcode: 0x08 (8)
-* Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: DWORD)
+What exactly this opcode does is uncertain, but it seems to load `op1` with the value of `op2` (`MOV op1, op2`).
 
-```
-MOV op1, op2
-```
+Operand | Size  | Description
+--------|-------|----------------------------------------------
+`op1`   | WORD  | Offset
+`op2`   | DWORD | Offset
 
 ### 0x09 – `SetParam op1, op2`
 
