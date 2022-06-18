@@ -188,95 +188,71 @@ Operand | Size | Description
 
 ### `0x15 – Affect1MinusInteger op1, op2`
 
-* Opcode: 0x15 (21)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
+Subtracts the value of `op2` from `op1`.
 
-```
-sub op1, op2
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
 
 ### `0x16 – Affect1MinusFloat op1, op2 (UNUSED)`
 
-* Opcode: 0x16 (22)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-
-```
-sub (float)op1, (float)op2
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
 
 ### `0x17 – Affect1CastToInteger op1, op2 (UNUSED)`
 
-* Opcode: 0x17 (23)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
+Casts `op2` to integer and stores the value in `op1`.
 
-```
-mov (float)op1, (float)op2
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
 
 ### `0x18 – Affect1CastToFloat op1, op2 (UNUSED)`
 
-* Opcode: 0x18 (24)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
+Casts `op2` to float and stores the value in `op1`.
 
-```
-mov (float)op1, (double)op2
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
 
 ### `0x19 – Affect2IntegerAdd op1, op2, op3`
 
-* Opcode: 0x19 (25)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Adds `op2` and `op1` and stores the result in `op1`.
 
-```
-mov op1, (op2 + op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x1A – Affect2IntegerSub op1, op2, op3`
 
-* Opcode: 0x1A (26)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Subtracts `op3` from `op2` and stores the result in `op1`.
 
-```
-mov op1, (op2 - op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x1B – Affect2IntegerMult op1, op2, op3`
 
-* Opcode: 0x1B (27)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
+Multiplies `op2` by `op3` and stores the result in `op1`.
 
-```
-mov op1, (op2 * op3)
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
+`op3`   |    2 | Offset
 
 ### `0x1C – Affect2IntegerDiv op1, op2, op3`
 
-* Opcode: 0x1C (28)
-* Nb of operands: 3
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
-* Operand 0x03: Offset (Size: WORD)
-
-```
-mov op1, (op2 / op3).. code-block:: text
-```
+Divides `op2` by `op3` and stores the result in `op1`.
 
 ### `0x1D – Affect2FloatAdd op1, op2, op3 (UNUSED)`
 
