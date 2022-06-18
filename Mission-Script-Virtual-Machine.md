@@ -109,11 +109,12 @@ Operand | Size | Description
     .text:00613CC2 8D 4E 48 lea ecx, [esi+48h] // [esi+CVMScript.field_48] ; Function arguments
     .text:00613CC5 FF 14 90 call dword ptr [eax+edx*4] // Operand 1 is used as an index
     ```
-</details>
 
-```
-CALL [Index]
-```
+    ```
+    CALL [Index]
+    ```
+
+</details>
 
 ### `0x0D – NativeGetReturn op1`
 
