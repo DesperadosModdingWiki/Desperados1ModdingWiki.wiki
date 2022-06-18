@@ -57,7 +57,7 @@ TODO: Research.
 
 ### 0x08 – `GetParam op1, op2`
 
-What exactly this opcode does is uncertain, but it seems to load `op1` with the value of `op2` (`MOV op1, op2`).
+"MOV op1, op2"
 
 Operand | Size  | Description
 --------|-------|----------------------------------------------
@@ -66,14 +66,12 @@ Operand | Size  | Description
 
 ### 0x09 – `SetParam op1, op2`
 
-* Opcode: 0x09 (9)
-* Nb of operands: 2
-* Operand 0x01: Displacement (Size: WORD)
-* Operand 0x02: Displacement (Size: DWORD)
+"MOV op2, op1"
 
-```
-MOV op2, op1
-```
+Operand | Size  | Description
+--------|-------|----------------------------------------------
+`op1`   | WORD  | Offset
+`op2`   | DWORD | Offset
 
 ### 0x0A – `GetReturn op1`
 
