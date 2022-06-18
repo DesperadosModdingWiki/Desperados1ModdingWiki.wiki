@@ -134,7 +134,7 @@ Operand | Size | Description
 
 ### `0x0F – IfNotZeroGoto op1, op2`
 
-Jumps to the desired address if the first operand is not zero.
+Jumps to address `op2` if `op1` is not zero.
 
 Operand | Size | Description
 --------|------|----------------------------------------------
@@ -143,7 +143,7 @@ Operand | Size | Description
 
 ### `0x10 – IfZeroGoto op1, op2 (UNUSED)`
 
-Jumps to the desired address if the first operand is zero.
+Jumps to address `op2` if `op1` is zero.
 
 Operand | Size | Description
 --------|------|----------------------------------------------
@@ -152,59 +152,39 @@ Operand | Size | Description
 
 ### `0x11 – Affect0Integer op1, op2`
 
-* Opcode: 0x11 (17)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
+Loads the value of `op2` into `op1`.
 
-mov from op2 to op1
-
-```
-mov op1, op2
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
 
 ### `0x12 – Affect0Float op1, op2 (UNUSED)`
 
-* Opcode: 0x12 (18)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Offset (Size: WORD)
+Loads the value of `op2` into `op1`.
 
-mov from op2 to op1
-
-```
-mov op1, op2
-```
-
-TODO: check why same as 0x11
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    2 | Offset
 
 ### `0x13 – Affect0ConstantInteger op1, op2`
 
-* Opcode: 0x13 (19)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Immediate (Size: DWORD)
+Loads the value of `op2` into `op1`.
 
-mov Immediate to op1
-
-```
-mov op1, Imm32
-```
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    4 | 32-bit immediate integer value
 
 ### `0x14 – Affect0ConstantFloat op1, op2`
 
-* Opcode: 0x14 (20)
-* Nb of operands: 2
-* Operand 0x01: Offset (Size: WORD)
-* Operand 0x02: Immediate (Size: DWORD)
+Loads the value of `op2` into `op1`.
 
-mov Immediate to op1
-
-```
-mov op1, Imm32
-```
-
-TODO: check why same as 0x13
+Operand | Size | Description
+--------|------|----------------------------------------------
+`op1`   |    2 | Offset
+`op2`   |    4 | 32-bit immediate floating point value
 
 ### `0x15 – Affect1MinusInteger op1, op2`
 
