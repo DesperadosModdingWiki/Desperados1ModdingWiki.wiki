@@ -2,6 +2,10 @@
 
 The mission scripts in the game are not compiled into native code. Instead, at the start of each level the game loads `level_<id>.scb` (.scb = script binary or some such, presumably - the source files, which we don't have anymore, had the file extension .scs = script source(?)) which is a file containing symbol information and bytecode. The bytecode is executed by a rather simply virtual machine (VM).
 
+Random bits of information about the internals of the VM:
+
+* The offset of the program counter (PC) seems to be `0x3c`
+
 ## Opcodes
 
 ### `0x00 – Empty`
