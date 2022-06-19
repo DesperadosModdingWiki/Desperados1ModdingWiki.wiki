@@ -4,7 +4,7 @@ The mission scripts in the game are not compiled into native code. Instead, at t
 
 Random bits of information about the internals of the VM:
 
-* The offset of the program counter (PC) seems to be `0x3c`
+* The offset of the program counter (PC) seems to be `0x3c`. The program counter is a 16-bit unsigned value.
 
 ## Opcodes
 
