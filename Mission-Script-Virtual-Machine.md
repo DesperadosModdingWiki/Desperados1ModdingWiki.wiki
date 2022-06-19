@@ -424,15 +424,16 @@ Operand | Size | Description
 
 ## Operand flags
 
-Not much is known about this at this point, but the operands can have some kind of additional flag(s) associated with them:
-```
-0x0000: UNKNOWN            (?)
-0x4000: CLASS ATTRIBUTES   (class_var)
-0x8000: VOLATILE VARIABLE  (vol_var)
-0xC000: TEMPORARY VARIABLE (temp_var)
-```
+This is not yet 100 % conclusive, but it seems that the second byte of an operand is very often if not always a flag that indicates the specific type of the operand. An operand could be a class member (attribute), a volatile variable or a temporary variable, so there is a corresponding flag for each of those categories:
 
-Presumably class attributes are class member variables and temporary variables are local variables, but what are volatile variables? Or could it be that temporary variables are function parameters and volatile variables are local variables? To be researched.
+* `0x0000` – Unknown
+* `0x4000` – Operand is a class member/attribute (class_var)
+* `0x8000` – Operand is a volatile variable (vol_var)
+* `0xC000` – Operand is a temporary variable (temp_var)
+
+The full implications of these flags is not known yet, but at the very least they are used for calculating offsets. For example, if the value of an operand indicating an offset is `0x04`, the operand flag will indicate whether that offset is relative to the class section, the volatiles section or the temporaries section.
+
+It is still unclear what the difference between volatile and temporary variables is, but it seems clear that volatile variables aren't used very often.
 
 ## Native functions
 
