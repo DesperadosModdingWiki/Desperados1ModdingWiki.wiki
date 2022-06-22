@@ -660,9 +660,9 @@ The VM can call the following native (C/C++) functions:
 This is how bytecode is stored in the compiled script files.
 
 ```c
-uint8_t  opcode
-byte[9]  operands
-byte     padding
+byte    opcode
+byte[8] operands
+byte    padding
 ```
 
 The last 3 bytes are always `00 00 7e`, except in the case of opcode `0x14` they are almost always `80 3f 7e` (other possible values: `c8 41 7e`, `f0 41 7e`, `99 3e 7e`, `a0 41 7e`) - why?
