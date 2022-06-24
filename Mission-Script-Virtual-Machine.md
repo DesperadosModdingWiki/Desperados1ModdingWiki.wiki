@@ -7,6 +7,11 @@ Random bits of information about the internals of the VM:
 * The offset of the program counter (PC) seems to be `0x3c`. The program counter is a 16-bit unsigned value.
 * The offset of the stack pointer (SP) could be `0x40`, but don't quote me on this just yet.
 
+Other miscellaneous information:
+
+* Operands that are immediate values are 32-bit
+* Operands that are not immediate values are 16-bit (basically addresses)
+
 ## Opcodes
 
 ### `0x00 – Empty`
