@@ -1,6 +1,6 @@
 # Desperados: Wanted Dead or Alive Modding Wiki
 
-Welcome! This wiki is intended for all Desperados: Wanted Dead or Alive modding enthusiasts to share their knowledge about the game's mechanics.
+Welcome! This wiki is intended for all Desperados: Wanted Dead or Alive modding enthusiasts to share their knowledge about the internals of the game.
 
 ## Index
 
