@@ -8,7 +8,7 @@
 ```c
 struct DlgsHeader header
 for (header.entry_count):
-    struct DvdDlgsTextWaveEntries entries
+    struct DlgsTextWaveEntries entries
 struct DlgsTricks tricks
 struct DlgsObjectives objectives
 struct DlgsDebriefing debriefing
