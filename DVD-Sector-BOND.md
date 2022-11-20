@@ -32,7 +32,3 @@ uint16_t unk_16_00
 uint16_t unk_16_01
 uint16_t unk_16_02
 ```
-
-# Example
-
-No example yet.
