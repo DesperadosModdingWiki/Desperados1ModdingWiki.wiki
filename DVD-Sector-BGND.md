@@ -2,7 +2,7 @@
 
 * Loading screen text: _Loading map_
 * Contains the minimap
-* The minimap is a bz2-compressed RGB565 image
+* The minimap is a bz2-compressed BGR565 image
 
 # Structure
 
