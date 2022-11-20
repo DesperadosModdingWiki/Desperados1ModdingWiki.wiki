@@ -19,7 +19,7 @@ uint32_t version
 uint32_t entry_count
 ```
 
-* `version` is untested.
+* `version` is always `0x02`
 
 ## struct DvdBondEntry
 
