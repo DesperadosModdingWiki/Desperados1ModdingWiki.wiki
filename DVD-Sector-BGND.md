@@ -7,14 +7,14 @@
 # Structure
 
 ```c
-uint32_t version
-uint16_t filename_length
+u32 version
+u16 filename_length
 char[filename_length] filename
-uint16_t width
-uint16_t height
-uint32_t type_compression
-uint32_t length_compressed
-uint8_t[length_compressed] compressed_data
+u16 width
+u16 height
+u32 type_compression
+u32 length_compressed
+u8[length_compressed] compressed_data
 ```
 
 * `version` must be 0x04.
