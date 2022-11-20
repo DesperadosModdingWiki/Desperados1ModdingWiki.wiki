@@ -7,7 +7,7 @@
 
 ```c
 struct DlgsHeader header
-for (header.entry_count):
+for (header.num_entries):
     struct DlgsTextWaveEntries entries
 struct DlgsTricks tricks
 struct DlgsObjectives objectives
@@ -20,31 +20,31 @@ struct DlgsDebriefing debriefing
 uint32_t version
 uint32_t index_text
 uint32_t index_wave
-uint32_t entry_count
+uint32_t num_entries
 ```
 
-* `version` must be 0x04.
+* `version` is always `0x04`.
 * `index_text` is an index that you can find in `Texts.res`, it's a list of text dialogues.
 * `index_wave` is an index that you can find in `Texts.res`, it's a list of wave file paths.
-* `entry_count` must be equal to `nb of entry` of the index inside `Texts.res`!
+* `num_entries` must be equal to `nb of entry` of the index inside `Texts.res`!
 
 ## struct DlgsTextWaveEntries
 
 ```c
-uint32_t unk_dword_00
-uint32_t unk_dword_01
-uint32_t unk_dword_02
+uint32_t unk_32_00
+uint32_t unk_32_01
+uint32_t unk_32_02
 ```
 
 * OpenDeathValley docs say "TODO" here, but it looks like the meaning of the data in this struct has already been figured out.
-* Three unknown double words - maybe one for tricks, one for objectives and one for debriefing?
+* Three unknown 32-bit values - maybe one for tricks, one for objectives and one for debriefing?
 
 ## struct DlgsTricks
 
 ```c
 uint32_t index
-uint32_t entry_count
-uint32_t[entry_count] ids
+uint32_t num_entries
+uint32_t[num_entries] ids
 ```
 
 * `index` can be found in `Texts.res`.
@@ -53,8 +53,8 @@ uint32_t[entry_count] ids
 
 ```c
 uint32_t index
-uint32_t entry_count
-uint32_t[entry_count] ids
+uint32_t num_entries
+uint32_t[num_entries] ids
 ```
 
 * `index` can be found in `Texts.res`.
@@ -63,10 +63,10 @@ uint32_t[entry_count] ids
 
 ```c
 uint32_t index
-uint32_t entry_count
-uint32_t[entry_count] ids
-uint32_t entry_count_2
-uint32_t[entry_count_2] ids_2
+uint32_t num_entries
+uint32_t[num_entries] ids
+uint32_t num_entries_2
+uint32_t[num_entries_2] ids_2
 ```
 
 * `index` can be found in `Texts.res`.
