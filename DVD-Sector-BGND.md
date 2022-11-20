@@ -7,15 +7,15 @@
 # Structure
 
 ```c
-u32 version
-u16 filename_length
-char[filename_length] filename
-u16 width
-u16 height
-u32 type_compression
-u32 length_compressed
-u8[length_compressed] compressed_data
+uint32_t version
+uint16_t filename_len
+char[filename_len] filename
+uint16_t width
+uint16_t height
+uint32_t compression_type
+uint32_t compressed_data_len
+uint8_t[compressed_data_len] compressed_data
 ```
 
-* `version` must be 0x04.
-* What does `type_compression` mean?
+* `version` must be 0x04
+
