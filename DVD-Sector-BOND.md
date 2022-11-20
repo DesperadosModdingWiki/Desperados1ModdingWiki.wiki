@@ -7,21 +7,15 @@
 # Structure
 
 ```c
-struct DvdBondHeader header
-for (header.num_entries):
-    struct DvdBondEntry entry
-```
-
-## struct DvdBondHeader
-
-```c
 uint32_t version
 uint32_t num_entries
+for (num_entries):
+    Entry entry
 ```
 
 * `version` is always `0x02`
 
-## struct DvdBondEntry
+## Entry
 
 ```c
 uint16_t x1
