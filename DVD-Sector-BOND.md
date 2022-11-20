@@ -8,7 +8,7 @@
 
 ```c
 struct DvdBondHeader header
-for (header.entry_count):
+for (header.num_entries):
     struct DvdBondEntry entry
 ```
 
@@ -16,7 +16,7 @@ for (header.entry_count):
 
 ```c
 uint32_t version
-uint32_t entry_count
+uint32_t num_entries
 ```
 
 * `version` is always `0x02`
