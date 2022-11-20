@@ -28,9 +28,9 @@ uint16_t x1
 uint16_t y1
 uint16_t x2
 uint16_t y2
-uint16_t unk_word_00
-uint16_t unk_word_01
-uint16_t unk_word_02
+uint16_t unk_16_00
+uint16_t unk_16_01
+uint16_t unk_16_02
 ```
 
 # Example
