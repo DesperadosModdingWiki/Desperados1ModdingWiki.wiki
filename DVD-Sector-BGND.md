@@ -17,5 +17,5 @@ uint32_t compressed_data_len
 uint8_t[compressed_data_len] compressed_data
 ```
 
-* `version` must be 0x04
+* `version` must be `0x04`
 
