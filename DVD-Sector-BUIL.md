@@ -10,8 +10,8 @@ uint32_t version
 uint16_t num_buildings
 for (num_buildings):
     struct Building
-uint16_t num_nonbuilding_doors
-for (num_nonbuilding_doors):
+uint16_t num_special_doors
+for (num_special_doors):
     struct Door
 ```
 
@@ -19,14 +19,14 @@ for (num_nonbuilding_doors):
   * Always `4`
 * `num_buildings`
   * The number of indoor spaces in the level
-* `num_nonbuilding_doors`
+* `num_special_doors`
   * The number of doors (or, in many cases, pseudo-doors) in the level that are not part of any building
 
 ## struct Building
 
 ```c
-uint8_t unk_byte_00
-uint8_t unk_byte_01
+uint8_t unk_8_00
+uint8_t unk_8_01
 uint16_t num_characters
 for (num_characters):
     uint16_t character_id
@@ -35,9 +35,9 @@ for (num_doors):
     struct Door
 ```
 
-* `unk_byte_00`
+* `unk_8_00`
   * Always `0x00`
-* `unk_byte_01`
+* `unk_8_01`
   * Looks like a bunch of boolean flags
 * `num_characters`
   * The number of characters that spawn inside the building when the level starts
@@ -50,15 +50,15 @@ for (num_doors):
 
 ```c
 uint8_t type
-uint8_t unk_byte_01
+uint8_t unk_8_01
 uint8_t locked
-uint8_t doc_can_open
-uint8_t unk_byte_04
-uint8_t unk_byte_05
-uint8_t unk_byte_06
-uint8_t unk_byte_07
-uint8_t unk_byte_08
-uint8_t unk_byte_09
+uint8_t unlockable
+uint8_t unk_8_04
+uint8_t unk_8_05
+uint8_t unk_8_06
+uint8_t unk_8_07
+uint8_t unk_8_08
+uint8_t unk_8_09
 struct DoorFrame
 struct DoorAccess
 struct Unknown
@@ -70,17 +70,17 @@ struct Unknown
     * `0x02`: Trapdoor
     * `0x03`: Special door (mission checkpoint? script execution?)
   * Affects at least the character animation that is played when a playable character enters or exits the building
-* `unk_byte_01`
+* `unk_8_01`
   * `0x01` for all normal doors
 * `locked`
   * Boolean: whether the door is locked or not
-* `doc_can_open`
+* `unlockable`
   * Boolean: whether Doc can unlock the door with his lockpick
-* `unk_byte_04`
+* `unk_8_04`
   * Could have something to do with locking
-* `unk_byte_05`
+* `unk_8_05`
   * Unknown
-* `unk_byte_06`, `unk_byte_07`, `unk_byte_08`, `unk_byte_09`
+* `unk_8_06`, `unk_8_07`, `unk_8_08`, `unk_8_09`
   * `0x00` for all normal doors
 
 ## struct DoorFrame
@@ -123,16 +123,16 @@ for (num_access_coords):
 ## struct Unknown
 
 ```c
-uint16_t unk_word_00
-if (unk_word_00 != 0xffff)
-    uint8_t unk_byte_10
-    uint8_t unk_byte_11
+uint16_t unk_16_00
+if (unk_16_00 != 0xffff)
+    uint8_t unk_8_10
+    uint8_t unk_8_11
 ```
 
-* `unk_word_00`
+* `unk_16_00`
   * `0xffff` for all normal doors and trapdoors except one door in level 16 (the one in the bank that is connected to the secret passage under the statue)
-* `unk_byte_10`
-* `unk_byte_11`
+* `unk_8_10`
+* `unk_8_11`
 
 # Research
 
