@@ -14,7 +14,7 @@
 | [.res](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.res) | Resources                 |
 | [.sbk](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.sbk) | Sound table               |
 | [.scb](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.scb) | Mission script bytecode   |
-| [.stf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.scb) | Link to a briefing file   |
+| [.stf](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.stf) | Link to a briefing file   |
 | [.sxt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.sxt) | Mission end sprite?       |
 | [.tmp](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.tmp) |                           |
 | [.txt](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/.txt) | Text file, shader source  |
