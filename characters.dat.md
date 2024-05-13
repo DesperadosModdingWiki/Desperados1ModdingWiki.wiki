@@ -302,7 +302,7 @@ uint8_t   is_camper
 
 ## Lopez2
 
-![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/lopez_x2.png)
+![](https://github.com/DesperadosModdingWiki/Desperados1ModdingWiki/wiki/assets/characters/lopez2_x2.png)
 
 ## Carlos
 
